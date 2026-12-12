@@ -8,6 +8,7 @@
 //   node projects/odd-origins-auto/cloud.mjs pull <slug>         PC: restore a cloud video's project files (release project.tgz) for Claude Code
 //   node projects/odd-origins-auto/cloud.mjs approve|reject <slug> <gate> [note]   PC: same as the dashboard button
 //   node projects/odd-origins-auto/cloud.mjs pc-voice [slug]     PC: voice with the root .env key while the AI33_API_KEY repo secret is missing (sync does it too)
+//   node projects/odd-origins-auto/cloud.mjs push <slug>         PC: upload a cloud video's project + state after a Claude gate done in Claude Code, and let the cloud carry on
 //   node projects/odd-origins-auto/cloud.mjs runs                last cloud runs
 import { readFileSync, writeFileSync, existsSync, mkdirSync, readdirSync, copyFileSync, statSync, rmSync, cpSync } from "node:fs";
 import { execFileSync, spawnSync, spawn } from "node:child_process";
@@ -175,7 +176,7 @@ export function pull(slug) {
 }
 
 // send a cloud video's project + state back up and let pipeline.yml carry on (after a step done on the PC)
-function pushBack(slug, msg) {
+export function pushBack(slug, msg) {
   packProject(slug);
   exportState();
   git("add", "-A", "state", "queue.json", "cloud/applied.json");
@@ -314,6 +315,7 @@ if (process.argv[1] && path.resolve(process.argv[1]) === path.resolve(import.met
     else if (cmd === "engine") console.log("engine →", engine());
     else if (cmd === "export") { await loadPacket(); exportState(); console.log("state/ written"); }
     else if (cmd === "pull") pull(a);
+    else if (cmd === "push") { await loadPacket(); pushBack(a, `claude code ${a}`); }
     else if (cmd === "approve" || cmd === "reject") await approveCloud(a, b, cmd === "approve", process.argv.slice(5).join(" "));
     else if (cmd === "pc-voice") console.log("voice on the PC:", (await pcVoice(a)).join(", ") || "nothing to do");
     else if (cmd === "render") render(a, b || "delivery", process.argv.slice(5));
