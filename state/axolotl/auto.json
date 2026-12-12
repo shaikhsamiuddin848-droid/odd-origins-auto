@@ -31,11 +31,16 @@
    "error": null
   },
   "approve_script": {
-   "status": "waiting",
-   "at": "2026-12-12T12:04:20.943Z"
+   "status": "done",
+   "at": "2026-12-12T12:05:39.106Z",
+   "note": "approved online: approved by the user in Claude Code chat",
+   "error": null
   },
   "voice": {
-   "status": "todo"
+   "status": "failed",
+   "error": "AI33_API_KEY is missing: add it on GitHub → odd-origins-auto → Settings → Secrets and variables → Actions → New repository secret (name AI33_API_KEY, value from the .env file on the PC), then press Run next automatic step",
+   "started": "2026-12-12T12:05:39.138Z",
+   "at": "2026-12-12T12:05:40.480Z"
   },
   "photos": {
    "status": "todo"
@@ -72,7 +77,12 @@
    "at": "2026-12-12T12:03:05.754Z",
    "stage": "factcheck",
    "note": "Claude: 4102 words, 20 scenes"
+  },
+  {
+   "at": "2026-12-12T12:05:39.106Z",
+   "stage": "approve_script",
+   "note": "approved online: approved by the user in Claude Code chat"
   }
  ],
- "updated": "2026-12-12T12:04:20.943Z"
+ "updated": "2026-12-12T12:05:40.480Z"
 }
