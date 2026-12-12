@@ -61,5 +61,82 @@
   "title": "Do salamanders' immune systems hold the key to regeneration?",
   "url": "https://www.sciencedaily.com/releases/2013/05/130520163727.htm",
   "file": "web-9.md"
+ },
+ {
+  "id": "S10",
+  "kind": "wikipedia",
+  "title": "Lake Xochimilco",
+  "url": "https://en.wikipedia.org/wiki/Lake_Xochimilco",
+  "file": "wiki2-Lake_Xochimilco.txt"
+ },
+ {
+  "id": "S11",
+  "kind": "wikipedia",
+  "title": "Lake Texcoco",
+  "url": "https://en.wikipedia.org/wiki/Lake_Texcoco",
+  "file": "wiki2-Lake_Texcoco.txt"
+ },
+ {
+  "id": "S12",
+  "kind": "wikipedia",
+  "title": "Ambystoma (mole salamanders)",
+  "url": "https://en.wikipedia.org/wiki/Ambystoma",
+  "file": "wiki2-Ambystoma.txt"
+ },
+ {
+  "id": "S13",
+  "kind": "wikipedia",
+  "title": "Tiger salamander",
+  "url": "https://en.wikipedia.org/wiki/Tiger_salamander",
+  "file": "wiki2-Tiger_salamander.txt"
+ },
+ {
+  "id": "S14",
+  "kind": "wikipedia",
+  "title": "Salamander",
+  "url": "https://en.wikipedia.org/wiki/Salamander",
+  "file": "wiki2-Salamander.txt"
+ },
+ {
+  "id": "S15",
+  "kind": "wikipedia",
+  "title": "Blastema",
+  "url": "https://en.wikipedia.org/wiki/Blastema",
+  "file": "wiki2-Blastema.txt"
+ },
+ {
+  "id": "S16",
+  "kind": "wikipedia",
+  "title": "Chinampa",
+  "url": "https://en.wikipedia.org/wiki/Chinampa",
+  "file": "wiki2-Chinampa.txt"
+ },
+ {
+  "id": "S17",
+  "kind": "paper",
+  "title": "Paper abstracts (Europe PMC): Nowoshilow 2018 Nature; Schloissnig 2021 PNAS; Godwin 2013 PNAS; Kragl 2009 Nature; Crowner 2019; Voss 2015 BioScience; Woodcock 2017 Sci Rep; Everson 2021 PNAS; Lyons & Arbuckle 2024",
+  "url": "https://europepmc.org/",
+  "file": "papers-europepmc.md"
+ },
+ {
+  "id": "S18",
+  "kind": "paper",
+  "title": "Crowner et al. 2019, Frontiers in Endocrinology: Rediscovering the Axolotl as a Model for Thyroid Hormone Dependent Development",
+  "url": "https://doi.org/10.3389/fendo.2019.00237",
+  "file": "pmc-PMC6473073.txt"
+ },
+ {
+  "id": "S19",
+  "kind": "paper",
+  "title": "Lyons & Arbuckle 2024, Ecology and Evolution: The neoteny goldilocks zone",
+  "url": "https://doi.org/10.1002/ece3.11240",
+  "file": "pmc-PMC10999947.txt"
+ },
+ {
+  "id": "S20",
+  "kind": "paper",
+  "title": "Schloissnig et al. 2021, PNAS: The giant axolotl genome",
+  "url": "https://doi.org/10.1073/pnas.2017176118",
+  "file": "pmc-PMC8053990.txt"
  }
 ]
