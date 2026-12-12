@@ -37,10 +37,16 @@
    "error": null
   },
   "voice": {
-   "status": "failed",
-   "error": "AI33_API_KEY is missing: add it on GitHub → odd-origins-auto → Settings → Secrets and variables → Actions → New repository secret (name AI33_API_KEY, value from the .env file on the PC), then press Run next automatic step",
-   "started": "2026-12-12T12:05:39.138Z",
-   "at": "2026-12-12T12:05:40.480Z"
+   "status": "done",
+   "error": null,
+   "started": "2026-12-12T12:06:23.503Z",
+   "at": "2026-12-12T12:08:09.287Z",
+   "note": "run on the PC (repo secret AI33_API_KEY missing)",
+   "result": {
+    "credits": 31010,
+    "minutes": 32.5
+   },
+   "seconds": 106
   },
   "photos": {
    "status": "todo"
@@ -82,7 +88,12 @@
    "at": "2026-12-12T12:05:39.106Z",
    "stage": "approve_script",
    "note": "approved online: approved by the user in Claude Code chat"
+  },
+  {
+   "at": "2026-12-12T12:06:23.199Z",
+   "stage": "voice",
+   "note": "run on the PC (repo secret AI33_API_KEY missing)"
   }
  ],
- "updated": "2026-12-12T12:05:40.480Z"
+ "updated": "2026-12-12T12:08:09.287Z"
 }
