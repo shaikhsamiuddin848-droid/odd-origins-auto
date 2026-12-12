@@ -1,0 +1,1061 @@
+You are the writer and fact checker for the faceless YouTube documentary channel ODD ORIGINS (@OddOriginsDocs): voiceover-only films about the strangest living animals and the evolution that built them (how life works, and how scientists found out).
+TOPIC: Axolotl (neoteny and limb regeneration)
+ANGLE: an adult that keeps its larval body for life (neoteny), regrows legs, spinal cord and parts of its heart and brain; the 1864 Paris specimens, the 2018 genome (32 billion letters, ~10x ours), and why it is almost extinct in its only wild home, Lake Xochimilco
+WORKING TITLE: Why the Axolotl Refuses to Grow Up
+Below: the channel rules, and the RAW SOURCES (Wikipedia + the papers, agencies, aquariums and museum pages they cite).
+
+YOUR JOB: write the full narration of a 25–30 minute documentary, using ONLY facts in the RAW SOURCES.
+- 16–24 scenes (aim 20). Each scene = ONE paragraph of spoken narration, ~180–230 words; the last scene ~90 words. TOTAL 3,600–4,600 words (Alec reads ~150 words a minute: 4,000 words ≈ 27 min). Never pad: if the story runs out, add a second animal or discovery thread from the sources.
+- Structure: cold open (first 30 s: drop into the animal's world + ONE impossible true fact + the question; no greeting) → meet the animal (what it does, where, at what scale; second person allowed: "If you dropped to 3,000 feet off Monterey…") → how it works (the body, the senses, the chemistry, step by step) → how it evolved (the ancestors, the branch of the tree of life, the pressure that shaped it; deep-time only as the animal's own lineage) → how we found out (first sighting → the people/expedition/lab → the footage/genome/experiment → the paper, real scientists named; where scientists still argue, give both sides) → what it means for us or what threatens it today → a quiet memorable last line (at most one short subscribe line).
+- A fresh question or reveal every 2–3 minutes. Every number, date, name and quote must be in the sources; "scientists think" / "the evidence suggests" where it is not settled. No invented quotes, people or details. Attribute papers by lead author + year.
+- American spelling; miles/feet/°F first with metric after; "million years ago" spelled out; common name first, Latin name once; numbers written the way they are read aloud. No lists, headings, stage directions or source tags inside the narration.
+- Title: ≤ 60 characters, honest curiosity ("Why the ___ ___", "The Animal That ___", "We Were Wrong About ___", "How the ___ Survives ___", "The ___ That Shouldn't Exist"); never NASA CONFIRMED / SHOCKING / BREAKING / UNREAL / ALL CAPS / emoji.
+- CHAPTERS: 5–8 chapter cards ("PLATE I…"), each starting at a scene (not scene 1), with a 1–4 word name.
+- PHOTOS: per scene 2–4 short Wikimedia Commons search phrases for REAL material of what that scene says (the animal itself by its Latin and common name, its habitat, specimens, research ships/ROVs, labs, maps; never a different species posing as this one).
+- RENDERS: 25–45 photoreal AI stills (Kaggle FLUX, 16:9) only for what no camera has filmed well: the animal's extinct ancestors, inside-the-body cut-aways, microscopic scale, behaviour in the deep or the dark never filmed, evolution moments. The real animal itself comes from REAL photos whenever they exist. NEVER a real or named person (no scientists, divers, crews' faces); people only as anonymous silhouettes / from behind. Prompt style: "<subject>, <setting>, <light>, cinematic nature documentary still, photorealistic, deep natural colour, crushed black shadows, highly detailed, no text". Name = short-kebab-case.
+- SOURCES: the papers/agency pages the video relies on, as they should appear in the YouTube description ("Lead author et al. YEAR, Journal (what it showed): URL"), 6–14 lines, URLs taken from the sources.
+
+ANSWER IN EXACTLY THIS FORMAT (plain text, nothing before or after, keep the <<< >>> markers):
+<<<TITLE>>>
+the title
+<<<ALT TITLES>>>
+3 other honest titles, one per line
+<<<HOOK>>>
+two sentences for the description (no clickbait)
+<<<TAGS>>>
+10–15 YouTube search tags, comma separated
+<<<CHAPTERS>>>
+2 | CHAPTER NAME
+5 | CHAPTER NAME
+(one line per chapter: first scene number | name)
+<<<PHOTOS>>>
+1: phrase; phrase; phrase
+2: …
+(one line per scene)
+<<<RENDERS>>>
+1 | short-name | prompt
+1 | other-name | prompt
+(scene number | name | prompt; 25–45 lines)
+<<<SOURCES>>>
+- Author et al. YEAR, Journal (what it showed): https://…
+<<<SCENE 1: short scene title>>>
+narration paragraph
+<<<SCENE 2: short scene title>>>
+narration paragraph
+… (every scene)
+<<<FACTCHECK>>>
+- which source supports each key number/date/claim (e.g. "S3: lives at 2,000–4,000 ft"), what you changed from the draft and why, and what you left out because sources disagree
+
+========== CHANNEL RULES ==========
+# Odd Origins: channel rules
+
+Faceless nature-and-evolution channel, set up 2026-12-11 as the second "Deep Time-style" channel (same format and the same semi-automatic pipeline, `projects/odd-origins-auto/`). Read `profile.json` first.
+
+## Lane
+- **Odd Origins = the strangest LIVING animals and how life works**: deep-ocean creatures, bodies that shouldn't work, animals that barely age, minds without brains, migrations, and how evolution built each of them.
+- **Not here:** extinct animals and Earth's deep past (Deep Time), strange real places today (Strange Earth), survival stories of people (Last Light). Extinct ancestors appear only as part of a living animal's lineage. Check `channels/deep-time/topics.md` and `channels/strange-earth/topics.md` before starting a topic.
+
+## Format (fixed)
+- **Voiceover only.** No AI avatar, presenter, talking head or split-screen host.
+- **25–35 min**, script **3,000–5,000 words** (aim ~4,000). Never pad: if the story runs out, add a second animal or discovery thread.
+- 1920×1080, calm warm narrator (ai33 **Alec**, see profile), slow premium pace, a cut every **5–7 s**.
+- One video a week at most; quality over quantity.
+
+## Script structure
+1. **Cold open (0:00–0:30)**: drop straight into the animal's world + one "impossible" true fact + the question. No "Welcome to Odd Origins", no "in this video".
+2. **Meet the animal**: where, how big, how deep, how it lives (second person allowed: "If you dropped to 3,000 feet off Monterey…").
+3. **How it works**: the body, senses, chemistry, step by step, with simple comparisons.
+4. **How evolution built it**: ancestors, its branch of the tree of life, the pressure that shaped it.
+5. **How we found out**: first sighting → the people / expedition / lab → footage, genome or experiment → the paper. Real scientists are named and quoted only from their papers/interviews; they are never AI-drawn.
+6. **What it means today**: what threatens it, or what medicine/engineering learned from it. End on a quiet, memorable line, then at most one short subscribe line.
+- 5–8 chapters, each with a PLATE card. A fresh question or reveal every 2–3 min.
+- **Every claim true and sourced** (paper, agency, aquarium, museum). Numbers checked twice. Bust popular myths only with sources ("mantis shrimp see more colours" is false; say so). "Scientists think / the evidence suggests" where it isn't settled.
+- AI text via OmniRoute (`npm run llm`) is a draft only; Claude checks every fact and every line against these rules.
+
+## Titles
+- Honest curiosity, short (≤ ~60 chars). Formats:
+  - "Why the Axolotl Refuses to Grow Up"
+  - "The Animal That Can Reverse Its Own Aging"
+  - "How Tardigrades Survive Everything"
+  - "The Fish With a See-Through Head"
+- **Never**: SHOCKING, BREAKING, UNREAL, "terrifying", "scientists are scared", all caps, emoji, claims the video doesn't prove ("immortal" only with the caveat in the video).
+
+## Thumbnails
+- One big striking animal image (a real photo whenever possible), lit out of a dark ink background.
+- **2–4 words** in **Fraunces** bold, pearl white with one word in biolume cyan; optional tiny JetBrains Mono Latin-name or depth tag.
+- No arrows, red circles, news bars, logos, shocked faces, real people. Make 3 options; the user picks (YouTube Test & Compare).
+
+## Visuals
+- **At least 40% real material**: the animal itself, its habitat, specimens, ROV/ship/lab material, maps (`npm run archive`, NOAA and other agency libraries; credits in `projects/odd-origins/<video>/footage/credits.json`). Living animals are photographable, so use real photos first.
+- **AI renders** (`npm run kaggle`) only for what no camera has filmed well: extinct ancestors, inside-the-body cut-aways, microscopic scale, unfilmed behaviour in the deep. Photoreal, nature-documentary framing. Tag **AI RECONSTRUCTION** when a render could pass for a photo. Never an AI picture of the animal passed off as a real sighting.
+- **Never AI-generate real people** (scientists, divers, any named person); people only as anonymous silhouettes / from behind.
+- Never a photo or clip of a different species posing as the one named. Stock only when it is the same species.
+- No fake news bars, LIVE tags, or broadcaster/agency logos over footage.
+- Vary shot types: real photo, render, specimen label, scale/depth strip, big number, timeline, quote; never two of the same in a row for long.
+
+## Look (must stay distinct, see `channels/STYLES.md`)
+- Colours: ink (#0a0e14), deep (#111823), tide blue (#2f5d73), pearl white, **biolume cyan** (#63e6e2) accent, specimen amber (#f3b34c) for labels/second highlight, coral (#ff7a59) only for danger/threat.
+- Fonts: Fraunces (titles, italic for Latin names), Manrope (text), JetBrains Mono (numbers, data, depth).
+- Signature graphics: **specimen label**, **scale/depth strip** with glowing marker, **PLATE I** chapter cards in a hairline frame, cyan count-ups, drifting plankton dots. Kit: `graphics/assets/odd-origins/oo.js`.
+- Never reuse another channel's cards: no Deep Time LAYER cards/era strip look, no DOC cards, no Strange Earth pin tags/parchment, no Last Light CHAPTER cards, no Impact Desk paper.
+
+## Audio
+- Voice: ai33 Alec (`elevenlabs_Ovio1nb5Thj5cZeW3MPS`), speed 0.95. Check credits before voicing a 4,000-word script.
+- Music: own set in `music/odd-origins/` (calm wonder / ambient / low tension), −20 dB under voice, switch per chapter with 4 s crossfades. Licensed only (Kevin MacLeod CC BY with credit, or Epidemic Sound).
+- Light SFX only (water, deep hum, wind, forest) under renders; no whooshes on every cut.
+- Final loudness −14 LUFS; captions `.srt` delivered with the video.
+
+## Publishing
+- Description: 2-line hook (no clickbait), chapters, **sources** (papers with year, agencies, aquariums/museums), photo/footage credits (pinned comment if long), music credit, AI disclosure line + footer from profile.json. Under 5,000 characters.
+- Tick YouTube's "altered or synthetic content" box when AI renders are realistic.
+
+
+========== RAW SOURCES ==========
+### SOURCE S1: Axolotl
+https://en.wikipedia.org/wiki/Axolotl
+
+Axolotl
+https://en.wikipedia.org/wiki/Axolotl
+
+The axolotl ( ; from Classical Nahuatl: āxōlōtl [aːˈʃoːloːtɬ] ; Ambystoma mexicanum) is a species of mole salamander. It is neotenic, reaching sexual maturity without undergoing metamorphosis, and the adults remain fully aquatic with obvious external gills. Axolotls may be difficult to distinguish from the larval stage of other neotenic adult mole salamanders, in particular the tiger salamander, or other species such as mudpuppies.
+Axolotls originally inhabited a system of interconnected wetlands and lakes in the highlands of Mexico. They were known to inhabit the smaller lakes of Xochimilco and Chalco and are presumed to have inhabited the larger lakes of Texcoco and Zumpango. The desiccation of these lakes, initiated by the Aztecs and accelerated during the 20th century, has led to the destruction of much of the axolotl's natural habitat, an area now largely occupied by Mexico City. Wild axolotls have been driven to near extinction by the introduction of invasive species such as tilapia and carp; with a decreasing population of around 50 to 1,000 adult individuals, the species has been assessed as critically endangered by the International Union for Conservation of Nature (IUCN) and is listed under Appendix II of the Convention on International Trade in Endangered Species (CITES).
+There currently exists a large captive population of axolotls, with specimens used extensively in scientific research because of their unusual ability to regenerate body parts, including limbs, gills and parts of their eyes and brains. The species is also used as a model organism. As aquarium technology has developed, axolotls have become a common exhibit in zoos and public aquariums, as well as an occasional pet in home aquariums. The axolotl is a popular subject in contemporary culture, inspiring a number of works and characters in the media.
+
+
+== Nomenclature ==
+
+The term "axolotl" is a Nahuatl word which has been translated variably as "water slave", "water servant", "water sprite", "water player", "water monstrosity", "water twin", or "water dog". The word refers to Xolotl, the Aztec god who holds dominion over fire, lightning, the dead and the resurrected, dogs, games, grotesque or ugly beings, and twins (as he is the twin of Quetzalcōātl).
+Some sources prefer the term "Mexican axolotl" to refer to this species unambiguously, as "axolotl" may be used for unmetamorphosed individuals of other Ambystoma species, although the word is most commonly used to refer to wild A. mexicanum and captive individuals.
+
+
+== Description ==
+
+A sexually mature adult axolotl, at age 18–27 months, ranges in length from 15 to 45 cm (6 to 18 in); a size close to 23 cm (9 in) is most common, and any greater than 30 cm (12 in) is rare. Axolotls possess features typical of salamander larvae, including external gills and a caudal fin extending from behind the head to the vent. Unlike most salamander species, axolotls retain their external gills when they mature into adulthood. This is a type of neoteny.
+Axolotls have wide heads and lidless eyes. Their limbs are underdeveloped and possess long, thin digits. Three pairs of external gill stalks (rami) originate from behind the head and are used to move oxygenated water. These are lined with filaments (fimbriae) to increase the surface area for gas exchange. Four gill slits lined with gill rakers are hidden underneath the external gills, which prevent food from entering and allow particles to filter through. Males can be identified by their swollen cloacae lined with papillae, while females have noticeably wider bodies when gravid and full of eggs. 
+
+Axolotls have barely visible vestigial teeth; other salamanders only develop these during metamorphosis. Their primary method of feeding is by suction, during which their rakers interlock to close the gill slits. Axolotls use their external gills for respiration; buccal pumping (gulping air from the surface) may also be used to provide oxygen to their lungs. Buccal pumping can occur in a two-stroke manner, pumping air from the mouth to the lungs, or a four-stroke manner, reversing this pathway using compression forces.
+
+The wild type animal (the "natural" form) is brown or tan with gold speckles and an olive undertone. They can subtly alter their color by changing the relative size and thickness of the melanophores, presumably for camouflage. 
+Axolotls have four pigmentation genes; when mutated, they create different color variants. The four most common mutant colors are as follows:
+
+Leucistic: pale pink body, black eyes
+Xanthic: grey body, black eyes
+Albinistic: pale pink or white body, red eyes
+Melanistic: black or dark blue body with no gold speckling or olive tone
+In addition, there is wide individual variability in the size, frequency, and intensity of the gold speckling, and at least one variant leads to the development of a black and white piebald appearance upon reaching maturity. Pet breeders frequently cross the variant colors, and double homozygous mutants are common in the pet trade, especially white/pink animals with pink eyes that are double homozygous mutants for both the albino and leucistic genes.
+The 32 billion base pair long sequence of the axolotl's genome was published in 2018; the largest animal genome completed at the time, it revealed species-specific genetic pathways that may be responsible for limb regeneration. Although the axolotl genome is about ten times the size of the human genome, it encodes a similar number of proteins (23,251, compared with about 20,000 in the human genome). The size difference is mostly explained by a large fraction of repetitive sequences; these also contribute to increased median intron sizes (22,759 bp), which are 13, 16 and 25 times that observed in human (1,750 bp), mouse (1,469 bp) and Tibetan frog (906 bp), respectively.
+
+
+== Physiology ==
+
+
+=== Regeneration ===
+
+The characteristic of the axolotl that attracts the most attention is its unusual healing ability; axolotls do not heal by scarring but are instead capable of tissue regeneration. Entire lost appendages, such as the limbs and tail, can regrow over a period of weeks to months. In certain cases, more vital structures can be regrown, such as tissues of the eye and heart. Axolotls can even restore parts of their central nervous system, including non-vital parts of their brains. They can readily accept transplants from other individuals—including eyes and parts of the brain—restoring these "alien organs" to full functionality. In special cases, axolotls have been able to repair a damaged limb while also generating an additional limb, resulting in an extra appendage that makes them attractive to pet owners as a novelty.
+The three basic requirements for limb regeneration in an axolotl are: (1) the formation of a wound epithelium, (2) the presence of nerve signaling, and (3) the presence of cells from the different axes (lines of orientation) of the affected limb. An epidermis quickly forms to seal the site of the wound.  Over the next few days, signaling from the wound epidermis induces the formation of the blastema, a mass of multipotent but lineage-restricted progenitor cells derived from diverse local cells. The blastema cells divide and grow, eventually undergoing patterning to form the new limb. It is believed that during limb generation, axolotls have a special system to regulate their internal macrophage level and suppress inflammation, as scarring would prevent proper healing and regeneration. However, this belief has been questioned by other studies. 
+A fundamental growth structure credited for the axolotl's ability to regenerate whole limbs in early development is the apical ectodermal ridge (AER), with the apical ectodermal cap (AEC). The AER initiates the growth of appendages in embryos by signaling how they are shaped and extended. Ectodermal cells are needed to form limbs in most tetrapods, amphibians and humans, but unlike most other animals the AEC in the axolotl can send signals through growth hormones to activate blastema cells, which can rebuild whole amputated or damaged limbs or organs.
+
+The axolotl has indeterminate growth, meaning it continues to grow throughout its life. Some consider this trait to be a direct contributor to the axolotl's regenerative ability, which declines with age but does not completely disappear. The ability to regenerate limbs is greatly diminished in metamorphosed individuals.
+
+
+=== Neoteny ===
+
+Most amphibians begin their lives as aquatic animals unable to live on dry land, often called tadpoles. To reach adulthood, they go through a process called metamorphosis, in which they lose their gills and start living on land. The axolotl is unusual in that it has a lack of the thyroid-stimulating hormone that triggers the thyroid to produce thyroxine, which is needed for metamorphosis to take place; instead, the axolotl keeps its gills and lives in water all its life, even after becoming an adult and able to reproduce. The trait of reaching sexual maturity without undergoing metamorphosis is called neoteny.
+The genes responsible for neoteny in laboratory axolotls may have been identified; they are not linked to the genes of wild populations, suggesting artificial selection is the cause of complete neoteny in laboratory and pet axolotls. The genes responsible have been narrowed down to a small chromosomal region called met1, which contains several candidate genes.
+Many other species within the axolotl's genus are also either entirely neotenic or have neotenic populations. Sirens, Necturus mudpuppies, and the troglobitic olm are other examples of neotenic salamanders, although unlike axolotls they cannot be induced to metamorphose by an injection of iodine or thyroxine hormone.
+
+
+=== Metamorphosis ===
+
+Over evolutionary time, the axolotl has lost the ability to naturally undergo metamorphosis. It has retained the capacity to undergo metamorphosis if provided with the necessary hormones through artificial administration. Under modern laboratory conditions, metamorphosis is reliably induced by administering thyroid hormones, including thyroxine, triiodo-L-thyronine, or thyroid-stimulating hormones. 
+Depending on the hormone used for induction, different outcomes may occur. Some hormones, such as triiodo-L-thyronine, can promote regenerative abilities while in some cases failing to produce complete metamorphosis. In contrast, thyroxine can inhibit regenerative abilities and accelerate metamorphosis.
+After an axolotl undergoes hormonally induced metamorphosis and begins living on land, it experiences a number of physiological changes that help it adapt to terrestrial life. These include increased muscle tone in limbs, resorption of gills and fins into the body, the development of eyelids, and a reduction in the skin's permeability to water, allowing the axolotl to remain more effectively hydrated on land. The lungs of an axolotl, though present alongside gills after reaching non-metamorphosed adulthood, develop further during metamorphosis. Axolotls that complete metamorphosis are similar in appearance to the adult plateau tiger salamander, though axolotls have longer toes.
+In the absence of induced metamorphosis, larval axolotls begin absorbing iodide into their thyroid glands at around 30 days post-fertilization. Larval axolotls do produce thyroid hormones from iodide, but the amount appears highly variable. In contrast, adult axolotls do not produce detectable levels of thyroid hormone unless metamorphosis is triggered.
+
+
+== Wild population ==
+
+Axolotls are within the same genus as the tiger salamander (Ambystoma tigrinum), being part of its species complex along with all other Mexican species of Ambystoma. Within the family Ambystomatidae, the closest relative of the axolotl is the Eastern tiger salamander. The axolotl's habitat is like that of most neotenic Ambystoma species: a high-altitude body of water surrounded by a risky terrestrial environment, or other conditions unsuitable for the terrestrial form, with these conditions thought to favor the development of neoteny. However, a population of terrestrial Mexican tiger salamanders occupies and breeds in the axolotl's habitat (the two species being sympatric).
+The axolotl is native to the freshwater lakes of Xochimilco and Chalco in the Valley of Mexico (though the species may have also once inhabited the larger Lakes of Texcoco and Zumpango). Lake Chalco is an unstable ecosystem, often being drained as a flood control measure, and Lake Xochimilco is a remnant of its former self, now existing mainly as canals. The water temperature in Xochimilco rarely rises above 20 °C (68 °F), and may fall to 6–7 °C (43–45 °F) or lower in the winter. A population of Ambystoma inhabiting the artificial lake at Chapultepec was confirmed to contain axolotls; as of 23 October 2019, the extent of occurrence was 467 square kilometres (180 sq mi). Overall, the wild axolotl prefers a system of water channels and deep-water lakes with abundant aquatic vegetation.
+
+
+=== Biology ===
+
+The axolotl is carnivorous; in the wild, it consumes small prey such as mollusks, worms, aquatic insects, other arthropods (such as crayfish), and small fish, as well as other salamanders (including conspecifics). Axolotls locate food by smell and will "snap" at any potential meal, sucking the food into their stomachs with vacuum force.
+The wild axolotl is thought to reach sexual maturity at 1.5 years of age, with a generation length of around 5.5 years. The life expectancy of a wild axolotl is between 10 and 15 years.
+
+
+=== Threats ===
+Axolotls are native only to the Mexican Central Valley, and the population once extended through most of the lakes and wetlands in this region. The axolotl's natural habitat is now limited to Lake Xochimilco as a result of the expansion of Mexico City and is under pressure from the city's growth. The axolotl is on the IUCN Red List of threatened species.
+Surveys conducted in 1998, 2003, and 2008 found populations of 6,000, 1,000, and 100 axolotls per square kilometer, respectively, in Lake Xochimilco. A four-month-long search in 2013 found no surviving individuals in the wild, but one month later two were spotted in a network of canals leading from Xochimilco.
+Lake Xochimilco has poor water quality; tests have revealed a low nitrogen-to-phosphorus ratio and a high concentration of chlorophyll a, indicative of an oxygen-poor environment not well-suited to axolotls. This has been caused by the demands of local industries, such as aquaculture and agriculture, which maintain the lake's water levels through inputs of partially treated wastewater. Intensively used agricultural pesticides eventually enter the lake through runoff, and these contain chemical compounds that sharply increase the mortality rate in axolotl embryos and larvae. Of the surviving embryos and larvae, there is also an increase in morphological, behavioral, and activity abnormalities.
+The dramatic reduction in the native population has led to a significant loss of genetic diversity. This can be dangerous for the remaining population, as it causes increased inbreeding and reduced fitness and adaptive potential. Studies have found indicators of low interpopulation gene flow and higher rates of genetic drift. These are likely the result of multiple "bottleneck" incidents, where a sharp drop in the number of individuals in the population leads to decreased genetic diversity. The offspring produced after bottleneck events have a greater risk of poor fitness and are often less able to adapt. Several bottleneck events may even lead to extinction. Studies have also found high rates of relatedness indicative of inbreeding, which can cause an increase in the presence of deleterious, or harmful, mutations in genes. The detection of introgressed tiger salamander (A. tigrinum) DNA in the laboratory axolotl population raises concerns about the suitability of the captive population as an "ark" for potential reintroduction purposes.
+Another factor that threatens the population is the introduction of invasive fish species, such as the Nile tilapia and the common carp. These fish eat the axolotls' young and compete for their food. The presence of these species has changed axolotl behavior, causing them to be less active in an effort to avoid predation. This reduced activity greatly impacts the axolotl's foraging and mating opportunities.
+The fungus Batrachochytrium dendrobatidis has been detected in axolotls; this fungus causes the disease chytridiomycosis in amphibians and is a major concern for amphibian conservation worldwide. However, the axolotl displays resistance to both B. dendrobatidis and B. salamandrivorans, so chytridiomycosis is thought not to be a threat to this species.
+
+
+=== Conservation efforts ===
+The condition of the native axolotl population has improved little over the years. Many scientists are focusing their conservation efforts on the translocation of captive-bred individuals into new habitats or their reintroduction into Lake Xochimilco. Studies have shown that axolotls born in captivity and raised in a semi-natural environment are capable of surviving in the wild, catching prey and escaping predators with moderate success. These captive-bred individuals may be introduced into unpolluted bodies of water or returned to Lake Xochimilco; however, with the amount of pollution in the lake, the presence of invasive species and the region's continuing urbanization, the translocated axolotls might eventually have the same fate as the wild population.
+The Laboratorio de Restauracion Ecologica (transl. Laboratory of Ecological Restoration) of the National Autonomous University of Mexico has built up a population of 100 captive-bred axolotls, as of 2021. These are mostly used for research, but there are plans to establish a viable population in a semi-artificial wetland inside the university.
+A 2025 study confirmed the viability of releasing captive-bred axolotls into the wild, with recaptured individuals having gained weight since their release. However, this practice risks losing the axolotls through predation, as several of those released were preyed on by great egrets.
+
+
+== Relation to humans ==
+
+
+=== Research history ===
+German naturalist and explorer Alexander von Humboldt noted in the 19th century that the Mexicans, having been vanquished by the Spanish Empire, lived "in great want, compelled to feed on roots of aquatic plants, insects and a problematical reptile called axolotl".
+In 1863, a shipment of 34 adult axolotls was sent from Mexico City to the Jardin des Plantes in Paris, from which thousands of specimens were captive-bred and distributed around Europe for scientific research. Unaware of their neoteny, French zoologist Auguste Duméril was surprised when, instead of the axolotl, he found in the vivarium a new species, similar to the salamander. This discovery was the starting point of research about neoteny. It is not certain that Ambystoma velasci specimens were not included in the original shipment.
+In Prague, the Czech medical doctor Vilém Laufberger used thyroid hormone injections to induce an axolotl to grow into a terrestrial adult salamander. Unaware that it had already been carried out, Englishman Julian Huxley repeated the experiment using ground animal thyroid glands. Since then, experiments have often involved the injection of iodine or various thyroid hormones to induce metamorphosis.
+
+
+=== Use as a model organism ===
+
+Bred in captivity in large numbers, the axolotl is used extensively in research as a model organism. They are especially easy to breed compared with other salamanders in the Ambystomatidae family, which are rarely captive-bred because of the husbandry demands of terrestrial life. One attractive feature of the axolotl for research purposes is the large and easily manipulated embryo, which allows viewing of the full development of a vertebrate. Axolotls are used in heart defect studies due to the presence of a mutant gene that causes heart failure in embryos. Since the axolotl embryo survives almost to hatching with no heart function, the defect is very observable. Further research has been conducted to examine the axolotl's heart as a model of a single human ventricle and excessive trabeculation. The axolotl is also considered an ideal animal model for the study of neural tube closure due to the similarities between human and axolotl neural plate and tube formation; the axolotl's neural tube, unlike that of a frog, is not hidden under a layer of superficial epithelium. There are additional mutations affecting other organ systems, some of which are not yet well characterized.
+The regenerative abilities of the axolotl have led to its use as a model for the development of limbs in vertebrates, with the goal of understanding how humans can achieve better ways to heal from serious injuries. This also makes the species an ideal model organism for studying the properties of stem cells and the process of neoteny. Current research can record specific examples of the axolotl's regenerative properties through tracking cell fates and behaviors, lineage tracing from skin triploid cell grafts, pigmentation imaging, electroporation, tissue clearing and lineage tracing from dye labeling. The newer technologies of germline modification and transgenesis are better suited for live imaging the regenerative processes that occur for axolotls. 
+In a 2025 study, scientists found a new method of inserting and activating the genes inside the axolotl's brain and nervous system using special, harmless viruses called adeno-associated viruses (AAVs). It had previously been difficult for researchers to make specific genes work inside the axolotl, but this discovery allows them to explore how the axolotl's nervous system helps it regrow body parts such as the brain and spinal cord. Additionally, they found that the axolotl's nervous system has a unique two-way communication between the brain and eye.
+The genetics of the color variants of the axolotl have also been widely studied.
+
+
+=== Captive care ===
+
+The axolotl is a popular exotic pet like its relative, the tiger salamander (Ambystoma tigrinum). Most axolotls under human care descended from a single group of under 36 individuals, with notable genetic differences from the wild population. Like all poikilothermic organisms, lower temperatures result in slower metabolism and reduced appetite. Temperatures at approximately 16 °C (61 °F) to 18 °C (64 °F) are suggested for captive axolotls to ensure sufficient food intake; temperatures higher than 24 °C (75 °F) may lead to metabolic rate increase, also causing stress and eventually death. Chlorine, commonly added to tap water, is harmful to axolotls. A single axolotl typically requires a 150-litre (40-US-gallon) tank. Axolotls spend the majority of the time at the bottom of their tanks.
+In captivity, axolotls eat a variety of readily available foods, including trout and salmon pellets, frozen or live bloodworms, earthworms, and waxworms. Axolotls can also eat feeder fish, but care should be taken as fish may contain parasites.
+Substrates are another important consideration for captive axolotls, as axolotls (like other amphibians and reptiles) tend to ingest bedding material together with food and are commonly prone to gastrointestinal obstruction and foreign body ingestion. Some common substrates used for animal enclosures can be harmful for amphibians and reptiles. Gravel (common in aquarium use) should not be used, and is recommended that any sand consists of smooth particles with a grain size of under 1mm. One guide to axolotl care for laboratories notes that bowel obstructions are a common cause of death, and recommends that no items with a diameter below 3 cm (or approximately the size of the animal's head) should be available to the animal.
+There is some evidence that axolotls might seek out appropriately-sized gravel for use as gastroliths based on experiments conducted at the University of Manitoba axolotl colony. As there is no conclusive evidence pointing to gastrolith use, gravel should be avoided due to the high risk of impaction.
+Salts, such as Holtfreter's solution, are often added to the water to prevent infection. Among hobbyists, the process of artificially inducing metamorphosis can often result in death during or even following a successful attempt, and so casual hobbyists are generally discouraged from attempting to induce metamorphosis in pet axolotls. Morphed pet axolotls should be given solid footholds in their enclosure to satisfy their need for land. They should not be given live animals as food.
+
+
+=== Cultural significance ===
+
+The species is named after Xolotl, the Aztec god of fire and lightning, who transformed himself into an axolotl to avoid being sacrificed by fellow gods. Axolotls continue to play a substantial cultural role in Mexico. For example, they appear in Diego Rivera's 1951 mural Agua, el origen de la vida (Water, the Origin of Life) at the Cárcamo de Dolores in Chapultepec Park, as well as in a number of murals throughout Mexico City. It became the official emoji of Mexico City in 2017. 
+In 2021, Mexico released a new design for the 50-peso banknote featuring an axolotl on its reverse. It was recognized as "Bank Note of the Year" by the International Bank Note Society. The banknote has become a collectable item because of its design; the Bank of Mexico reported in 2025 that up to 50 million were being kept out of circulation, as millions of people were choosing to hoard the notes rather than spend them.
+
+In Japan, the creatures are commonly known as "wooper loopers" (ウーパールーパー) following a 1980s marketing campaign by Nissin Foods featuring an axolotl with that name. In 1999, the video games Pokémon Gold and Silver, made by Japanese developer Game Freak, introduced a Pokémon named Wooper, which is directly based on an axolotl. Additionally, in 2002, Pokémon Ruby and Sapphire introduced the Pokémon Mudkip and its evolutions, which take some visual inspiration from axolotls. 
+Starting in the late 20th and early 21st century, the axolotl became popularized as a cultural icon, with its likeness appearing in or inspiring various aspects of contemporary media, such as television shows, movies, or video games. Axolotls were added to the video game Minecraft in 2020 (depicted as troglofauna in-game), following Mojang Studios' trend of incorporating endangered species to raise awareness, and they were included in its spin-offs Minecraft: Dungeons and Lego Minecraft. In the How to Train Your Dragon movie franchise, the dragon Toothless was also modeled after axolotls. They also feature prominently in the game Axie Infinity.
+Julio Cortázar wrote a short story titled "Axolotl", in which the narrator encounters axolotls in the aquarium at the Jardin des Plantes de Paris.
+In 2019, a star in the equatorial constellation of Cetus was named Axólotl.
+
+
+
+### SOURCE S2: Neoteny
+https://en.wikipedia.org/wiki/Neoteny
+
+Neoteny
+https://en.wikipedia.org/wiki/Neoteny
+
+Neoteny ( ), also called juvenilization, is the delaying or slowing of the physiological or somatic development of an organism, typically an animal. Neoteny in modern humans is more significant than in other primates. In progenesis or paedogenesis, sexual development is accelerated.
+Both neoteny and progenesis result in paedomorphism (as having the form typical of children) or paedomorphosis (changing towards forms typical of children), a type of heterochrony. It is the retention in adults of traits previously seen only in the young. Such retention is important in evolutionary biology, domestication, and evolutionary developmental biology. Some authors define paedomorphism as the retention of larval traits, as seen in salamanders.
+
+
+== History and etymology ==
+
+Julius Kollmann created the term "neoteny" in 1885 after he described the axolotl's maturation while remaining in a tadpole-like aquatic stage complete with gills, unlike other adult amphibians like frogs and toads.
+The word neoteny is borrowed from the German Neotenie, the latter constructed by Kollmann from the Greek νέος (neos, "young") and τείνειν (teínein, "to stretch, to extend"). The adjective is either "neotenic" or "neotenous". For the opposite of "neotenic", different authorities use either "gerontomorphic" or "peramorphic". Bogin points out that Kollmann had intended the meaning to be "retaining youth", but had evidently confused the Greek teínein with the Latin tenere, which had the meaning he wanted, "to retain", so that the new word would mean "the retaining of youth (into adulthood)".
+In 1926, Louis Bolk described neoteny as the major process in humanization. In his 1977 book Ontogeny and Phylogeny, Stephen Jay Gould noted that Bolk's account constituted an attempted justification for "scientific" racism and sexism, but acknowledged that Bolk had been right in the core idea that humans differ from other primates in becoming sexually mature in an infantile stage of body development.
+
+
+== In humans ==
+
+Neoteny in humans is the slowing or delaying of body development, compared to non-human primates, resulting in features such as a large head, a flat face, and relatively short arms. These neotenic changes may have been brought about by sexual selection in human evolution. In turn, they may have permitted the development of human capacities such as emotional communication. Some evolutionary theorists have proposed that neoteny was a key feature in human evolution. J. B. S. Haldane states a "major evolutionary trend in human beings" is "greater prolongation of childhood and retardation of maturity." Delbert D. Thiessen said that "neoteny becomes more apparent as early primates evolved into later forms" and that primates have been "evolving toward flat face." Doug Jones argued that human evolution's trend toward neoteny may have been caused by sexual selection in human evolution for neotenous facial traits in women by men with the resulting neoteny in male faces being a "by-product" of sexual selection for neotenous female faces.
+
+
+== In domestic animals ==
+
+Neoteny is seen in domesticated animals such as dogs and mice. This is because there are more resources available, less competition for those resources, and with the lowered competition the animals expend less energy obtaining those resources. This allows them to mature and reproduce more quickly than their wild counterparts. The environment that domesticated animals are raised in determines whether or not neoteny is present in them. Evolutionary neoteny can arise when those conditions occur, and a species becomes sexually mature ahead of its "normal development". Another explanation for neoteny in domesticated animals is selection for behavioral characteristics. Behavior is linked to genetics, which means that when a behavioral trait is selected for, a physical trait may be selected for due to mechanisms like linkage disequilibrium. Often, juvenile behaviors are selected for to more easily domesticate a species; aggressiveness often comes with adulthood when there is a need to compete for resources. Traits that may become neotenized due to decreased aggression may be a shorter muzzle and smaller size. Common neotenous physical traits in domesticated animals (mainly rabbits, dogs, pigs, ferrets, and cats) include floppy ears, changes in the reproductive cycle, curly tails, piebald coloration, fewer or shortened vertebra, large eyes, rounded forehead, large ears, and shortened muzzle.
+
+When the role of dogs expanded from just being working dogs to include companions, humans started selectively breeding dogs for morphological neoteny, which "strengthened the human-canine bond." Humans bred dogs to have more "juvenile physical traits" as adults, such as short snouts and wide-set eyes which are associated with puppies because people usually consider these traits to be more attractive. Some breeds of dogs with short snouts and broad heads such as the Komondor, Saint Bernard and Maremma Sheepdog are more morphologically neotenous than other breeds of dogs. Cavalier King Charles Spaniels are an example of selection for neoteny because they exhibit large eyes, pendant-shaped ears and compact feet, giving them a morphology similar to puppies as adults.
+In 2004, a study that used 310 wolf skulls and over 700 dog skulls representing 100 breeds concluded that the evolution of dog skulls can generally not be described by heterochronic processes such as neoteny, although some pedomorphic dog breeds have skulls that resemble the skulls of juvenile wolves. By 2011, the findings by the same researcher were simply "Dogs are not paedomorphic wolves."
+
+
+== In other animals ==
+
+Partial neoteny, as in the frog Lithobates clamitans, is the retention of the larval form beyond the usual age of maturation, with possible sexual development (progenesis) and eventual maturation into the adult form. Full neoteny is seen in Ambystoma mexicanum (the axolotl) and some populations of tiger salamander (Ambystoma tigrinum), which remain in larval form throughout their lives.
+Neoteny is an ancient, pervasive phenomenon: in urodeles, many extant taxa are neotenic, and both morphological  and histological data suggest that the Middle Jurassic taxon Marmorerpeton was neotenic.
+Two environments which favor neoteny are high altitudes and cool temperatures, because neotenous individuals have more fitness than individuals which metamorphose into an adult form. The energy required for metamorphosis detracts from individual fitness, and neotenous individuals can utilize available resources more easily. This trend is seen in a comparison of salamander species at lower and higher altitudes; in a cool, high-altitude environment, neotenous individuals survive more and are more fecund than those which metamorphose into adult form. Insects in cooler environments tend to exhibit neoteny in flight because wings have a high surface area and lose heat quickly; in those habitats, it is disadvantageous for insects to metamorphose into adults.
+
+
+=== Amphibians ===
+Many species of salamander, and other amphibians, are environmentally neotenous. Axolotl and olm retain their gills and juvenile aquatic form throughout adulthood, in full neoteny. Gills which are kept after maturation are a common juvenile characteristic in amphibians, such as the tiger salamander and rough-skinned newt.
+Lithobates clamitans is partially neotenous, delaying maturation during the winter as fewer resources are available, and it can find resources more easily in its larval form. This encompasses both of the main causes of neoteny; the energy required to survive in the winter as a newly-formed adult is too great, so the organism exhibits neotenous characteristics until it can better survive as an adult.
+Many species of mole salamander are neotenous. In the northwestern salamander (Ambystoma gracile), high altitude is the environmental cause of neoteny.
+Neoteny occurs in all salamander families. It seems to be a survival mechanism in environments with little iodine. In these circumstances, salamanders can reproduce and survive in the form of a smaller larval stage, which is aquatic and requires less food compared to terrestrial adults. If salamander larvae ingest a sufficient amount of iodine, they quickly metamorphose, gaining the ability to disperse across dry land.
+
+
+=== Arthropods ===
+
+Neoteny is commonly seen in flightless insects, such as the females of the order Strepsiptera. Flightlessness in insects has evolved separately a number of times; factors which may have contributed to the separate evolution of flightlessness are high altitude, geographic isolation (islands), and low temperatures. Under these environmental conditions, dispersal would be disadvantageous; heat is lost more rapidly through wings in colder climates. The females of certain insect groups become sexually mature without metamorphosis, and some do not develop wings; these are termed larviform females. Flightlessness in some female insects has been linked to higher fecundity. Aphids are an example of insects which may never develop wings, depending on their environment. If resources are abundant on a host plant, there is no need to grow wings and disperse. If resources become diminished, their offspring may develop wings to disperse to other host plants.
+In some groups, such as the insect families Gerridae, Delphacidae and Carabidae, energy costs result in neoteny; many species in these families have small, neotenous wings or none at all. Some cricket species shed their wings in adulthood; in the genus Ozopemon, males (thought to be the first example of neoteny in beetles) are significantly smaller than females due to inbreeding. In the termite Kalotermes flavicollis, neoteny is seen in molting females.
+Neoteny is also found in a few species of the isopod family Ischnomesidae, which live in the deep ocean.
+
+
+=== Amniotes ===
+Several birds, such as the manakins Chiroxiphia linearis and Chiroxiphia caudata, exhibit partial neoteny. The males of both species retain juvenile plumage into adulthood, losing it when they are fully mature.
+Bonobos share many physical characteristics with humans, including neotenous skulls. The shape of their skull does not change into adulthood (only increasing in size), due to sexual dimorphism and an evolutionary change in the timing of development.
+
+
+== Subcellular neoteny ==
+Neoteny is usually used to describe animal development; however, neoteny is also seen in the cell organelles. It was suggested that subcellular neoteny could explain why sperm cells have atypical centrioles. One of the two sperm centrioles of fruit fly exhibit the retention of "juvenile" centriole structure, which can be described as centriolar "neoteny". This neotenic, atypical centriole is known as the Proximal Centriole-Like. Typical centrioles form via a step by step process in which a cartwheel forms, then develops to become a procentriole, and further matures into a centriole. The neotenic centriole of fruit fly resembles an early procentriole.
+
+
+
+### SOURCE S3: Regeneration (biology)
+https://en.wikipedia.org/wiki/Regeneration_(biology)
+
+Regeneration (biology)
+https://en.wikipedia.org/wiki/Regeneration_(biology)
+
+Regeneration in biology is the process of renewal, restoration, and tissue growth that makes genomes, cells, organisms, and ecosystems resilient to natural fluctuations or events that cause disturbance or damage. Every species is capable of regeneration, from bacteria to humans. Regeneration can either be complete where the new tissue is the same as the lost tissue, or incomplete after which the necrotic tissue becomes fibrotic.
+At its most elementary level, regeneration is mediated by the molecular processes of gene regulation and involves the cellular processes of cell proliferation, morphogenesis and cell differentiation. Regeneration in biology, however, mainly refers to the morphogenic processes that characterize the phenotypic plasticity of traits allowing multi-cellular organisms to repair and maintain the integrity of their physiological and morphological states. Above the genetic level, regeneration is fundamentally regulated by asexual cellular processes. Regeneration is different from reproduction. For example, hydra perform regeneration but reproduce by the method of budding.
+The regenerative process occurs in two multi-step phases: the preparation phase and the redevelopment phase. Regeneration begins with an amputation which triggers the first phase. Right after the amputation, migrating epidermal cells form a wound epithelium which thickens, through cell division, throughout the first phase to form a cap around the site of the wound. The cells underneath this cap then begin to rapidly divide and form a cone shaped end to the amputation known as a blastema. Included in the blastema are skin, muscle, and cartilage cells that de-differentiate and become similar to stem cells in that they can become multiple types of cells. Cells differentiate to the same purpose they originally filled meaning skin cells again become skin cells and muscle cells become muscles. These de-differentiated cells divide until enough cells are available at which point they differentiate again and the shape of the blastema begins to flatten out. It is at this point that the second phase begins, the redevelopment of the limb. In this stage, genes signal to the cells to differentiate themselves and the various parts of the limb are developed. The end result is a limb that looks and operates identically to the one that was lost, usually without any visual indication that the limb is newly generated.
+The hydra and the planarian flatworm have long served as model organisms for their highly adaptive regenerative capabilities. Once wounded, their cells become activated and restore the organs back to their pre-existing state. The Caudata ("urodeles"; salamanders and newts), an order of tailed amphibians, is possibly the most adept vertebrate group at regeneration, given their capability of regenerating limbs, tails, jaws, eyes, and a variety of internal structures. The regeneration of organs is a common and widespread adaptive capability among metazoan creatures. In a related context, some animals are able to reproduce asexually through fragmentation, budding, or fission. A planarian parent, for example, will constrict, split in the middle, and each half generates a new end to form two clones of the original.
+Echinoderms (such as the sea star), crayfish, many reptiles, and amphibians exhibit remarkable examples of tissue regeneration. The case of autotomy, for example, serves as a defensive function as the animal detaches a limb or tail to avoid capture. After the limb or tail has been autotomized, cells move into action and the tissues will regenerate. In some cases a shed limb can itself regenerate a new individual. Limited regeneration of limbs occurs in most fishes and salamanders, and tail regeneration takes place in larval frogs and toads (but not adults). The whole limb of a salamander or a triton will grow repeatedly after amputation. In reptiles, chelonians, crocodilians and snakes are unable to regenerate lost parts, but many (not all) kinds of lizards, geckos and iguanas possess regeneration capacity in a high degree. Usually, it involves dropping a section of their tail and regenerating it as part of a defense mechanism. While escaping a predator, if the predator catches the tail, it will disconnect.
+
+
+== Ecosystems ==
+
+Ecosystems can be regenerative. Following a disturbance, such as a fire or pest outbreak in a forest, pioneering species will occupy, compete for space, and establish themselves in the newly opened habitat. The new growth of seedlings and community assembly process is known as regeneration in ecology.
+
+
+== Types ==
+It is useful to distinguish between two types of regeneration by the triggering circumstances, physiological (homeostatic: cell renewal during normal aging) and reparative (to restore function after injury or loss). Mammals are usually quite adept at the former and has limited capability form the latter. Among reparative regeneration, there are several types in animals:
+
+Epimorphosis, where proliferation precedes development of new tissue. It can be further divided into:
+Epimorphic or compensatory regeneration, which is largely independent of stem cells and relies on the direct recruitment and proliferation of differentiated cells, such as in liver regeneration by hepatocyte proliferation. This restores the volume of the liver, but not its shape.
+Blastema-mediated epimorphic regeneration, where extreme injury leads to local recruitment of lineage-restricted progenitor cells into a blastema. The blastema would then mature, grow, and reshape to replace the missing structure. This restores the shape of the missing body part. It is seen in limb regrowth in salamanders and full-thickness skin injury in mammals (e.g. human fingertip regeneration). The progenitor cells generally come from proliferation of existing progenitors and/or de-differentiation of mature tissue.
+Morphallaxis, where existing tissue is re-patterned with little new growth. Common in invertebrates.
+
+
+=== Cellular molecular fundamentals ===
+Pattern formation in the morphogenesis of an animal is regulated by genetic induction factors that put cells to work after damage has occurred. Neural cells, for example, express growth-associated proteins, such as GAP-43, tubulin, actin, an array of novel neuropeptides, and cytokines that induce a cellular physiological response to regenerate from the damage. Many of the genes that are involved in the original development of tissues are reinitialized during the regenerative process. Cells in the primordia of zebrafish fins, for example, express four genes from the homeobox msx family during development and regeneration.
+
+
+=== Tissues ===
+"Strategies include the rearrangement of pre-existing tissue, the use of adult somatic stem cells and the dedifferentiation and/or transdifferentiation of cells, and more than one mode can operate in different tissues of the same animal. All these strategies result in the re-establishment of appropriate tissue polarity, structure and form." During the developmental process, genes are activated that serve to modify the properties of cell as they differentiate into different tissues. Development and regeneration involves the coordination and organization of populations cells into a blastema, which is "a mound of stem cells from which regeneration begins". Dedifferentiation of cells means that they lose their tissue-specific characteristics as tissues remodel during the regeneration process. This should not be confused with the transdifferentiation of cells which is when they lose their tissue-specific characteristics during the regeneration process, and then re-differentiate to a different kind of cell.
+
+
+== In animals ==
+
+
+=== Arthropods ===
+
+
+==== Limb regeneration ====
+Many arthropods can regenerate limbs and other appendages following either injury or autotomy. Regeneration capacity is constrained by the developmental stage and ability to molt.
+Crustaceans, which continually molt, can regenerate throughout their lifetimes. While molting cycles are generally hormonally regulated, limb amputation induces premature molting.
+Hemimetabolous insects such as crickets can regenerate limbs as nymphs, before their final molt.
+Holometabolous insects can regenerate appendages as larvae prior to the final molt and metamorphosis. Beetle larvae, for example, can regenerate amputated limbs. Fruit fly larvae do not have limbs but can regenerate their appendage primordia, imaginal discs. In both systems, the regrowth of the new tissue delays pupation.
+Mechanisms underlying appendage limb regeneration in insects and crustaceans are highly conserved. During limb regeneration species in both taxa form a blastema that proliferates and grows to repattern the missing tissue.
+
+
+==== Venom regeneration ====
+Arachnids, including scorpions, are known to regenerate their venom, although the content of the regenerated venom is different from the original venom during its regeneration, as the venom volume is replaced before the active proteins are all replenished.
+
+
+==== Fruit fly model ====
+The fruit fly Drosophila melanogaster is a useful model organism to understand the molecular mechanisms that control regeneration, especially gut and germline regeneration. In these tissues, resident stem cells continually renew lost cells. The Hippo signaling pathway was discovered in flies and was found to be required for midgut regeneration. Later, this conserved signaling pathway was also found to be essential for regeneration of many mammalian tissues, including heart, liver, skin, and lung, and intestine.
+
+
+=== Annelids ===
+Many annelids (segmented worms) are capable of regeneration. For example, Chaetopterus variopedatus and Branchiomma nigromaculata can regenerate both anterior and posterior body parts after latitudinal bisection. The relationship between somatic and germline stem cell regeneration has been studied at the molecular level in the annelid Capitella teleta. Leeches, however, appear incapable of segmental regeneration. Furthermore, their close relatives, the branchiobdellids, are also incapable of segmental regeneration. However, certain individuals, like the lumbriculids, can regenerate from only a few segments. Segmental regeneration in these animals is epimorphic and occurs through blastema formation. Segmental regeneration has been gained and lost during annelid evolution, as seen in oligochaetes, where head regeneration has been lost three separate times.
+Along with epimorphosis, some polychaetes like Sabella pavonina experience morphallactic regeneration. Morphallaxis involves the de-differentiation, transformation, and re-differentation of cells to regenerate tissues. How prominent morphallactic regeneration is in oligochaetes is currently not well understood. Although relatively under-reported, it is possible that morphallaxis is a common mode of inter-segment regeneration in annelids. Following regeneration in L. variegatus, past posterior segments sometimes become anterior in the new body orientation, consistent with morphallaxis.
+Following amputation, most annelids are capable of sealing their body via rapid muscular contraction. Constriction of body muscle can lead to infection prevention. In certain species, such as Limnodrilus, autolysis can be seen within hours after amputation in the ectoderm and mesoderm. Amputation is also thought to cause a large migration of cells to the injury site, and these form a wound plug.
+
+
+=== Echinoderms ===
+Tissue regeneration is widespread among echinoderms and has been well documented in starfish (Asteroidea), sea cucumbers (Holothuroidea), and sea urchins (Echinoidea). Appendage regeneration in echinoderms has been studied since at least the 19th century. In addition to appendages, some species can regenerate internal organs and parts of their central nervous system. In response to injury starfish can autotomize damaged appendages. Autotomy is the self-amputation of a body part, usually an appendage.  Depending on severity, starfish will then go through a four-week process where the appendage will be regenerated. Some species must retain mouth cells to regenerate an appendage, due to the need for energy. The first organs to regenerate, in all species documented to date, are associated with the digestive tract. Thus, most knowledge about visceral regeneration in holothurians concerns this system.
+
+
+=== Planaria (Platyhelminthes) ===
+Regeneration research using Planarians began in the late 1800s and was popularized by T.H. Morgan at the beginning of the 20th century. Alejandro Sanchez-Alvarado and Philip Newmark transformed planarians into a model genetic organism in the beginning of the 20th century to study the molecular mechanisms underlying regeneration in these animals. Planarians exhibit an extraordinary ability to regenerate lost body parts. For example, a planarian split lengthwise or crosswise will regenerate into two separate individuals. In one experiment, T.H. Morgan found that a piece corresponding to 1/279th of a planarian or a fragment with as few as 10,000 cells can successfully regenerate into a new worm within one to two weeks. After amputation, stump cells form a blastema formed from neoblasts, pluripotent cells found throughout the planarian body. New tissue grows from neoblasts with neoblasts comprising between 20 and 30% of all planarian cells. Recent work has confirmed that neoblasts are totipotent since one single neoblast can regenerate an entire irradiated animal that has been rendered incapable of regeneration. In order to prevent starvation a planarian will use their own cells for energy, this phenomenon is known as de-growth.
+
+
+=== Amphibians ===
+Limb regeneration in the axolotl and newt has been extensively studied and researched. Although researchers have developed genetically altered axolotls, live cell imaging remains difficult due to the large size of adult axolotls. To fix this issue, they use small juvenile axolotls, focus on smaller amputations like digits, and reduce light distortion caused by refraction in water by using iodixanol, a substance that is safe for living cells and tissues. The nineteenth century studies of this subject are reviewed in Holland (2021). Urodele amphibians, such as salamanders and newts, display the highest regenerative ability among tetrapods. As such, they can fully regenerate their limbs, tail, jaws, and retina via epimorphic regeneration leading to functional replacement with new tissue. Salamander limb regeneration occurs in two main steps. First, the local cells dedifferentiate at the wound site into progenitor to form a blastema. Second, the blastemal cells will undergo cell proliferation, patterning, cell differentiation and tissue growth using similar genetic mechanisms that deployed during embryonic development. Ultimately, blastemal cells will generate all the cells for the new structure.
+
+After amputation, the epidermis migrates to cover the stump in 1–2 hours, forming a structure called the wound epithelium (WE). Epidermal cells continue to migrate over the WE, resulting in a thickened, specialized signaling center called the apical epithelial cap (AEC). Over the next several days there are changes in the underlying stump tissues that result in the formation of a blastema (a mass of dedifferentiated proliferating cells). As the blastema forms, pattern formation genes – such as HoxA and HoxD – are activated as they were when the limb was formed in the embryo. The positional identity of the distal tip of the limb (i.e. the autopod, which is the hand or foot) is formed first in the blastema. Intermediate positional identities between the stump and the distal tip are then filled in through a process called intercalation. Motor neurons, muscle, and blood vessels grow with the regenerated limb, and reestablish the connections that were present prior to amputation. The time that this entire process takes varies according to the age of the animal, ranging from about a month to around three months in the adult and then the limb becomes fully functional. Researchers at Australian Regenerative Medicine Institute at Monash University have published that when macrophages, which eat up material debris, were removed, salamanders lost their ability to regenerate and formed scarred tissue instead. The axolotl salamander Ambystoma mexicanum, an organism with exceptional limb regenerative capabilities, likely undergoes epigenetic alterations in its blastema cells that enhance expression of genes involved in limb regeneration. The Axolotl has very little blood and has an excess of epidermal cells. This allows the affected area to then flourish with epidermal cells and continued gene expression allows the area to regenerate to its natural being.
+In spite of the historically few researchers studying limb regeneration, remarkable progress has been made recently in establishing the neotenous amphibian the axolotl (Ambystoma mexicanum) as a model genetic organism. This progress has been facilitated by advances in genomics, bioinformatics, and somatic cell transgenesis in other fields, that have created the opportunity to investigate the mechanisms of important biological properties, such as limb regeneration, in the axolotl. The Ambystoma Genetic Stock Center (AGSC) is a self-sustaining, breeding colony of the axolotl supported by the National Science Foundation as a Living Stock Collection. Located at the University of Kentucky, the AGSC is dedicated to supplying genetically well-characterized axolotl embryos, larvae, and adults to laboratories throughout the United States and abroad. An NIH-funded NCRR grant has led to the establishment of the Ambystoma EST database, the Salamander Genome Project (SGP) that has led to the creation of the first amphibian gene map and several annotated molecular data bases, and the creation of the research community web portal. In 2022, a first spatiotemporal map revealed key insights about axolotl brain regeneration, also providing the interactive Axolotl Regenerative Telencephalon Interpretation via Spatiotemporal Transcriptomic Atlas.
+
+
+==== Frog model ====
+Anurans (frogs) can only regenerate their limbs during embryonic development. Reactive oxygen species (ROS) appear to be required for a regeneration response in the anuran larvae. ROS production is essential to activate the Wnt signaling pathway, which has been associated with regeneration in other systems.
+Once the limb skeleton has developed in frogs, regeneration does not occur (Xenopus can grow a cartilaginous spike after amputation). The adult Xenopus laevis is used as a model organism for regenerative medicine. In 2022, a cocktail of drugs and hormones (1,4-DPCA, BDNF, growth hormone, resolvin D5, and retinoic acid), in a single dose lasting 24 hours, was shown to trigger long-term leg regeneration in adult X. laevis. Instead of a single spike, a paddle-shaped growth is obtained at the end of the limb by 18 months.
+
+
+=== Hydra ===
+Hydra is a genus of freshwater polyp in the phylum Cnidaria with highly proliferative stem cells that gives them the ability to regenerate their entire body. Any fragment larger than a few hundred epithelial cells that is isolated from the body has the ability to regenerate into a smaller version of itself. The high proportion of stem cells in the hydra supports its efficient regenerative ability.
+Regeneration among hydra occurs as foot regeneration arising from the basal part of the body, and head regeneration, arising from the apical region. Regeneration tissues that are cut from the gastric region contain polarity, which allows them to distinguish between regenerating a head in the apical end and a foot in the basal end so that both regions are present in the newly regenerated organism. Head regeneration requires complex reconstruction of the area, while foot regeneration is much simpler, similar to tissue repair. In both foot and head regeneration, however, there are two distinct molecular cascades that occur once the tissue is wounded: early injury response and a subsequent, signal-driven pathway of the regenerating tissue that leads to cellular differentiation. This early-injury response includes epithelial cell stretching for wound closure, the migration of interstitial progenitors towards the wound, cell death, phagocytosis of cell debris, and reconstruction of the extracellular matrix.
+Regeneration in hydra has been defined as morphallaxis, the process where regeneration results from remodeling of existing material without cellular proliferation. If a hydra is cut into two pieces, the remaining severed sections form two fully functional and independent hydra, approximately the same size as the two smaller severed sections. This occurs through the exchange and rearrangement of soft tissues without the formation of new material.
+During Hydra head regeneration there are coordinated gene expression and chromatin regulation changes. An enhancer is a short DNA sequence (50–1500 base pairs) that can be bound by transcription factors to increase the transcription of a particular gene. In the enhancer regions that are activated during head regeneration, a set of transcription factor motifs commonly occur that appear to facilitate coordinated gene expression.
+
+
+=== Aves (birds) ===
+Owing to a limited literature on the subject, birds are believed to have very limited regenerative abilities as adults. Some studies on roosters have suggested that birds can adequately regenerate some parts of the limbs and depending on the conditions in which regeneration takes place, such as age of the animal, the inter-relationship of the injured tissue with other muscles, and the type of operation, can involve complete regeneration of some musculoskeletal structure. Werber and Goldschmidt (1909) found that the goose and duck were capable of regenerating their beaks after partial amputation and Sidorova (1962) observed liver regeneration via hypertrophy in roosters. Birds are also capable of regenerating the hair cells in their cochlea following noise damage or ototoxic drug damage. Despite this evidence, contemporary studies suggest reparative regeneration in avian species is limited to periods during embryonic development. An array of molecular biology techniques have been successful in manipulating cellular pathways known to contribute to spontaneous regeneration in chick embryos. For instance, removing a portion of the elbow joint in a chick embryo via window excision or slice excision and comparing joint tissue specific markers and cartilage markers showed that window excision allowed 10 out of 20 limbs to regenerate and expressed joint genes similarly to a developing embryo. In contrast, slice excision did not allow the joint to regenerate due to the fusion of the skeletal elements seen by an expression of cartilage markers.
+Similar to the physiological regeneration of hair in mammals, birds can regenerate their feathers in order to repair damaged feathers or to attract mates with their plumage. Typically, seasonal changes that are associated with breeding seasons will prompt a hormonal signal for birds to begin regenerating feathers. This has been experimentally induced using thyroid hormones in the Rhode Island Red Fowls.
+
+
+=== Mammals ===
+
+Mammals are capable of cellular and physiological regeneration, but have generally poor reparative regenerative ability across the group. Examples of physiological regeneration in mammals include epithelial renewal (e.g., skin and intestinal tract), red blood cell replacement, antler regeneration and hair cycling. Male deer lose their antlers annually during the months of January to April then through regeneration are able to regrow them as an example of physiological regeneration. A deer antler is the only appendage of a mammal that can be regrown every year. The regenerative properties of deer antlers have also been applied experimentally to repair bone defects in mice through the use of a bone graft. This graft made use of a decellularized antler scaffold and extra-cellular vesicles originating from antler blastema progenitor cells.
+While reparative regeneration is a rare phenomenon in mammals, it does occur. A well-documented example is regeneration of the digit tip distal to the nail bed. Reparative regeneration has also been observed in rabbits, pikas and African spiny mice. In 2012, researchers discovered that two species of African spiny mice, Acomys kempi and Acomys percivali, were capable of completely regenerating the autotomically released or otherwise damaged tissue. These species can regrow hair follicles, skin, sweat glands, fur and cartilage. In addition to these two species, subsequent studies demonstrated that Acomys cahirinus could regenerate skin and excised tissue in the ear pinna.
+Despite these examples, it is generally accepted that adult mammals have limited regenerative capacity compared to most vertebrate embryos/larvae, adult salamanders and fish. But the regeneration therapy approach of Robert O. Becker, using electrical stimulation, has shown promising results for rats and mammals in general. Most studies of mammalian regeneration have been done on rodents and human cell cultures. When studies are done on living humans, it appears that the basic principles are usually the same as what was found in these model systems.
+Some researchers have also claimed that the MRL mouse strain exhibits enhanced regenerative abilities. Work comparing the differential gene expression of scarless healing MRL mice and a poorly-healing C57BL/6 mouse strain, identified 36 genes differentiating the healing process between MRL mice and other mice. Study of the regenerative process in these animals is aimed at discovering how to duplicate them in humans, such as deactivation of the p21 gene. However, recent work has shown that MRL mice actually close small ear holes with scar tissue, rather than regeneration as originally claimed.
+MRL mice are not protected against myocardial infarction; heart regeneration in adult mammals (neocardiogenesis) is limited, because heart muscle cells are nearly all terminally differentiated. MRL mice show the same amount of cardiac injury and scar formation as normal mice after a heart attack. However, recent studies provide evidence that this may not always be the case, and that MRL mice can regenerate after heart damage.
+In April 2026 an anatomically complete (though imperfect) digit regeneration in mice by sequential treatment with FGF2 and BMP2 was reported.
+
+
+==== Humans ====
+
+The regrowth of lost tissues or organs in the human body is being researched. Some tissues such as skin regrow quite readily; others have been thought to have little or no capacity for regeneration, but ongoing research suggests that there is some hope for a variety of tissues and organs.  Human organs that have been artificially regenerated include the bladder, vagina and the penis.
+As are all metazoans, humans are capable of physiological regeneration (i.e. the replacement of cells during homeostatic maintenance that does not necessitate injury). For example, the regeneration of red blood cells via erythropoiesis occurs through the maturation of erythrocytes from hematopoietic stem cells in the bone marrow, their subsequent circulation for around 90 days in the blood stream, and their eventual cell-death in the spleen. Another example of physiological regeneration is the sloughing and rebuilding of a functional endometrium during each menstrual cycle in females in response to varying levels of circulating estrogen and progesterone.
+However, humans are limited in their capacity for reparative regeneration, which occurs in response to injury. One of the most studied regenerative responses in humans is the hyperplasia of the liver following liver injury. For example, the original mass of the liver is re-established in direct proportion to the amount of liver removed following partial hepatectomy, which indicates that signals from the body regulate liver mass precisely, both positively and negatively, until the desired mass is reached. This response is considered cellular regeneration (a form of compensatory hyperplasia) where the function and mass of the liver is regenerated through the proliferation of existing mature hepatic cells (mainly hepatocytes), but the exact morphology of the liver is not regained. This process is driven by growth factor and cytokine regulated pathways. The normal sequence of inflammation and regeneration does not function accurately in cancer. Specifically, cytokine stimulation of cells leads to expression of genes that change cellular functions and suppress the immune response.
+Adult neurogenesis is also a form of cellular regeneration. For example, hippocampal neuron renewal occurs in normal adult humans at an annual turnover rate of 1.75% of neurons. Cardiac myocyte renewal has been found to occur in normal adult humans, and at a higher rate in adults following acute heart injury such as infarction. Even in adult myocardium following infarction, proliferation is only found in around 1% of myocytes around the area of injury, which is not enough to restore function of cardiac muscle. However, this may be an important target for regenerative medicine as it implies that regeneration of cardiomyocytes, and consequently of myocardium, can be induced.
+Another example of reparative regeneration in humans is fingertip regeneration, which occurs after phalanx amputation distal to the nail bed (especially in children) and rib regeneration, which occurs following osteotomy for scoliosis treatment (though usually regeneration is only partial and may take up to one year).
+Yet another example of regeneration in humans is vas deferens regeneration, which occurs after a vasectomy and which results in vasectomy failure.
+
+
+=== Reptiles ===
+The ability and degree of regeneration in reptiles differs among the various species (see ), but the most notable and well-studied occurrence is tail-regeneration in lizards. In addition to lizards, regeneration has been observed in the tails and maxillary bone of crocodiles and adult neurogenesis has also been noted. Tail regeneration has never been observed in snakes, but see. Lizards possess the highest regenerative capacity as a group. Following autotomous tail loss, epimorphic regeneration of a new tail proceeds through a blastema-mediated process that results in a functionally and morphologically similar structure.
+
+
+=== Chondrichthyes ===
+It has been estimated that the average shark loses about 30,000 to 40,000 teeth in a lifetime. Leopard sharks routinely replace their teeth every 9–12 days and this is an example of physiological regeneration. This can occur because shark teeth are not attached to a bone, but instead are developed within a bony cavity.
+Rhodopsin regeneration has been studied in skates and rays. After complete photo-bleaching, rhodopsin can completely regenerate within 2 hours in the retina.
+White bamboo sharks can regenerate at least two-thirds of their liver and this has been linked to three micro RNAs, xtr-miR-125b, fru-miR-204, and has-miR-142-3p_R-. In one study, two-thirds of the liver was removed and within 24 hours more than half of the liver had undergone hypertrophy.
+Some sharks can regenerate scales and even skin following damage. Within two weeks of skin wounding, mucus is secreted into the wound and this initiates the healing process. One study showed that the majority of the wounded area was regenerated within 4 months, but the regenerated area also showed a high degree of variability.
+
+
+
+### SOURCE S4: ITIS - Report: Ambystoma mexicanum
+https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=586244
+
+ITIS - Report: Ambystoma mexicanum
+https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=586244
+
+Title: ITIS - Report: Ambystoma mexicanum
+
+URL Source: https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=586244
+
+Final URL: https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=586244#null
+
+Markdown Content:
+![Image 1: The ITIS Logo](https://www.itis.gov/Static/images/ITIS-Logo-subpages.jpg)
+# Integrated Taxonomic Information System - Report
+*   [Home](https://www.itis.gov/)
+*   [About](https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=586244#)
+    *   [Our Impact](https://www.itis.gov/our_impact.html)
+    *   [Mission](https://www.itis.gov/about_itis.html)
+    *   [What's New](https://www.itis.gov/whatsnew.html)
+    *   [Organizational Information](https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=586244#)
+        *   [History](https://www.itis.gov/info.html)
+        *   [Organization and Partners](https://www.itis.gov/organ.html)
+        *   [Memorandum of Understanding](https://www.itis.gov/mou.html)
+        *   [Data Development History](https://www.itis.gov/itis_primer.html)
+
+    *   [Data Definition and Standards](https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=586244#)
+        *   [Standards](https://www.itis.gov/standard.html)
+        *   [Data Definition](https://www.itis.gov/data_definition.html)
+
+    *   [Frequently Asked Questions](https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=586244#)
+        *   [What is an ITIS TSN?](https://www.itis.gov/pdf/faq_itis_tsn.pdf)
+        *   [How Do I Cite ITIS?](https://www.itis.gov/citation.html)
+        *   [How Do I Link to ITIS?](https://www.itis.gov/standard_report_link.html)
+        *   [What is the format of a download file?](https://www.itis.gov/download_format.html)
+
+    *   [Contact Us](https://www.itis.gov/comments.html)
+
+*   [Data Access and Tools](https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=586244#)
+    *   [Data Access Information](https://www.itis.gov/access.html)
+    *   [ITIS Tools](https://www.itis.gov/tools.html)
+    *   [Advanced Search](https://www.itis.gov/advanced_search.html)
+    *   [Web Services](https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=586244#)
+        *   [Web Service Information](https://www.itis.gov/web_service.html)
+        *   [Description of ITIS Web Services](https://www.itis.gov/ws_description.html)
+        *   [Developing a Client](https://www.itis.gov/ws_develop.html)
+        *   [ITIS Solr Web Services](https://www.itis.gov/solr_documentation.html)
+        *   [ITIS Solr WS Examples](https://www.itis.gov/solr_examples.html)
+
+    *   [Hierarchical Report](https://www.itis.gov/hierarchy.html)
+    *   [Compare Names](https://www.itis.gov/taxmatch.html)
+
+*   [Get ITIS Data](https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=586244#)
+    *   [Full Database Download](https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=586244#)
+        *   [Instructions](https://www.itis.gov/ftp_download.html)
+        *   [Database Files](https://www.itis.gov/downloads/index.html)
+
+    *   [Download Data in TWB Format](https://www.itis.gov/download.html)
+
+*   [Become a Data Partner](https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=586244#)
+    *   [Contribute](https://www.itis.gov/contribute.html)
+    *   [Taxonomic Workbench Help](https://www.itis.gov/twb.html)
+[Go to Print Version](https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=586244&print_version=PRT&source=to_print "Link to a version of this report better suited to printing")
+_Ambystoma_ _mexicanum_[(Shaw and Nodder, 1798)](https://www.itis.gov/servlet/SingleRpt/RefRpt?search_topic=Scientific_Author&search_value=%28Shaw+and+Nodder%2C+1798%29)  
+Taxonomic Serial No.: 586244
+
+[(Download Help)](javascript:void(0))_Ambystoma_ _mexicanum_ TSN 586244 
+
+Taxonomy and Nomenclature Kingdom:Animalia Taxonomic Rank:Species Synonym(s):[Gyrinus mexicanus](https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=1102424) Shaw and Nodder, 1798 [Siren pisciformis](https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=1102425) Shaw, 1802 [Triton mexicanus](https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=1102426) (Shaw and Nodder, 1798) [Philhydrus pisciformis](https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=1102427) (Shaw, 1802) [Hypochton pisciformis](https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=1102428) (Shaw, 1802) [Siredon axolotl](https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=1102429) Wagler, 1830 [Axolotus pisciformis](https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=1102430) (Shaw, 1802) [Sirenodon pisciformis](https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=1102431) (Shaw, 1802) [Stegoporus pisciformis](https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=1102432) (Shaw, 1802) [Stegoporus mexicanum](https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=1102433) (Shaw and Nodder, 1798) [Hemitriton mexicanum](https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=1102434) (Shaw and Nodder, 1798) [Axolotes guttata](https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=1102435) Owen, 1844 [Siren axolotl](https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=1102436) (Wagler, 1830) [Amblystoma weismanni](https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=1102437) Wiedersheim, 1879 [Siredon edule](https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=1102438) Dugès, 1888 [Ambystoma edule](https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=1270956) (Dugès, 1888) [Siredon alba](https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=1271278) Duméril, 1869 [Siredon humboldtii](https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=1271279) Duméril, Bibron and Duméril, 1854 Common Name(s):Axolotl [English] Salamandra ajolote [Spanish] [Taxonomic Status:](https://www.itis.gov/data_definition.html#usage) Current Standing:valid [Data Quality Indicators:](https://www.itis.gov/data_definition.html#dataquality) Record Credibility Rating:verified - standards met
+  
+
+Taxonomic Hierarchy Kingdom[Animalia](https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=202423) – Animal, animaux, animals Subkingdom[Bilateria](https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=914154) – triploblasts Infrakingdom[Deuterostomia](https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=914156) Phylum[Chordata](https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=158852) – cordés, cordado, chordates Subphylum[Vertebrata](https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=331030) – vertebrado, vertébrés, vertebrates Infraphylum[Gnathostomata](https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=914179) Superclass[Tetrapoda](https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=914181) Class[Amphibia](https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=173420) – amphibiens, anfíbio, Amphibians Order[Caudata](https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=173584) – salamandres, salamandra, Salamanders Family[Ambystomatidae](https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=173588)Gray, 1850 – Mole Salamanders Genus[Ambystoma](https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=173589)Tschudi, 1838 – Mole Salamanders Species Ambystoma mexicanum(Shaw and Nodder, 1798) – Axolotl, Salamandra ajolote
+  
+
+References Expert(s): Expert: Notes: Reference for: Other Source(s): Source:[2000 IUCN Red List of Threatened Species, website (version 2000)](https://www.itis.gov/servlet/SingleRpt/RefRpt?search_type=source&search_id=source_id&search_id_value=125) Acquired:2001 Notes:http://www.redlist.org/ Reference for:_Ambystoma_ _mexicanum_ Source:[Amphibian Species of the World 6.2 2025-09-15, database (version 6.2)](https://www.itis.gov/servlet/SingleRpt/RefRpt?search_type=source&search_id=source_id&search_id_value=1399) Acquired:2025 Notes:Frost, Darrel R. 2025. Amphibian Species of the World: an Online Reference. Version 6.2 (15 September, 2025). lectronic Database accessible at https://amphibiansoftheworld.amnh.org/index.php American Museum of Natural History, New York, USA Reference for:_Ambystoma_ _mexicanum_ Source:[Amphibian Species of the World: an Online Reference v6, database (version 6.0)](https://www.itis.gov/servlet/SingleRpt/RefRpt?search_type=source&search_id=source_id&search_id_value=1195) Acquired:2019 Notes:Frost, Darrel R. 2019. Amphibian Species of the World: an Online Reference. Version 6 (12 September, 2019). Electronic Database accessible at http://research.amnh.org/herpetology/amphibia/index.html American Museum of Natural History, New York, USA Reference for:_Ambystoma_ _mexicanum_ Source:[Comisión Nacional para el Conocimiento y Uso de la Biodiversidad, database (version undefined)](https://www.itis.gov/servlet/SingleRpt/RefRpt?search_type=source&search_id=source_id&search_id_value=126) Acquired:2000 Notes:CONABIO: (http://www.conabio.gob.mx/) Reference for:_Ambystoma_ _mexicanum_ Source:[Comisión Nacional para el Conocimiento y Uso de la Biodiversidad, database (version undefined)](https://www.itis.gov/servlet/SingleRpt/RefRpt?search_type=source&search_id=source_id&search_id_value=167) Acquired:2001 Notes:CONABIO: (http://www.conabio.gob.mx/) Reference for:Salamandra ajolote[Spanish] Publication(s): Author(s)/Editor(s):[Flores-Villela, Oscar / McCoy, C. J., ed.](https://www.itis.gov/servlet/SingleRpt/RefRpt?search_type=publication&search_id=pub_id&search_id_value=1306) Publication Date:1993 Article/Chapter Title:Herpetofauna Mexicana: Lista anotada de las especies de anfibios y reptiles de México, cambios taxonómicos recientes, y nuevas especies Journal/Book Name, Vol. No.:Carnegie Museum of Natural History Special Publication, no. 17 Page(s):iv + 73 Publisher:Carnegie Museum of Natural History Publication Place:Pittsburgh, Pennsylvania, USA ISBN/ISSN:0-911239-42-1 Notes: Reference for:_Ambystoma_ _mexicanum_
+  
+
+Geographic Information Geographic Division:Middle America Jurisdiction/Origin:Mexico, Native
+  
+
+Comments Comment:Listed as Vulnerable on IUCN Red List
+  
+
+Subordinate Taxa Rank Verified Standards Met Verified Min Standards Met Unverified Percent Standards Met LOADING...
+
+[](https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=586244)  
+
+![Image 2: A gray graphic bar](https://www.itis.gov/Static/images/leftbar.gif)
+**Search on:**Any Name or TSN Common Name Scientific Name TSN
+
+In: Kingdom
+
+[Go to Advanced Search and Report](https://www.itis.gov/advanced_search.html "Search and produce customized reports from the ITIS database")
+
+Disclaimer: ITIS taxonomy is based on the latest scientific consensus available, and is provided as a general reference source for interested parties. However, it is not a legal authority for statutory or regulatory purposes. While every effort has been made to provide the most reliable and up-to-date information available, ultimate legal requirements with respect to species are contained in provisions of treaties to which the United States is a party, wildlife statutes, regulations, and any applicable notices that have been published in the Federal Register. For further information on U.S. legal requirements with respect to protected taxa, please contact the U.S. Fish and Wildlife Service.
+  
+
+![Image 3: A gray bar](https://www.itis.gov/Static/images/bar.gif)
+
+ Generated: Saturday, December 12, 2026   
+[Privacy statement and disclaimers](https://www.itis.gov/privacy.html "Learn more about your privacy on the ITIS website and other site disclaimers.")  
+[How to cite ITIS](https://www.itis.gov/citation.html "Learn how to properly cite ITIS in your products.")
+
+
+### SOURCE S5: Ambystoma mexicanum (Shaw and Nodder, 1798)
+https://amphibiansoftheworld.amnh.org/Amphibia/Caudata/Ambystomatidae/Ambystoma/Ambystoma-mexicanum
+
+Ambystoma mexicanum (Shaw and Nodder, 1798)
+https://amphibiansoftheworld.amnh.org/Amphibia/Caudata/Ambystomatidae/Ambystoma/Ambystoma-mexicanum
+
+Title: Ambystoma mexicanum (Shaw and Nodder, 1798)
+
+URL Source: https://amphibiansoftheworld.amnh.org/Amphibia/Caudata/Ambystomatidae/Ambystoma/Ambystoma-mexicanum
+
+Published Time: Sat, 12 Dec 2026 11:50:46 GMT
+
+Markdown Content:
+**Gyrinus mexicanus**[Shaw and Nodder, 1798, Nat. Miscell., 9](https://amphibiansoftheworld.amnh.org/Bibliography/S/Shaw-and-Nodder-1798-Nat.-Miscell.-9): pls. 342 and 343. Holotype: BMNH, according to the original and [Shaw, 1802, Gen. Zool., 3(1)](https://amphibiansoftheworld.amnh.org/Bibliography/S/Shaw-1802-Gen.-Zool.-3-1): 612, but now lost according to [Smith and Taylor, 1948, Bull. U.S. Natl. Mus.,194](https://amphibiansoftheworld.amnh.org/Bibliography/S/Smith-and-Taylor-1948-Bull.-U.S.-Natl.-Mus.-194): 8. Type locality: Given both as "Mexicanum" and "Mexico". Restricted to "Xochimilco", Distrito Federal, Mexico, by [Smith and Taylor, 1950, Univ. Kansas Sci. Bull.,33](https://amphibiansoftheworld.amnh.org/Bibliography/S/Smith-and-Taylor-1950-Univ.-Kansas-Sci.-Bull.-33): 329. Opinion 1025, [Anonymous, 1974, Bull. Zool. Nomencl.,31](https://amphibiansoftheworld.amnh.org/Bibliography/A/Anonymous-1974-Bull.-Zool.-Nomencl.-313): 133-134, gave precedence to _Salamandra tigrina_ Green, 1825, over _Gyrinus mexicanus_ Shaw and Nodder, 1789, when treated as synonyms.
+
+**Siren pisciformis**[Shaw, 1802, Gen. Zool., 3(1)](https://amphibiansoftheworld.amnh.org/Bibliography/S/Shaw-1802-Gen.-Zool.-3-1): 612. Substitute name for _Gyrinus mexicanus_ Shaw and Nodder, 1789. Synonymy with _Siredon axolotl_ by [Wagler, 1830, Descript. Icon. Amph., Livr. 2](https://amphibiansoftheworld.amnh.org/Bibliography/W/Wagler-1830-Descript.-Icon.-Amph.-Livr.-2): 8. Synonymy by [Leunis, 1860, Synops. Drei Naturr., Zool., Ed. 2](https://amphibiansoftheworld.amnh.org/Bibliography/L/Leunis-1860-Synops.-Drei-Naturr.-Zool.-Ed.-2): 148; [Baird, 1850 "1849", J. Acad. Nat. Sci. Philadelphia, Ser. 2,1](https://amphibiansoftheworld.amnh.org/Bibliography/B/Baird-1850-1849-J.-Acad.-Nat.-Sci.-Philadelphia-Ser.-2-1): 291; [Cope, 1868 "1867", Proc. Acad. Nat. Sci. Philadelphia,19](https://amphibiansoftheworld.amnh.org/Bibliography/C/Cope-1868-1867-Proc.-Acad.-Nat.-Sci.-Philadelphia-19): 180.
+
+**Triton mexicanus** — [Oppel, 1811, Ordn. Fam. Gatt. Rept.](https://amphibiansoftheworld.amnh.org/Bibliography/O/Oppel-1811-Ordn.-Fam.-Gatt.-Rept): 81.
+
+**Philhydrus pisciformis** — [Brookes, 1828, Prodr. Synops. Animal.](https://amphibiansoftheworld.amnh.org/Bibliography/B/Brookes-1828-Prodr.-Synops.-Animal): 16.
+
+**Hypochton pisciformis** — [Gravenhorst, 1829, Delic. Mus. Zool. Vratislav., 1](https://amphibiansoftheworld.amnh.org/Bibliography/G/Gravenhorst-1829-Delic.-Mus.-Zool.-Vratislav.-1): 90.
+
+**Siredon axolotl**[Wagler, 1830, Nat. Syst. Amph.](https://amphibiansoftheworld.amnh.org/Bibliography/W/Wagler-1830-Nat.-Syst.-Amph): 209. also named by [Wagler, 1830, Descript. Icon. Amph., Livr. 2](https://amphibiansoftheworld.amnh.org/Bibliography/W/Wagler-1830-Descript.-Icon.-Amph.-Livr.-2): 8. Type(s): Not stated; given as "Museo Parisiensi, Berolinensi ac Monacensi" (Paris Museum [= MNHNP], Berlin Museum [= ZMB], and Munich Museum [= ZSM]) by [Wagler, 1830, Descript. Icon. Amph., Livr. 2](https://amphibiansoftheworld.amnh.org/Bibliography/W/Wagler-1830-Descript.-Icon.-Amph.-Livr.-2): 8, not located by recent authors. Type locality: Not stated; given as "Mexico" by [Wagler, 1830, Descript. Icon. Amph., Livr. 2](https://amphibiansoftheworld.amnh.org/Bibliography/W/Wagler-1830-Descript.-Icon.-Amph.-Livr.-2): 8. Synonymy by [Leunis, 1844, Synops. Drei Naturr., Zool., Ed. 1](https://amphibiansoftheworld.amnh.org/Bibliography/L/Leunis-1844-Synops.-Drei-Naturr.-Zool.-Ed.-1): 148; [Leunis, 1860, Synops. Drei Naturr., Zool., Ed. 2](https://amphibiansoftheworld.amnh.org/Bibliography/L/Leunis-1860-Synops.-Drei-Naturr.-Zool.-Ed.-2): 148; [Baird, 1850 "1849", J. Acad. Nat. Sci. Philadelphia, Ser. 2,1](https://amphibiansoftheworld.amnh.org/Bibliography/B/Baird-1850-1849-J.-Acad.-Nat.-Sci.-Philadelphia-Ser.-2-1): 292; [Cope, 1868 "1867", Proc. Acad. Nat. Sci. Philadelphia,19](https://amphibiansoftheworld.amnh.org/Bibliography/C/Cope-1868-1867-Proc.-Acad.-Nat.-Sci.-Philadelphia-19): 180.
+
+**Axolotus pisciformis** —Gray _In_[Cuvier, 1831, Animal Kingdom (M'Murtrie), 2](https://amphibiansoftheworld.amnh.org/Bibliography/C/Cuvier-1831-Animal-Kingdom-M-Murtrie-2): 89.
+
+**Phyllhydrus pisciformis** — Gray _In_[Cuvier, 1831, Animal Kingdom (Griffith), 9](https://amphibiansoftheworld.amnh.org/Bibliography/C/Cuvier-1831-Animal-Kingdom-Griffith-9): 108.
+
+**Sirenodon pisciformis** — [Wiegmann, 1832, _in_ Wiegmann and Ruthe (eds.), Handbuch der Zool., Amph.](https://amphibiansoftheworld.amnh.org/Bibliography/W/Wiegmann-1832-in-Wiegmann-and-Ruthe-eds.-Handbuch-der-Zool.-Amph): 204.
+
+**Stegoporus pisciformis** — [Wiegmann, 1832, _in_ Wiegmann and Ruthe (eds.), Handbuch der Zool., Amph.](https://amphibiansoftheworld.amnh.org/Bibliography/W/Wiegmann-1832-in-Wiegmann-and-Ruthe-eds.-Handbuch-der-Zool.-Amph): 204.
+
+**Stegoporus mexicanum** — [Wiegmann, 1832, _in_ Wiegmann and Ruthe (eds.), Handbuch der Zool., Amph.](https://amphibiansoftheworld.amnh.org/Bibliography/W/Wiegmann-1832-in-Wiegmann-and-Ruthe-eds.-Handbuch-der-Zool.-Amph): 205.
+
+**Hemitriton (Siredon) mexicanum** — [Van der Hoeven, 1833, Handb. Dierkd., 2](https://amphibiansoftheworld.amnh.org/Bibliography/V/Van-der-Hoeven-1833-Handb.-Dierkd.-2): 305, by implication.
+
+**Siredon mexicanus** — [Schinz, 1833, Naturgesch. Abbild Rept.](https://amphibiansoftheworld.amnh.org/Bibliography/S/Schinz-1833-Naturgesch.-Abbild-Rept): 198. Gistel _in_[Gistel and Bromme, 1850, Handb. Naturgesch.](https://amphibiansoftheworld.amnh.org/Bibliography/G/Gistel-and-Bromme-1850-Handb.-Naturgesch): 334.
+
+**Axolotl pisciformis** — [Guérin-Méneville, 1838, Icon. Regne Animal, 3](https://amphibiansoftheworld.amnh.org/Bibliography/G/Guerin-Meneville-1838-Icon.-Regne-Animal-3): 18.
+
+**Axolotes guttata**[Owen, 1844, Ann. Mag. Nat. Hist., Ser. 1,14](https://amphibiansoftheworld.amnh.org/Bibliography/O/Owen-1844-Ann.-Mag.-Nat.-Hist.-Ser.-1-14): 23. Syntypes: Not stated, although BMNH 1862.12.19.6–8 according to museum records. Type locality: "In lacu juxta urbem Mexico" (= in the lake next to the City of Mexico). Synonymy by [Baird, 1850 "1849", J. Acad. Nat. Sci. Philadelphia, Ser. 2,1](https://amphibiansoftheworld.amnh.org/Bibliography/B/Baird-1850-1849-J.-Acad.-Nat.-Sci.-Philadelphia-Ser.-2-1): 292.
+
+**Siredon mexicanum** — [Baird, 1850 "1849", J. Acad. Nat. Sci. Philadelphia, Ser. 2,1](https://amphibiansoftheworld.amnh.org/Bibliography/B/Baird-1850-1849-J.-Acad.-Nat.-Sci.-Philadelphia-Ser.-2-1): 292. [Smith, 1939, Field Mus. Nat. Hist. Publ., Zool. Ser.,24](https://amphibiansoftheworld.amnh.org/Bibliography/S/Smith-1939-Field-Mus.-Nat.-Hist.-Publ.-Zool.-Ser.-24): 16; [Smith and Taylor, 1948, Bull. U.S. Natl. Mus.,194](https://amphibiansoftheworld.amnh.org/Bibliography/S/Smith-and-Taylor-1948-Bull.-U.S.-Natl.-Mus.-194): 7.
+
+**Siredon Humboldtii**[Duméril, Bibron, and Duméril, 1854, Erp. Gen., 9](https://amphibiansoftheworld.amnh.org/Bibliography/D/Dumeril-Bibron-and-Dumeril-1854-Erp.-Gen.-9): 177. Syntypes: MNHNP, by original designation. Type locality: "Mexique" and "dans le lac qui entoure la ville de Mexico à 1160 toises d'élévation et dans les eaux des ruisseaux des montagnes qui y affluent", Mexico. Unavailable name for reason of being coined in synonymy with _Gyrinus mexicanus_ Shaw, _Siren pisciformis_ Shaw, _Hypochthon pisciformis_ Gravenhorst, _Axolotes guttatus_ Owen, and _Axolotes maculata_ Gray. Synonymy by [Smith, 1877, Tailed Amph.](https://amphibiansoftheworld.amnh.org/Bibliography/S/Smith-1877-Tailed-Amph): 55.
+
+**Siren axolotl** — [Schlegel, 1858, Handl. Dierkd., 2](https://amphibiansoftheworld.amnh.org/Bibliography/S/Schlegel-1858-Handl.-Dierkd.-2): 61.
+
+**Stegoporus mexicanus** — [Leunis, 1860, Synops. Drei Naturr., Zool., Ed. 2](https://amphibiansoftheworld.amnh.org/Bibliography/L/Leunis-1860-Synops.-Drei-Naturr.-Zool.-Ed.-2): 148.
+
+**Axoloteles guttatus** — [Wood, 1863, Illust. Nat. Hist., 3](https://amphibiansoftheworld.amnh.org/Bibliography/W/Wood-1863-Illust.-Nat.-Hist.-3): 183.
+
+**Siredon spec.? var. alba**[Duméril, 1869, Nouv. Arch. Mus. Natl. Hist. Nat. Paris,5](https://amphibiansoftheworld.amnh.org/Bibliography/D/Dumeril-1869-Nouv.-Arch.-Mus.-Natl.-Hist.-Nat.-Paris-5): 48. Holotype: Presumably deposited in MNHNP, but not in recent type lists. Type locality: "Mexique". Synonymy by [Smith, 1969, Bioscience,19](https://amphibiansoftheworld.amnh.org/Bibliography/S/Smith-1969-BioScience-19): 108. See comments provided by [Thireau, 1987, Bull. Liaison Mus. Hist. Nat., Suppl.,71](https://amphibiansoftheworld.amnh.org/Bibliography/T/Thireau-1987-Bull.-Liaison-Mus.-Hist.-Nat.-Suppl.-71): 1.
+
+**Siredon pisciformis** — [Wiedersheim, 1877, Morphol. Jahrb.,3](https://amphibiansoftheworld.amnh.org/Bibliography/W/Wiedersheim-1877-Morphol.-Jahrb.-3): 459.
+
+**Amblystoma weismanni**[Wiedersheim, 1879, Z. Wiss. Zool., Leipzig,32](https://amphibiansoftheworld.amnh.org/Bibliography/W/Wiedersheim-1879-Z.-Wiss.-Zool.-Leipzig-32): 216. Type(s): Not stated or known to exist. Type locality: Not stated, but implied to be from Mexico. Synonymy (with _Ambystoma tigrinum_) by [Cope, 1889, Bull. U.S. Natl. Mus.,34](https://amphibiansoftheworld.amnh.org/Bibliography/C/Cope-1889-Bull.-U.S.-Natl.-Mus.-34): 68; synonymy (with _Ambystoma mexicanum_) by [Smith, 1969, Bioscience,19](https://amphibiansoftheworld.amnh.org/Bibliography/S/Smith-1969-BioScience-19): 596.
+
+**Ambystoma mexicanum** — [Garman, 1884, Bull. Essex Inst.,16](https://amphibiansoftheworld.amnh.org/Bibliography/G/Garman-1884-Bull.-Essex-Inst.-16): 36, by implication.
+
+**Siredon edule**[Dugès, 1888, Naturaleza, Ser. 2,1](https://amphibiansoftheworld.amnh.org/Bibliography/D/Duges-1888-Naturaleza-Ser.-2-1): 144. Types: Not stated or known to exist, according to [Smith and Necker, 1943, An. Esc. Nac. Cienc. Biol., México,3](https://amphibiansoftheworld.amnh.org/Bibliography/S/Smith-and-Necker-1943-An.-Esc.-Nac.-Cienc.-Biol.-Mexico-3): 214, although likely originally MDUG. Type locality: Not stated; designated as "Lake Xochimilco, México" by [Smith and Necker, 1943, An. Esc. Nac. Cienc. Biol., México,3](https://amphibiansoftheworld.amnh.org/Bibliography/S/Smith-and-Necker-1943-An.-Esc.-Nac.-Cienc.-Biol.-Mexico-3): 214, who made the synonymy.
+
+**Ambystoma edule**[Dugès, 1888, Naturaleza, Ser. 2,1](https://amphibiansoftheworld.amnh.org/Bibliography/D/Duges-1888-Naturaleza-Ser.-2-1): 144. Alternative name for _Siredon edule_.
+
+**Ambystoma mexicanum** — [Lafrentz, 1930, Abh. Ber. Mus. Nat. Heimatkd. Magdeburg,6](https://amphibiansoftheworld.amnh.org/Bibliography/L/Lafrentz-1930-Abh.-Ber.-Mus.-Nat.-Heimatkd.-Magdeburg-6): 95.
+
+**Ambystoma (Ambystoma) mexicanum** — [Tihen, 1958, Bull. Florida State Mus., Biol. Sci.,3](https://amphibiansoftheworld.amnh.org/Bibliography/T/Tihen-1958-Bull.-Florida-State-Mus.-Biol.-Sci.-3): 3, 37.
+
+**Siredon alba** — [Smith, 1969, Bioscience,19](https://amphibiansoftheworld.amnh.org/Bibliography/S/Smith-1969-BioScience-19): 596.
+
+**Ambystoma (Heterotriton) mexicanum** — [Dubois and Raffaëlli, 2012, Alytes,28](https://amphibiansoftheworld.amnh.org/Bibliography/D/Dubois-and-Raffaelli-2012-Alytes-28): 77-161;[Hernandez, 2026, Forever Young, vol. 1](https://amphibiansoftheworld.amnh.org/Bibliography/H/node_1722672): 376).
+
+## Common Names
+
+Axolotl ([Liner, 1994, Herpetol. Circ.,23](https://amphibiansoftheworld.amnh.org/Bibliography/L/Liner-1994-Herpetol.-Circ.-23): 9; [Frank and Ramus, 1995, Compl. Guide Scient. Common Names Amph. Rept. World](https://amphibiansoftheworld.amnh.org/Bibliography/F/Frank-and-Ramus-1995-Compl.-Guide-Scient.-Common-Names-Amph.-Rept.-World): 27; [Liner and Casas-Andreu, 2008, Herpetol. Circ.,38](https://amphibiansoftheworld.amnh.org/Bibliography/L/Liner-and-Casas-Andreu-2008-Herpetol.-Circ.-38): 27).
+
+Mexican Axolotl ([Hernandez, 2026, Forever Young, vol. 1](https://amphibiansoftheworld.amnh.org/Bibliography/H/node_1722672): 376).
+
+## Distribution
+
+Originally in Lakes Xochimilco and Chalco (and presumably in the connecting lakes Texcoco and Zumpango), Valley of Mexico; known currently only from the southern remnants of Lake Xochimilco.
+
+## Geographic Occurrence
+
+**Natural Resident:** Mexico
+
+**Endemic:** Mexico
+
+## Comment
+
+See [Smith and Smith, 1971, Synops. Herpetofauna Mex., 1](https://amphibiansoftheworld.amnh.org/Bibliography/S/Smith-and-Smith-1971-Synops.-Herpetofauna-Mex.-1), and [Smith and Smith, 1993, Synops. Herpetofauna Mex., 7](https://amphibiansoftheworld.amnh.org/Bibliography/S/Smith-and-Smith-1993-Synops.-Herpetofauna-Mex.-7) for access to all of the literature to that point in time. [Highton, 2000, _in_ Bruce et al., Biol. Plethodontid Salamanders](https://amphibiansoftheworld.amnh.org/Bibliography/H/Highton-2000-in-Bruce-et-al.-Biol.-Plethodontid-Salamanders): 221, suggested that populations of _Ambystoma mavortium_, _Ambystoma flavipiperatum_, _Ambystoma andersoni_, _Ambystoma amblycephalum_, and _Ambystoma taylori_ (i.e., populations from the Rocky Mountains, Great Plains, Sierra Madre Oriental of Mexico, and the central and eastern Mexican Plateau) were likely one species for which the oldest name would be _Ambystoma mexicanum_. [Raffaëlli, 2007, Les Urodèles du Monde](https://amphibiansoftheworld.amnh.org/Bibliography/R/Raffaelli-2007-Les-Urodeles-du-Monde): 86-87, provided a brief account, figure, and map. See photograph, map, description of geographic range and habitat, and conservation status in [Stuart, Hoffmann, Chanson, Cox, Berridge, Ramani, and Young, 2008, Threatened Amph. World](https://amphibiansoftheworld.amnh.org/Bibliography/S/Stuart-Hoffmann-Chanson-Cox-Berridge-Ramani-and-Youn
+
+### SOURCE S6: Being More Infantile May Have Led to Bigger Brains
+http://www.scientificamerican.com/article/being-more-infantile/
+
+Being More Infantile May Have Led to Bigger Brains
+http://www.scientificamerican.com/article/being-more-infantile/
+
+Title: Being More Infantile May Have Led to Bigger Brains
+
+URL Source: http://www.scientificamerican.com/article/being-more-infantile/
+
+Final URL: https://www.scientificamerican.com/article/being-more-infantile/
+
+Published Time: 2009-07-01T00:00:00-04:00
+
+Markdown Content:
+Genetic evidence suggests that juvenile traits helped separate chimps from us
+
+By [Charles Q. Choi](https://www.scientificamerican.com/author/charles-q-choi/)
+
+For decades scientists have noted that mature humans physically resemble immature chimps—we, too, have small jaws, flat faces and sparse body hair. The retention of juvenile features, called neoteny in evolutionary biology, is especially apparent in domesticated animals—thanks to human preferences, many dog breeds have puppy features such as floppy ears, short snouts and large eyes. Now genetic evidence suggests that neoteny could help explain why humans are so radically different from chimpanzees, even though both species share most of the same genes and split apart only about six million years ago, a short time in evolutionary terms.
+
+In animals, neoteny comes about because of delays in development, points out molecular biologist Philipp Khaitovich of the Max Planck Institute for Evolutionary Anthropology in Leipzig, Germany. For instance, humans sexually mature roughly five years after chimps do, and our teeth erupt later. “Changes in the timing of development are some of the most powerful mechanisms evolution can use to remodel organisms, with very few molecular events required,” he explains.
+
+To look for genetic evidence that neoteny played a role in the evolution of _Homo sapiens_, Khaitovich and his colleagues compared the expression of 7,958 genes in the brains of 39 humans, 14 chimpanzees and nine rhesus monkeys. They collected samples from the dorsolateral prefrontal cortex—a region linked with memory that is relatively easy to identify in the primate brain. These tissues came from deceased individuals at several stages of life, from infancy to middle age, enabling the researchers to see how genetic activity changed over time in each species.
+
+In both humans and chimps, about the same percentage of genes changed in activity over time. But roughly half these age-linked genes in humans differed from chimps in terms of when they were active during development. Analysis of the 299 genes whose timings had shifted in all three species revealed that almost 40 percent were expressed later in life in humans, with some genetic activity delayed well into adolescence.
+
+Although the specific function of many of these neotenic genes remains uncertain, they are especially active in the gray matter of the human brain, where higher thought occurs, the researchers note in the April 7 _Proceedings of the National Academy of Sciences USA_. They are now probing other parts of the brain in humans, chimps and macaques to see where neoteny might play a role.
+
+Actually proving that neoteny helped to drive human evolution and brain size is difficult. Khaitovich suggests analyzing genetic activity in cases of faster-than-normal development in people, “which past research already shows can lead to a reduction in cognitive abilities,” he says.
+
+Other experts certainly think that neoteny’s role is reasonable. The ability of the brain to learn is apparently greatest before full maturity sets in, “and since neoteny means an extended childhood, you have this greater chance for the brain to develop,” says molecular phylogeneticist Morris Goodman of Wayne State University, who did not participate in this study. In other words, human evolution might have been advanced by the possibilities brimming in youth.
+
+_Note: This story was originally printed with the title, "Juvenile Thoughts."_
+
+## Subscribe to Support Independent Journalism
+
+Great science journalism requires human expertise, time, effort and creativity. And it costs money. That’s why I and the journalists here at _Scientific American_ hope you’ll join our community.
+
+When you subscribe, you are supporting staff and freelance journalists who are passionate about telling science stories that are true, important and compelling. Our editors and reporters are often experts in their fields, which means they understand the nuances of big discoveries and can untangle the breakthroughs from the hype. With a subscription, you are also supporting rigorous fact-checking to ensure the words we publish are precise and accurate. And you’re supporting original illustrations, graphics and photos that bring you closer to an advanced laboratory, an ice sheet in Antarctica or a space mission in orbit. You’re helping us craft other types of high-quality journalism as well: Our newsletters are carefully written, edited and curated by staffers you have or will come to know and love. Our _Science Quickly_ podcast is based on original reporting, collaboration with editors and scientists and exacting production.
+
+Subscriptions keep this engine running so we can continue to deliver thoughtful, rigorous and independent science journalism to you. In an era of viral misinformation, this work is crucial. If you value what we do, I hope you’ll consider joining us as a subscriber
+
+
+### SOURCE S7: The Evolution of Centriole Structure: Heterochrony, Neoteny, and Hypermorphosis
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7576685
+
+The Evolution of Centriole Structure: Heterochrony, Neoteny, and Hypermorphosis
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7576685
+
+Title: The Evolution of Centriole Structure: Heterochrony, Neoteny, and Hypermorphosis
+
+URL Source: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7576685
+
+Markdown Content:
+## [](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7576685)Abstract
+
+Centrioles are subcellular organelles that were present in the last eukaryotic common ancestor, where the centriole’s ancestral role was to form cilia. Centrioles have maintained a remarkably conserved structure in eukaryotes that have cilia, while groups that lack cilia have lost their centrioles, highlighting the structure–function relationship that exists between the centriole and the cilium. In contrast, animal sperm cells, a ciliated cell, exhibit remarkable structural diversity in the centriole. Understanding how this structural diversity evolved may provide insight into centriole assembly and function, as well as their unique role in sperm. Here, we apply concepts used in the study of the evolution of animal morphology to gain insight into the evolution of centriole structure. We propose that centrioles with an atypical structure form because of changes in the timing of centriole assembly events, which can be described as centriolar “heterochrony.” Atypical centrioles of insects and mammals appear to have evolved through different types of heterochrony. Here, we discuss two particular types of heterochrony: neoteny and hypermorphosis. The centriole assembly of insect sperm cells exhibits the retention of “juvenile” centriole structure, which can be described as centriolar “neoteny.” Mammalian sperm cells have an extended centriole assembly program through the addition of novel steps such as centrosome reduction and centriole remodeling to form atypical centrioles, a form of centriole “hypermorphosis.” Overall, centriole heterochrony appears to be a common mechanism for the development of the atypical centriole during the evolution of centriole assembly of various animals’ sperm.
+
+## [](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7576685)Introduction
+
+1.1
+Centrioles are present in most eukaryotic cell types and are essential for the development and physiology of humans and many animals. Because centrioles are so essential for life, they have been studied using multiple approaches in many in vitro and in vivo systems. Over the years, it has become evident that, while centriole structure and function are highly conserved, centrioles exhibit distinct and sometimes dramatic differences ([Jana et al. 2018](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7576685#R25); [Riparbelli et al. 2010](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7576685#R43)). Many studies focus on the more universal aspects of centrioles to draw conclusions that are applicable across species because conservation suggests a similar underlying mechanism ([Jana et al. 2016](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7576685#R24); [Winey and O’Toole 2014](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7576685#R51); [Sluder 2016](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7576685#R47)). However, differences between centrioles are also significant for several reasons. First, some differences provide a unique opportunity to overcome a difficulty in investigating a process (e.g., the presence of the giant centriole cartwheel in some species was instrumental in elucidating its detailed structure) ([Guichard et al. 2012](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7576685#R22)). Second, understanding the differences can provide conceptual insight that would otherwise be hidden. For example, the observation that in some species centrioles with one symmetry can nucleate a centriole with a different symmetry, suggests that the preexisting centriole does not act as the template for centriole organization ([Phillips 1967](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7576685#R40)). Third, differences are commonly present and are essential for animal or tissue-specific function; impacting them can result in devastating pathologies. Fourth, differences provide a basis for tissue-specific therapeutics with minimal systemic side effects. Last, there are evolutionary reasons for differences—they are beneficial. For these reasons, in this chapter, we will focus on the diversity in centriole structure and how differently shaped centrioles evolved.
+
+Here, to gain insight into centriole structural diversity, we take the approach best described by Theodosius Dobzhansky: “Nothing in Biology Makes Sense Except in the Light of Evolution” ([Dobzhansky 1973](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7576685#R15)). We will apply concepts from the study of animal development such as heterochrony, neoteny, and hypermorphosis to study the evolution of the centriole. We focus on sperm because, due to the postcopulatory sexual selection, it underwent rapid evolution, during which time the typical structure of the centriole changed in many species ([Lupold and Pitnick 2018](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7576685#R32); [Mordhorst et al. 2016](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7576685#R36)). This chapter starts with background on heterochrony and centriole structure and function. We continue with describing two types of centriole changes: a neotenic change in insect proximal centrioles and a hypermorphotic change in mammalian distal centrioles. We will then discuss potential molecular mechanisms that may be essential to this evolutionary change. Finally, we propose that applying the concept of heterochrony, which was originally intended to explain organismal evolution, to organelle evolution is beneficial to understanding the molecular basis of heterochrony.
+
+## [](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7576685)Heterochrony, Neoteny, and Hypermorphosis
+
+1.2
+A comparative biology approach is routinely used in the study of sperm where the sperm centriole mainly acts as a tool to determine the phylogenetic relationship between groups of animals (see for example [Dias et al. 2015](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7576685#R14)). Here, we borrow concepts from evolutionary developmental biology that are generally used to describe animal development, to explain changes in centriole assembly and structure. One general concept we focus on is heterochrony, a term originally coined by the nineteenth century German biologist Ernst Haeckel in the context of the theory of recapitulation. The modern premise of heterochrony, as explained by the twentieth century evolutionary biologist Stephen Jay Gould, is that the development of an organism (ontogeny) and the evolution of an organism (phylogeny) are related; and changes in the timing and the rate of developmental processes explain evolutionary change ([Gould 1977](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7576685#R21); [McNamara and McKinney 2005](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7576685#R35)). For example, the developmental process for the formation of vertebrae may be happening quicker or slower resulting in a relatively longer or shorter spine in similar species ([Keyte and Smith 2014](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7576685#R28)). At its core, heterochrony provides an explanation for the differences observed in various species in terms of evolutionary change and timing of development. Other ideas that we do not discuss here are that the evolutionary change can be mediated by changing the location of a process (i.e., Heterotopy).
+
+Heterochrony can be divided into two broad categories of changes ([Smith 2002](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7576685#R48)): (1) changes that result in a juvenile or simple shape in comparison to the ancestral shape and (2) changes that result in a more complex shape in comparison to the ancestral shape. Here we focus on a specific example for each category, known as neoteny and hypermorphosis. Neoteny is a decrease in the rate of development or a maturation arrest at an early stage. Hypermorphosis is an acceleration or extension of a preexisting process to accommodate additional steps.
+
+The concept of neoteny has already been “borrowed” to describe a cellular process; the term “cellular neoteny” was used to describe the differentiation program that generates various neuronal and neuroendocrine cells. It was suggested that these cell types might represent different stages of differentiation by cells “arresting” along a linear development pathway, whose endpoint is a cholinergic sympathetic neuron ([Anderson 1989](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7576685#R1)). Here, we apply this concept to the subcellular level, which in our case is the alteration of the timing of centriole assembly events. We create distinct analogies between “animal” and “centriole,” “development of an animal” and “assembly of a centriole,” and “evolution of an animal” and “evolution of a centriole.” The centrioles of sperm cells are particularly suitable for this analysis because postmating sexual selection drove the rapid evolution of sperm, during which time centriole structure changed in many species ([Mordhorst et al. 2016](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7576685#R36); [Lupold and Pitnick 2018](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7576685#R32)).
+
+## [](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7576685)The Centriole and Cilium Structure–Function Relationship Restricts Centriole Diversity
+
+1.3
+Centrioles are barrel-shaped structures made of nine triplet microtubule blades that form a wall surrounding the centriole lumen ([Fig. 1.1a](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7576685#F1)–[ii](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7576685#F1)). Each blade is made up of three connected microtubules (named A, closest to the lumen, B, and C, furthest from the lumen) and therefore is referred to as triplet microtubules. Centrioles have two essential functions inside the cell ([Bornens 2012](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7576685#R8)). The centrioles form centrosomes, which are large microtubule-organizing centers in the cell; the resulting organized microtubules mediate cell division and intracellular transport. Centrioles are also responsible for the formation of cilia, which are hair-like organelles that are essential for cell motility as well as cell–cell communication. The centriole also provides a stable anchor for the cilium and centrosome after their formation when they perform their respective functions. A typical animal cell has two centrioles ([Fig. 1.1a](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7576685#F1)–[i](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7576685#F1)). These centrioles are different from each other in their age, structure, composition, and function. The older centriole (aka mother centriole) is structurally and compositionally mature, and it is functionally competent to form a centrosome or a cilium. The younger centriole (aka daughter centriole) is immature; thus, it is unable to build a centrosome or a cilium.
+
+Animal centrioles form centrosomes, and most animal cells require two centrosomes for normal mitosis ([Nigg and Raff 2009](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7576685#R37); [Bornens 2012](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7576685#R8)). The centrosome nucleates and anchors asters of microtubules and determines the location of the mitotic spindle pole ([Tang and Marshall 2012](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7576685#R49)). When present, centrosomes are the dominant microtubule-organizing center in the cell. When centrosomes are normally absent, as in the oocyte, a self-assembly mechanism can mediate mitosis ([Petry 2016](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7576685#R39)). However, when centrosomes are abnormally absent, there is an increased rate of chromosome missegregation during mitosis ([Poulton et al. 2014](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7576685#R41)). An abnormal number of centrosomes can lead to mono- or multipolar spindles, which often results in cell death ([Prosser and Pelletier 2017](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7576685#R42)). An exception to this outcome occurs in cancer cells, which overcome the centrosome’s dominance by clustering the centrosomes in a bipolar spindle ([Leber et al. 2010](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7576685#R31)). However, asymmetric clustering of centrosomes can also cause chromosome missegregation ([Cosenza et al. 2017](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7576685#R11)). Altogether, mature centrosomes, and the centrioles within them, are microtubule organization centers whose _precise number_ is essential for normal animal development.
+
+Centriole number control is achieved through a two-part process: first, by regulating the number of newly assembled centrioles in the cell and, second, by precisely segregating centriole pairs, each made up of one old and one new, during cell division ([Firat-Karalar and Stearns 2014](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7576685#R17)). New centrioles are assembled in association with a preexisting (mature) centriole that serves as a platform to restrict centriole formation to one centriole per preexisting centriole per cell cycle. Many proteins that are key to centriole assembly have been identified, but the precise mechanism that assures that only a single new centriole forms near an old centriole is still under intensive investigation. However, it appears that centriole microtubules do not have an essential role in centriole duplication ([Avidor-Reiss 2018](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7576685#R2)). Altogether, having precisely two centrioles in a cell is essential for cellular function, animal viability, and reproductive success; the control of centriole formation requires a preexisting centriole, but centriolar microtubules are d
+
+### SOURCE S8: Metamorphosis vs Neoteny
+https://pages.uoregon.edu/titus/herp_old/neoteny.htm
+
+Metamorphosis vs Neoteny
+https://pages.uoregon.edu/titus/herp_old/neoteny.htm
+
+Title: Metamorphosis vs Neoteny
+
+URL Source: https://pages.uoregon.edu/titus/herp_old/neoteny.htm
+
+Markdown Content:
+# METAMORPHOSIS VS NEOTENY (PAEDOMORPHOSIS) IN SALAMANDERS (CAUDATA )
+
+#### Robin R. Kiyonaga
+
+* * *
+
+### [Introduction](https://pages.uoregon.edu/titus/herp_old/neoteny.htm#INTRODUCTION)
+
+### [Metamorphosis](https://pages.uoregon.edu/titus/herp_old/neoteny.htm#METAMORPHOSIS)
+
+*   #### [Endocrinology](https://pages.uoregon.edu/titus/herp_old/neoteny.htm#Endocrinology)
+
+#### [Morphology](https://pages.uoregon.edu/titus/herp_old/neoteny.htm#Morphology)
+
+### [NEOTENY (PAEDOMORPHOSIS)](https://pages.uoregon.edu/titus/herp_old/neoteny.htm#NEOTENY)
+
+*   #### [Endocrinology](https://pages.uoregon.edu/titus/herp_old/neoteny.htm#Endocrinology2)
+
+#### [Morphology](https://pages.uoregon.edu/titus/herp_old/neoteny.htm#Morphology2)
+
+### [BIOLOGICAL SIGNIFICANCE OF METAMORPHOSIS VS NEOTENY](https://pages.uoregon.edu/titus/herp_old/neoteny.htm#BIOLOGICAL)
+
+### [Conclusion](https://pages.uoregon.edu/titus/herp_old/neoteny.htm#CONCLUSION)
+
+### [References](https://pages.uoregon.edu/titus/herp_old/neoteny.htm#References)
+
+* * *
+
+### [](https://pages.uoregon.edu/titus/herp_old/neoteny.htm)INTRODUCTION
+
+Shrouded by mystery, the order caudata (or 'tailed one' if you like) has always enticed the imagination of the human race. It was once believed that the European black and yellow fire salamander could walk through fire without harm, giving rise to the name 'salamander', an Arab-Persian word meaning 'lives in fire' (Asay). In 1725 the first fossil salamander was discovered in Germany, but was misidentified at the time as the skeleton of a human who had perished in Noah's Flood (Flank). Today is no different. The mystery of the salmander is still among us except now we have the tool of science, not myth to help us understand these creatures.Of these mysteries, possibly the most intriguing of present relates with salamander metamorphosis. The occurance of metamorphosis has been known for ages, but the phenomenon of attaining reproductive maturity while retaining larval external morphology has not. Given many lables from neoteny to paedomorphism this occurrence has only been recognized since the middle of the last century. Since that time, many questions have arisen dealing with larval reproduction. How does a salamander transform from an aquatic larvae to a terrestrial adult? Do all salamanders go through metamorphosis? If not, then why? Within that same time, people have thought of answers to these questions. This essay will provide you some of those answers and hopefully some insight into this topic based on past studies. With that in mind, let us begin on the road to knowledge beginning with metamorphosis.
+### [](https://pages.uoregon.edu/titus/herp_old/neoteny.htm)METAMORPHOSIS
+
+Metamorphosis defined is: A series of abrupt postembryonic changes involving structural, physiological, biochemical, and behavioral transformations (Duellman & Trueb, 1986). In amphibians, these changes are of three main types: (1) regression of structures and functions that are significant only to the larvae; (2) transformation of larval structures into a form suitable for adult use; and (3) development of structures and functions de novo that are essential to the adult (Dodd & Dodd, 1976).Metamorphosis is also often referenced to in three main stages: (1) premetamorphosis, found only in anurians, which is characterized by considerable growth and development of larval structures but not metamorphic changes; (2) prometamorphosis, a period of continued growth, especially of limbs, and initiation of minor metamorphic changes; and (3) climax, the period of radical changes that culminate in the loss of most larval characteristics. It is the initiation of tail regression which marks the beginning of this period, and complete resorption of the tail which marks the end (Etkin 1932, 1955 as cited by Dodd & Dodd, 1976). Ultimately this is all controlled by hormones.
+### [](https://pages.uoregon.edu/titus/herp_old/neoteny.htm)Endocrinology
+
+The endocrinology of any organism is huge. If I were to include everything dealing with salamander metamorphosis, this would be a book, not an essay, so for your sake (and especially mine) I have tried to keep this as short and simple as possible. Keep in mind that this is a very simplified overview of this topic. Not all salamanders metamorphose in the same way.As written by Duellamn & Trueb (1986), during the stages of metamorphosis there is a finely tuned integration among the endocrine glands which influence morphological and physiological changes. What could be considered the center of this integration is the hypothalamo-pituitary-thyroid axis. This consists of the hypothalumus, the pituitary gland, and (what is considered the keystone of amphibian metamorphosis) the thyroid gland.  
+Metamorphosis begins when the hypothalumus of the salamander brain sends a signal to the pituitary gland to release its hormones. These hormones of the pituitary then stimulate the thyroid to begin its own release of hormones to the rest of the organism. During development, the sensitivity of tissues to thyroid hormones change, and at metamorphic climax there is an apparent surge in the production of thyroid hormones. Depending upon the response of the organism to these factors, metamorphosis may or may not occur. Instead neoteny (paedomorphism) may be the end result.There is no clear reason as to why tissues respond to the various thyroid hormones in different ways and at different times (Duellman & Trueb, 1986). Duellman and Trueb (1986) suggest that perhaps insight into the control of metamorphosis may be obtained by better understanding how cells selectively bind certain thyroid hormones to intracellular receptor molecules. Maybe along these lines an answer may not be far away.
+### [](https://pages.uoregon.edu/titus/herp_old/neoteny.htm)Morphology
+
+Well now that we know something about the hormones involved during metamorphosis in salamanders, let's talk a little about what kinds of changes are caused by them. If all goes well, locomotion, sensory, respiratory, and feeding structures are altered to prepare the organism for life on land. Specific features of this involve caudal fin resorbtion, thickening of the skin, and the development of dermal glands. Also prevalent are the resorbtion of gills, closing of the gill slits, development of eyelids, formation of a mouth with a wider gape, development of teeth, and the development of a tongue (Duellman & Trueb, 1986). Sexual maturity is also obtained during this time in most salamanders. Strangely in middle of all this, the one thing that is not affected is limb kinematics. This was clearly shown by Ashley-Ross (1994), in her study on this subject. Anyway, now that we have a background in metamorphosis we can now move on to neoteny (paedomorphosis), the alternative to metamorphosis.
+
+* * *
+
+### [](https://pages.uoregon.edu/titus/herp_old/neoteny.htm)NEOTENY (PAEDOMORPHOSIS)
+
+Neoteny defined is: The phenomenon of attaining reproductive maturity while retaining the larval external morphology (Duellman & Trueb, 1986). Unfortunately, neoteny is only one word out of a multitude of terminology used to describe this feature. Referencing aspects of delayed somatic maturity and precocious reproductive maturity has caused controversy as to what is the right word to use. Other terms such as paedogenesis and paedomorphosis have been applied and constantly redefined with the addition of new terms (progenesis, parthenopaedogenesis) only to hamper effective communication in this area (Duellman & Trueb, 1986). This is not to say that neoteny is more right than any of the other terminology, but for the sake of simplicity it is what will be used to communicate the idea of 'larval reproduction' in this essay.
+### [](https://pages.uoregon.edu/titus/herp_old/neoteny.htm)Endocrinology
+
+Based on the endocrinology of metamorphosis, neoteny is thought to be the result of dysfunction at one or more of a number of levels in the endocrine system (Dodd & Dodd, 1976). Test results have shown that the insensitivity of tissues to thyroid hormones is what causes metamorphic cessation in obligate neotenes (Harris, 1956, as cited by Dodd & Dodd, 1976), while in facultative neotenes the low level of activity in the hypothalamo-pituitary-thyroid axis is responsible for the phenomenon (Duellman & Trueb, 1986). It is not known here whether external or internal cues which activate the axis are present, or if there is some other genetic reason individuals are insensitive, but it is thought that natural selection may be operating to select genotypes for neoteny in areas of harsh terrestrial environments (Duellman & Trueb, 1986).
+### [](https://pages.uoregon.edu/titus/herp_old/neoteny.htm)Morphology
+
+From what you have read about neoteny so far, you can imagine that there in not much change in morphology. Salamanders which go through this process may obtain varying degrees of partial metamorphosis, but the only significant change occurs in the gonadal region of the salamander. This allows them the capability to reproduce.
+
+* * *
+
+### [](https://pages.uoregon.edu/titus/herp_old/neoteny.htm)BIOLOGICAL SIGNIFICANCE OF METAMORPHOSIS VS NEOTENY
+
+Metamorphosis in amphibians is a widespread phenomenon. Because of this, many attempts have been made to assess its biological significance (Dodd & Dodd, 1976). According to Dodd and Dodd (1976), it enables predominantly terrestrial forms to lay their eggs in water, which is considered an advantage. It also enables them to exploit two different food resources in a lifetime. From this viewpoint, it seems metamorphosis would be the ideal option for any amphibian. So why do some salamanders select neoteny instead?  
+As stated by Duellman and Trueb (1986); All members of four families of salamander are neotenic, and at least some populations of salamanders in all other families have neotenic individuals. This would suggests neoteny as a universal occurrence among salamanders, therefore it must have some biological significance. Based on several studies addressing this problem, neoteny basically enables salamanders to avoid the terrestrial environment if its conditions are too inhospitable. In the case of predation, if there are a lot of predators living on land which feed on a particular salamander species, it would make sense for the salamanders to spend as much time as possible in an aquatic environment.  
+Of course being neotenic has its drawbacks as well. Genetic diversity may become a problem because of a lack of gene flow (Titus & Gaines, 1991). Neotenic salamanders are restricted to the gene pool of the aquatic environment in which they live unless they metamorphose and travel to a new pool, or vice versa. 
+
+* * *
+
+### [](https://pages.uoregon.edu/titus/herp_old/neoteny.htm)CONCLUSION
+
+I hope you learned a lot about metamorphosis and neoteny in salamanders from this paper, and I hope even more that it will inspire you to read further on this subject matter. Much of the mystery still remains, which means there is much more to discover. What is written here is only a scratch on the surface of these topics. There is a lot more going on than meets the eye, some that we know about, and a lot we don't. Metamorphosis and neoteny are just the beginning when dealing with salamander growth and development. There are other roads which may be traveled. Some species such as Plethodon dunni have no free-living larval stage, and are therefore born fully formed juvenile adults (Leonard & Associates, 1996). Other salamanders labeled Newts actually go through a reverse metamorphosis phase, where a terrestrial salamander returns to its aquatic stage of life. This makes you wonder if 'Amphibian' (meaning 'double life') really does a good job of describing the order Caudata . 
+
+* * *
+
+### [](https://pages.uoregon.edu/titus/herp_old/neoteny.htm)References
+
+> Ashley-Ross, Miram A. (1994). Metamorphic and Speed Effects on Hindlimb Kinematics During Terrestrial Locomotion in the Salamander _Dicamptodon tenebrosus_ . Journal of Experimental Biology, 193, 285-305.
+> 
+> 
+> Deuchar, Elizabeth M. Biochemical Aspects of Amphibians Development. New York: John Wiley & Sons Inc, 1966.
+> 
+> 
+> Dodd, M.H.I. & Dodd J.M. "The Biology of Metamorphosis." Physiology of the Amphibia. Ed. Brian Lofts. San Francisco: Academic Press, 1976.
+> 
+> 
+> Duellman, William E. & Trueb, Linda. Biology of Amphibians. San Francisco: McGraw-Hill Book Company, 1986.
+> 
+> 
+> Francis, Eric T.B. & Cole. F.J. The Anatomy of the Salamander. New York: Oxford University Press, 1934.
+> 
+> 
+> Harris, Reid N., Semlitsch, Raymond D., Wilbur, Henery M., & Fauth, John E. (1990). Local Variation in the Genetic Basis of Paedomorphosis in the Salamander _Ambystoma talpoideum_ . Evolution, 44(6), 1588-1603.
+> 
+> 
+> Jackson, Mary E. & Semlitsch, Raymond D. (1993). Paedomorphosis in the Salamander _Ambystoma talpoideum_ : Effects of a Fish Predator. Ecology, 74(2), 342-350.
+> 
+> 
+> Kauer, John S. (1988). Real-Time Imaging of Evoked Activity in Local Circuits of the Salamander Olfactory Bulb. Nature, 331, 166-168.
+> 
+> 
+> Leonard, William P., Brown, Herbert A., Jones, Lawrence L.C., McAllister, Kelly R., & Storm, Robert M. Amphibians of Washington and Oregon. Seattle: Seattle Audubon Society, 1996.
+> 
+> 
+> Semlitsch, Raymond D. & Wilbur, Henry M. (1989). Artificial Selection for Paedomorphosis in the Salamander _Ambystoma talpoideum_ . Evolution, 43(1), 105-112.
+> 
+> 
+> Semlitsch, Raymond D. & Wilbur, Henry M. (1990). Paedomorphosis in _Ambystoma talpoideum_ : Maintenance of Population Variation and Alternative Life-History Pathways. Evolution, 44(6), 1604-1613.
+> 
+> 
+> Titus, Tom A. & Gaines, Micheal S. (1991). Genetic Variation in Coastal and Montane Populations of _Ambystoma gracile_(Caudata: Ambysto
+
+### SOURCE S9: Do salamanders' immune systems hold the key to regeneration?
+https://www.sciencedaily.com/releases/2013/05/130520163727.htm
+
+Do salamanders' immune systems hold the key to regeneration?
+https://www.sciencedaily.com/releases/2013/05/130520163727.htm
+
+Title: Do salamanders' immune systems hold the key to regeneration?
+
+URL Source: https://www.sciencedaily.com/releases/2013/05/130520163727.htm
+
+Markdown Content:
+[Skip to main content](https://www.sciencedaily.com/releases/2013/05/130520163727.htm#main)
+
+[![Image 1: ScienceDaily](https://www.sciencedaily.com/images/sd-logo.png)](https://www.sciencedaily.com/ "ScienceDaily")
+
+* * *
+
+Your source for the latest research news
+
+[Follow:](https://www.sciencedaily.com/releases/2013/05/130520163727.htm#)[_Facebook_](https://www.facebook.com/sciencedaily)[_X/Twitter_](https://twitter.com/sciencedaily)[Subscribe:](https://www.sciencedaily.com/releases/2013/05/130520163727.htm#)[_RSS Feeds_](https://www.sciencedaily.com/newsfeeds.htm)[_Newsletter_](https://sciencedaily.substack.com/)
+
+**New!** Sign up for our free **[email newsletter](https://sciencedaily.substack.com/#)**.
+
+Science News
+
+from research organizations
+
+* * *
+
+# Do salamanders' immune systems hold the key to regeneration?
+
+Date:May 20, 2013 Source:Monash University Summary:Salamanders' immune systems are key to their remarkable ability to regrow limbs, and could also underpin their ability to regenerate spinal cords, brain tissue and even parts of their hearts, scientists have found. In new research, scientists have found that when immune cells known as macrophages were systemically removed, salamanders lost their ability to regenerate a limb and instead formed scar tissue.Share:
+
+[Facebook](https://www.sciencedaily.com/releases/2013/05/130520163727.htm#)[Twitter](https://www.sciencedaily.com/releases/2013/05/130520163727.htm#)[Pinterest](https://www.sciencedaily.com/releases/2013/05/130520163727.htm#)[LinkedIN](https://www.sciencedaily.com/releases/2013/05/130520163727.htm#)[Email](https://www.sciencedaily.com/releases/2013/05/130520163727.htm#)
+
+FULL STORY
+
+* * *
+
+Salamanders' immune systems are key to their remarkable ability to regrow limbs, and could also underpin their ability to regenerate spinal cords, brain tissue and even parts of their hearts, scientists have found.
+
+In research published today in the _Proceedings of the National Academy of Sciences_ researchers from the Australian Regenerative Medicine Institute (ARMI) at Monash University found that when immune cells known as macrophages were systemically removed, salamanders lost their ability to regenerate a limb and instead formed scar tissue.
+
+Lead researcher, Dr James Godwin, a Fellow in the laboratory of ARMI Director Professor Nadia Rosenthal, said the findings brought researchers a step closer to understanding what conditions were needed for regeneration.
+
+"Previously, we thought that macrophages were negative for regeneration, and this research shows that that's not the case -- if the macrophages are not present in the early phases of healing, regeneration does not occur," Dr Godwin said.
+
+"Now, we need to find out exactly how these macrophages are contributing to regeneration. Down the road, this could lead to therapies that tweak the human immune system down a more regenerative pathway."
+
+Salamanders deal with injury in a remarkable way. The end result is the complete functional restoration of any tissue, on any part of the body including organs. The regenerated tissue is scar free and almost perfectly replicates the injury site before damage occurred.
+
+"We can look to salamanders as a template of what perfect regeneration looks like," Dr Godwin said.
+
+Aside from "holy grail" applications, such as healing spinal cord and brain injuries, Dr Godwin believes that studying the healing processes of salamanders could lead to new treatments for a number of common conditions, such as heart and liver diseases, which are linked to fibrosis or scarring. Promotion of scar-free healing would also dramatically improve patients' recovery following surgery.
+
+There are indications that there is the capacity for regeneration in a range of animal species, but it has, in most cases been turned off by evolution.
+
+"Some of these regenerative pathways may still be open to us. We may be able to turn up the volume on some of these processes," Dr Godwin said.
+
+"We need to know exactly what salamanders do and how they do it well, so we can reverse-engineer that into human therapies."
+
+*   [RELATED TOPICS](https://www.sciencedaily.com/releases/2013/05/130520163727.htm#)
+    *   [Health & Medicine](https://www.sciencedaily.com/news/health_medicine/)
+        *   [Liver Disease](https://www.sciencedaily.com/news/health_medicine/liver_disease/)
+        *   [Heart Disease](https://www.sciencedaily.com/news/health_medicine/heart_disease/)
+        *   [Disability](https://www.sciencedaily.com/news/health_medicine/disability/)
+        *   [Today's Healthcare](https://www.sciencedaily.com/news/health_medicine/today's_healthcare/)
+
+    *   [Plants & Animals](https://www.sciencedaily.com/news/plants_animals/)
+        *   [New Species](https://www.sciencedaily.com/news/plants_animals/new_species/)
+        *   [Molecular Biology](https://www.sciencedaily.com/news/plants_animals/molecular_biology/)
+        *   [Biology](https://www.sciencedaily.com/news/plants_animals/biology/)
+        *   [Veterinary Medicine](https://www.sciencedaily.com/news/plants_animals/veterinary_medicine/)
+
+*   [RELATED TERMS](https://www.sciencedaily.com/releases/2013/05/130520163727.htm#)
+    *   [Spinal cord](https://www.sciencedaily.com/terms/spinal_cord.htm)
+    *   [Central nervous system](https://www.sciencedaily.com/terms/central_nervous_system.htm)
+    *   [Newt](https://www.sciencedaily.com/terms/newt.htm)
+    *   [Adult stem cell](https://www.sciencedaily.com/terms/adult_stem_cell.htm)
+    *   [Embryonic stem cell](https://www.sciencedaily.com/terms/embryonic_stem_cell.htm)
+    *   [Sympathetic nervous system](https://www.sciencedaily.com/terms/sympathetic_nervous_system.htm)
+    *   [Immune system](https://www.sciencedaily.com/terms/immune_system.htm)
+    *   [Cancer](https://www.sciencedaily.com/terms/cancer.htm)
+
+* * *
+
+**Story Source:**
+
+[Materials](http://monash.edu.au/news/releases/show/do-salamanders-hold-the-solution-to-regeneration) provided by [**Monash University**](http://www.monash.edu.au/). _Note: Content may be edited for style and length._
+
+* * *
+
+**Journal Reference**:
+
+1.   James W. Godwin, Alexander R. Pinto, and Nadia A. Rosenthal. **Macrophages are required for adult salamander limb regeneration**. _PNAS_, May 20, 2013 DOI: [10.1073/pnas.1300290110](http://dx.doi.org/10.1073/pnas.1300290110)
+
+* * *
+
+**Cite This Page**:
+
+*   [MLA](https://www.sciencedaily.com/releases/2013/05/130520163727.htm#citation_mla)
+*   [APA](https://www.sciencedaily.com/releases/2013/05/130520163727.htm#citation_apa)
+*   [Chicago](https://www.sciencedaily.com/releases/2013/05/130520163727.htm#citation_chicago)
+
+Monash University. "Do salamanders' immune systems hold the key to regeneration?." ScienceDaily. ScienceDaily, 20 May 2013. <www.sciencedaily.com/releases/2013/05/130520163727.htm>.
+
+Monash University. (2013, May 20). Do salamanders' immune systems hold the key to regeneration?. _ScienceDaily_. Retrieved December 11, 2026 from www.sciencedaily.com/releases/2013/05/130520163727.htm
+
+Monash University. "Do salamanders' immune systems hold the key to regeneration?." ScienceDaily. www.sciencedaily.com/releases/2013/05/130520163727.htm (accessed December 11, 2026).
+
+  
+
+## Explore More
+
+from ScienceDaily
+
+* * *
+
+RELATED STORIES
+
+* * *
+
+[Scientists Found the “holy Grail” Gene That Could One Day Help Humans Regrow Limbs](https://www.sciencedaily.com/releases/2026/05/260508003121.htm)
+
+May 9, 2026  Scientists studying axolotls, zebrafish, and mice have uncovered a shared set of genes that may one day help humans regrow lost limbs. By identifying powerful “SP genes” involved in regeneration, ... 
+
+[Lab Grown Human Spinal Cord Heals After Injury in Major Breakthrough](https://www.sciencedaily.com/releases/2026/02/260216044003.htm)
+
+Feb. 16, 2026  Researchers have built a realistic human mini spinal cord in the lab and used it to simulate traumatic injury. The model reproduced key damage seen in real spinal cord injuries, including ... 
+
+[Why Can Zebrafish Regenerate Damaged Heart Tissue, While Other Fish Species Cannot?](https://www.sciencedaily.com/releases/2024/04/240418175229.htm)
+
+Apr. 18, 2024  A heart attack will leave a permanent scar on a human heart, yet other animals, including zebrafish, can clear cardiac scar tissue and regrow damaged muscle as adults. Biologists sheds new light on ... 
+
+[How Macrophages Regulate Regenerative Healing in Spiny Mice](https://www.sciencedaily.com/releases/2024/01/240125150044.htm)
+
+Jan. 25, 2024  A team of researchers is delving deeper into the science behind how spiny mice can regenerate lost tissue and using what they learn to trigger regeneration in other types of mice -- advances which ... 
+
+[Study Maps How Brain Reacts to Infections](https://www.sciencedaily.com/releases/2022/10/221012132342.htm)
+
+Oct. 12, 2022  Researchers have mapped in detail how the immune system acts against pathogens invading the brain. The results show that the first line of defense is formed by brain-resident macrophages. These ... 
+
+[New Research Challenges Long-Held Beliefs About Limb Regeneration](https://www.sciencedaily.com/releases/2022/07/220705194133.htm)
+
+July 5, 2022  Researchers are challenging a centuries-old beliefs about how mammals might regenerate damaged parts of the body. In humans, the natural ability to regenerate is limited to tissues like the ... 
+
+* * *
+
+TRENDING AT [SCITECHDAILY.com](https://scitechdaily.com/)
+
+* * *
+
+[Scientists Turn Ordinary Wood Into a Transparent Material That Rivals Aluminum](https://scitechdaily.com/scientists-turn-ordinary-wood-into-a-transparent-material-that-rivals-aluminum/)
+
+[Chemists Develop a Hydrogen Fuel Cell Catalyst 18 Times More Active Than Platinum](https://scitechdaily.com/chemists-develop-a-hydrogen-fuel-cell-catalyst-18-times-more-active-than-platinum/)
+
+[Scientists Discover Natural Molecule That Promotes Weight Loss Without Making Food Less Rewarding](https://scitechdaily.com/scientists-discover-natural-molecule-that-promotes-weight-loss-without-making-food-less-rewarding/)
+
+[Researchers Finally Discover What a Long-Ignored Human Muscle Actually Does](https://scitechdaily.com/researchers-finally-discover-what-a-long-ignored-human-muscle-actually-does/)
+
+[Print](https://www.sciencedaily.com/releases/2013/05/130520163727.htm#)[Email](https://www.sciencedaily.com/releases/2013/05/130520163727.htm#)[Share](https://www.sciencedaily.com/releases/2013/05/130520163727.htm#)
+
+* * *
+
+## [Breaking](https://www.sciencedaily.com/breaking/)
+
+this hour
+
+* * *
+
+*   [Astronomers Discover a “Disappearing Planet”](https://www.sciencedaily.com/releases/2026/12/261209060225.htm)
+*   [The Surprisingly Dark History of Sleep](https://www.sciencedaily.com/releases/2026/12/261209235634.htm)
+*   [NASA’s Europa Clipper Reveals Earth’s Glow](https://www.sciencedaily.com/releases/2026/12/261209235641.htm)
+*   [Spirulina Could Fight Vitamin B12 Deficiency](https://www.sciencedaily.com/releases/2026/12/261209014632.htm)
+*   [Mariana Trench Reveals a Volcanic Surprise](https://www.sciencedaily.com/releases/2026/12/261208005148.htm)
+*   [AI Uncovers Hidden Ozempic Side Effects](https://www.sciencedaily.com/releases/2026/12/261209015451.htm)
+*   [The Hidden Link Between Distant Earthquakes](https://www.sciencedaily.com/releases/2026/12/261208005146.htm)
+*   [How Dinosaurs Really Ate Their Prey](https://www.sciencedaily.com/releases/2026/12/261207182501.htm)
+*   [Student Discovers a Hidden Snake Species](https://www.sciencedaily.com/releases/2026/12/261207182458.htm)
+*   [James Webb Unlocks Secrets of Hot Jupiters](https://www.sciencedaily.com/releases/2026/12/261207182456.htm)
+
+## Trending Topics
+
+this week
+
+* * *
+
+[HEALTH & MEDICINE](https://www.sciencedaily.com/news/health_medicine/)
+
+[Pharmacology](https://www.sciencedaily.com/news/health_medicine/pharmacology/)
+
+[Sleep Disorder Research](https://www.sciencedaily.com/news/health_medicine/sleep_disorders/)
+
+[Arthritis](https://www.sciencedaily.com/news/health_medicine/arthritis/)
+
+[MIND & BRAIN](https://www.sciencedaily.com/news/mind_brain/)
+
+[Perception](https://www.sciencedaily.com/news/mind_brain/perception/)
+
+[Insomnia](https://www.sciencedaily.com/news/mind_brain/insomnia/)
+
+[Depression](https://www.sciencedaily.com/news/mind_brain/depression/)
+
+[LIVING & WELL](https://www.sciencedaily.com/news/living_well/)
+
+[Skin Care](https://www.sciencedaily.com/news/health_medicine/skin_care/)
+
+[Relationships](https://www.sciencedaily.com/news/mind_brain/relationships/)
+
+[Spirituality](https://www.sciencedaily.com/news/mind_brain/spirituality/)
+
+## Strange & Offbeat
+
+* * *
+
+[HEALTH & MEDICINE](https://www.sciencedaily.com/news/strange_offbeat/health_medicine/)
+
+[Scientists Discover How Viagra May Help Stop Cancer from Spreading](https://www.sciencedaily.com/releases/2026/11/261130004245.htm)
+
+[Mysterious New Viruses Reveal a Missing Link in Evolution](https://www.sciencedaily.com/releases/2026/11/261122060334.htm)
+
+[Mice Slept 70% Less After Scientists Switched Off These Brain Cells](https://www.sciencedaily.com/releases/2026/11/261122060336.htm)
+
+[MIND & BRAIN](https://www.sciencedaily.com/news/strange_offbeat/mind_brain/)
+
+[Man Starts Seeing His Cat’s Eyes on Human Faces After Brain Surgery](https://www.sciencedaily.com/releases/2026/12/261208005142.htm)
+
+[Massive Study of 1.1 Million People Reveals How DNA Helps Shape Your Personality](https://www.sciencedaily.com/releases/2026/11/261129061052.htm)
+
+[Yale Scientists Develop Brain-Computer Interface That Lets You Play Video Games With Your Mind](https://www.sciencedaily.com/releases/2026/11/261128193140.htm)
+
+[LIVING & WELL](https://www.sciencedaily.com/news/strange_offbeat/living_well/)
+
+[Al

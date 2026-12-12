@@ -1,0 +1,65 @@
+[
+ {
+  "id": "S1",
+  "kind": "wikipedia",
+  "title": "Axolotl",
+  "url": "https://en.wikipedia.org/wiki/Axolotl",
+  "file": "wiki-Axolotl.txt"
+ },
+ {
+  "id": "S2",
+  "kind": "wikipedia",
+  "title": "Neoteny",
+  "url": "https://en.wikipedia.org/wiki/Neoteny",
+  "file": "wiki-Neoteny.txt"
+ },
+ {
+  "id": "S3",
+  "kind": "wikipedia",
+  "title": "Regeneration (biology)",
+  "url": "https://en.wikipedia.org/wiki/Regeneration_(biology)",
+  "file": "wiki-Regeneration_biology_.txt"
+ },
+ {
+  "id": "S4",
+  "kind": "web",
+  "title": "ITIS - Report: Ambystoma mexicanum",
+  "url": "https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=586244",
+  "file": "web-4.md"
+ },
+ {
+  "id": "S5",
+  "kind": "web",
+  "title": "Ambystoma mexicanum (Shaw and Nodder, 1798)",
+  "url": "https://amphibiansoftheworld.amnh.org/Amphibia/Caudata/Ambystomatidae/Ambystoma/Ambystoma-mexicanum",
+  "file": "web-5.md"
+ },
+ {
+  "id": "S6",
+  "kind": "web",
+  "title": "Being More Infantile May Have Led to Bigger Brains",
+  "url": "http://www.scientificamerican.com/article/being-more-infantile/",
+  "file": "web-6.md"
+ },
+ {
+  "id": "S7",
+  "kind": "web",
+  "title": "The Evolution of Centriole Structure: Heterochrony, Neoteny, and Hypermorphosis",
+  "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7576685",
+  "file": "web-7.md"
+ },
+ {
+  "id": "S8",
+  "kind": "web",
+  "title": "Metamorphosis vs Neoteny",
+  "url": "https://pages.uoregon.edu/titus/herp_old/neoteny.htm",
+  "file": "web-8.md"
+ },
+ {
+  "id": "S9",
+  "kind": "web",
+  "title": "Do salamanders' immune systems hold the key to regeneration?",
+  "url": "https://www.sciencedaily.com/releases/2013/05/130520163727.htm",
+  "file": "web-9.md"
+ }
+]
