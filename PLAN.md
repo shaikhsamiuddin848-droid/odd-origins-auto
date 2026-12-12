@@ -36,7 +36,7 @@ projects/odd-origins-auto/
   build-scenes.mjs  edit.json → graphics/compositions/<slug>/scene-NN.html (Odd Origins look via oo.js, generic)
   cloud.mjs         GitHub: job (one video in Actions), render/wait/preview, pull, engine, sync
   stages/           research, script, voice, photos, renders, plan (rough fallback), draft, delivery, mix, music-bed, finish
-  queue.json        the topic queue (30 topics from channels/odd-origins/topics.md)
+  queue.json        the topic queue (200 topics from channels/odd-origins/topics.md)
   dashboard/        the page (same page locally and online)
   worker/           Cloudflare Worker odd-origins-studio (password, reads state/, writes state/inbox.json, starts pipeline.yml)
   .github/workflows pipeline.yml (whole video, PC off) · render.yml (final render, matrix per scene)

@@ -312,17 +312,6 @@
    "status": "idea"
   },
   {
-   "slug": "whale-legs",
-   "topic": "Whale evolution (from land to sea)",
-   "title": "How a Wolf-Sized Land Animal Became the Blue Whale",
-   "angle": "Pakicetus to Basilosaurus (fossils as the lineage only); the hind-leg bones still inside whales; the blue whale is the biggest animal ever and how it grew so big (2017 baleen study); check the popular 'heart the size of a car' claim against the sources",
-   "wiki": [
-    "Evolution of cetaceans",
-    "Blue whale"
-   ],
-   "status": "idea"
-  },
-  {
    "slug": "horizontal-genes",
    "topic": "Horizontal gene transfer and the bdelloid rotifer",
    "title": "The Animal That Steals Genes From Other Life",
@@ -330,6 +319,1847 @@
    "wiki": [
     "Bdelloidea",
     "Horizontal gene transfer"
+   ],
+   "status": "idea"
+  },
+  {
+   "slug": "pistol-shrimp",
+   "topic": "Pistol shrimp (cavitation snap)",
+   "title": "The Shrimp Whose Snap Makes Light",
+   "angle": "its claw snaps a cavitation bubble that collapses with a flash (shrimpoluminescence, Lohse et al. 2001) and a crack loud enough to jam sonar; check every temperature claim against the paper",
+   "wiki": [
+    "Alpheidae",
+    "Cavitation"
+   ],
+   "status": "idea"
+  },
+  {
+   "slug": "sperm-whale-clicks",
+   "topic": "Sperm whale clicks and codas",
+   "title": "The Loudest Animal on Earth Has a Language",
+   "angle": "the spermaceti organ makes the loudest biological sounds; codas, clans, and the 2024 'phonetic alphabet' study (Sharma et al., Project CETI) with both sides of the debate",
+   "wiki": [
+    "Sperm whale",
+    "Project CETI"
+   ],
+   "status": "idea"
+  },
+  {
+   "slug": "dumbo-octopus",
+   "topic": "Dumbo octopus (Grimpoteuthis)",
+   "title": "The Deepest-Living Octopus Has Ears Like an Elephant",
+   "angle": "Grimpoteuthis flaps fins instead of jetting; one of the deepest-living octopuses; filmed by ROVs; why it has no ink sac",
+   "wiki": [
+    "Grimpoteuthis",
+    "Cirrina"
+   ],
+   "status": "idea"
+  },
+  {
+   "slug": "goblin-shark",
+   "topic": "Goblin shark (slingshot jaw)",
+   "title": "The Shark With a Slingshot Jaw",
+   "angle": "Mitsukurina owstoni throws its jaws forward to catch prey; first filmed feeding in 2008 (NHK); how rarely it is seen",
+   "wiki": [
+    "Goblin shark"
+   ],
+   "status": "idea"
+  },
+  {
+   "slug": "frilled-shark",
+   "topic": "Frilled shark",
+   "title": "The Shark That Looks Like a Sea Serpent",
+   "angle": "Chlamydoselachus anguineus: 300 needle teeth, a pregnancy that may last over three years, and why 'living fossil' is a misleading phrase",
+   "wiki": [
+    "Frilled shark",
+    "Living fossil"
+   ],
+   "status": "idea"
+  },
+  {
+   "slug": "giant-isopod",
+   "topic": "Giant isopod (Bathynomus)",
+   "title": "The Giant Woodlouse of the Deep That Barely Eats",
+   "angle": "Bathynomus giganteus; the Toba Aquarium isopod that refused food for about five years; deep-sea gigantism",
+   "wiki": [
+    "Bathynomus giganteus",
+    "Deep-sea gigantism"
+   ],
+   "status": "idea"
+  },
+  {
+   "slug": "blobfish",
+   "topic": "Blobfish (Psychrolutes)",
+   "title": "We Were Wrong About the Blobfish",
+   "angle": "the 'world's ugliest animal' only looks like that after decompression; at depth it looks like a normal fish; how pressure shapes deep-sea bodies",
+   "wiki": [
+    "Psychrolutes marcidus",
+    "Deep-sea fish"
+   ],
+   "status": "idea"
+  },
+  {
+   "slug": "yeti-crab",
+   "topic": "Yeti crab (Kiwa)",
+   "title": "The Crab That Farms Bacteria on Its Arms",
+   "angle": "Kiwa hirsuta found in 2005; Kiwa puravida waves its hairy claws to feed the bacteria it eats (Thurber et al. 2011)",
+   "wiki": [
+    "Kiwa hirsuta",
+    "Kiwa (crustacean)"
+   ],
+   "status": "idea"
+  },
+  {
+   "slug": "scaly-foot-snail",
+   "topic": "Scaly-foot snail (iron armour)",
+   "title": "The Snail With Armour Made of Iron",
+   "angle": "Chrysomallon squamiferum builds its shell and scales with iron sulfides; first species listed as endangered because of deep-sea mining (IUCN 2019)",
+   "wiki": [
+    "Chrysomallon squamiferum",
+    "Deep sea mining"
+   ],
+   "status": "idea"
+  },
+  {
+   "slug": "pompeii-worm",
+   "topic": "Pompeii worm (heat tolerance)",
+   "title": "The Animal That Lives on a Boiling Chimney",
+   "angle": "Alvinella pompejana sits in tubes on vent chimneys with a fleece of bacteria on its back; what we know (and do not) about how much heat it really tolerates",
+   "wiki": [
+    "Pompeii worm",
+    "Thermophile"
+   ],
+   "status": "idea"
+  },
+  {
+   "slug": "gulper-eel",
+   "topic": "Gulper eel (pelican eel)",
+   "title": "The Fish That Is Mostly Mouth",
+   "angle": "Eurypharynx pelecanoides: a hinged jaw far bigger than its body, a glowing tail tip, and the 2018 ROV footage of one inflating its mouth",
+   "wiki": [
+    "Gulper eel"
+   ],
+   "status": "idea"
+  },
+  {
+   "slug": "black-swallower",
+   "topic": "Black swallower",
+   "title": "The Fish That Eats Prey Bigger Than Itself",
+   "angle": "Chiasmodon niger swallows fish twice its length; some are found dead because the meal rotted before it could be digested",
+   "wiki": [
+    "Black swallower"
+   ],
+   "status": "idea"
+  },
+  {
+   "slug": "stoplight-loosejaw",
+   "topic": "Stoplight loosejaw (red light)",
+   "title": "The Fish With a Secret Red Flashlight",
+   "angle": "most deep-sea animals cannot see red; Malacosteus makes red light and uses a chlorophyll-derived pigment to see it",
+   "wiki": [
+    "Malacosteus niger",
+    "Bioluminescence"
+   ],
+   "status": "idea"
+  },
+  {
+   "slug": "glass-octopus",
+   "topic": "Glass octopus (transparency)",
+   "title": "How to Become Invisible in the Open Ocean",
+   "angle": "Vitreledonella richardi and other transparent animals; the 2021 Schmidt Ocean footage; why transparency works and what gives animals away (eyes, guts)",
+   "wiki": [
+    "Glass octopus",
+    "Transparency and translucency"
+   ],
+   "status": "idea"
+  },
+  {
+   "slug": "giant-larvacean",
+   "topic": "Giant larvacean (mucus houses)",
+   "title": "The Tiny Animal That Builds Mucus Palaces",
+   "angle": "giant larvaceans build mucus 'houses' up to a meter across and discard them often; they carry carbon to the seafloor (MBARI, Katija et al. 2017; 3D laser scans 2020)",
+   "wiki": [
+    "Larvacea",
+    "Marine snow"
+   ],
+   "status": "idea"
+  },
+  {
+   "slug": "marine-snow",
+   "topic": "Marine snow and the biological pump",
+   "title": "The Snow That Never Stops Falling in the Ocean",
+   "angle": "dead plankton, faeces and mucus sink as 'marine snow' and feed the deep; how it locks carbon away and why it matters for climate",
+   "wiki": [
+    "Marine snow",
+    "Biological pump"
+   ],
+   "status": "idea"
+  },
+  {
+   "slug": "diel-migration",
+   "topic": "Diel vertical migration",
+   "title": "The Biggest Migration on Earth Happens Every Night",
+   "angle": "billions of animals rise from the twilight zone each night and sink at dawn; first noticed as WWII sonar's 'false bottom' (the deep scattering layer)",
+   "wiki": [
+    "Diel vertical migration",
+    "Deep scattering layer"
+   ],
+   "status": "idea"
+  },
+  {
+   "slug": "twilight-zone",
+   "topic": "The ocean's twilight zone (mesopelagic)",
+   "title": "The Hidden Layer of the Ocean Full of Fish",
+   "angle": "the mesopelagic may hold more fish biomass than all fisheries combined (estimates vary hugely); lanternfish and the race to fish it",
+   "wiki": [
+    "Mesopelagic zone",
+    "Lanternfish"
+   ],
+   "status": "idea"
+  },
+  {
+   "slug": "bristlemouth",
+   "topic": "Bristlemouths (Cyclothone)",
+   "title": "The Most Common Vertebrate You've Never Heard Of",
+   "angle": "tiny Cyclothone fish may be the most numerous vertebrates on Earth; how scientists estimate it and why nobody sees them",
+   "wiki": [
+    "Cyclothone",
+    "Gonostomatidae"
+   ],
+   "status": "idea"
+  },
+  {
+   "slug": "coelacanth",
+   "topic": "Coelacanth (rediscovery 1938)",
+   "title": "The Fish That Was Supposed to Be Extinct",
+   "angle": "Marjorie Courtenay-Latimer's 1938 find in South Africa, the Comoros population, the second species in Indonesia (1997–98), its lobe fins and century-long lifespan (2024 study). Living animal focus; fossils only as its lineage",
+   "wiki": [
+    "Coelacanth",
+    "Latimeria"
+   ],
+   "status": "idea"
+  },
+  {
+   "slug": "nautilus",
+   "topic": "Chambered nautilus (buoyancy)",
+   "title": "The Animal That Controls Its Depth Like a Submarine",
+   "angle": "the nautilus moves liquid in and out of its shell chambers to float; pinhole eyes without a lens; threats from the shell trade",
+   "wiki": [
+    "Nautilus",
+    "Siphuncle"
+   ],
+   "status": "idea"
+  },
+  {
+   "slug": "vent-shrimp",
+   "topic": "Rimicaris (vent shrimp with a 'back eye')",
+   "title": "The Shrimp That May See the Glow of Hot Water",
+   "angle": "Rimicaris exoculata has no normal eyes but a light-sensitive patch on its back; the debate over whether it detects the faint glow of hot vents",
+   "wiki": [
+    "Rimicaris exoculata"
+   ],
+   "status": "idea"
+  },
+  {
+   "slug": "cold-seeps",
+   "topic": "Cold seeps and ice worms",
+   "title": "The Worms That Live on Burning Ice",
+   "angle": "methane ice worms found on gas hydrates in the Gulf of Mexico (1997); cold-seep tubeworms that may live for centuries",
+   "wiki": [
+    "Cold seep",
+    "Methane ice worm",
+    "Lamellibrachia luymesi"
+   ],
+   "status": "idea"
+  },
+  {
+   "slug": "deep-coral",
+   "topic": "Deep-sea black corals (oldest living animals)",
+   "title": "The Corals That Have Been Alive for Thousands of Years",
+   "angle": "black corals off Hawaii dated at over 4,000 years (Roark et al. 2009); cold-water reefs without sunlight; trawling damage",
+   "wiki": [
+    "Antipatharia",
+    "Deep-water coral"
+   ],
+   "status": "idea"
+  },
+  {
+   "slug": "glass-sponge",
+   "topic": "Glass sponges (Venus' flower basket)",
+   "title": "The Animals Made of Glass",
+   "angle": "Euplectella's silica skeleton inspired engineers; the shrimp couples trapped inside for life; very long-lived glass sponges (check the age claims)",
+   "wiki": [
+    "Euplectella aspergillum",
+    "Hexactinellid"
+   ],
+   "status": "idea"
+  },
+  {
+   "slug": "leatherback",
+   "topic": "Leatherback turtle (deep diving, cold)",
+   "title": "The Turtle That Dives Over a Kilometer Deep",
+   "angle": "leatherbacks dive past 1,000 m and swim in cold water; how a reptile stays warm (gigantothermy), jellyfish diet, plastic bags",
+   "wiki": [
+    "Leatherback sea turtle",
+    "Gigantothermy"
+   ],
+   "status": "idea"
+  },
+  {
+   "slug": "elephant-seal-sleep",
+   "topic": "Northern elephant seal (sleep while diving)",
+   "title": "The Animal That Sleeps While Sinking Through the Ocean",
+   "angle": "seconds-long naps in spiralling dives (Kendall-Bar et al. 2023, Science), about 2 hours of sleep a day at sea, dives over an hour",
+   "wiki": [
+    "Northern elephant seal",
+    "Sleep in non-human animals"
+   ],
+   "status": "idea"
+  },
+  {
+   "slug": "beaked-whale",
+   "topic": "Cuvier's beaked whale (record dives)",
+   "title": "The Mammal That Holds Its Breath for Over Three Hours",
+   "angle": "dives to about 3,000 m and a 222-minute dive (Quick et al. 2020); how a mammal survives pressure and low oxygen; sonar strandings",
+   "wiki": [
+    "Cuvier's beaked whale"
+   ],
+   "status": "idea"
+  },
+  {
+   "slug": "box-jellyfish",
+   "topic": "Box jellyfish (24 eyes, venom)",
+   "title": "The Jellyfish With 24 Eyes and No Brain",
+   "angle": "box jellies steer with eyes that have lenses; the most venomous marine animal claim, Irukandji, and what first aid really works",
+   "wiki": [
+    "Box jellyfish",
+    "Irukandji jellyfish"
+   ],
+   "status": "idea"
+  },
+  {
+   "slug": "man-o-war",
+   "topic": "Portuguese man o' war (not a jellyfish)",
+   "title": "The Thing That Looks Like a Jellyfish but Isn't",
+   "angle": "a floating colony of specialised zooids with a gas sail; left- and right-sailing forms; why its stings still work on a beach",
+   "wiki": [
+    "Portuguese man o' war"
+   ],
+   "status": "idea"
+  },
+  {
+   "slug": "hummingbird-torpor",
+   "topic": "Hummingbird metabolism and torpor",
+   "title": "The Bird That Nearly Shuts Down Every Night",
+   "angle": "the highest metabolism of any vertebrate; torpor at night, black metaltail body temperature down to 3.3 °C (Wolf et al. 2020)",
+   "wiki": [
+    "Hummingbird",
+    "Torpor"
+   ],
+   "status": "idea"
+  },
+  {
+   "slug": "giraffe-blood",
+   "topic": "Giraffe circulation (blood pressure)",
+   "title": "How a Giraffe Pumps Blood Up a Two-Meter Neck",
+   "angle": "the highest blood pressure of any mammal, tight skin on the legs like compression stockings, and the 2016 and 2021 giraffe genomes",
+   "wiki": [
+    "Giraffe"
+   ],
+   "status": "idea"
+  },
+  {
+   "slug": "chameleon",
+   "topic": "Chameleon colour change and tongue",
+   "title": "How a Chameleon Changes Colour Without Pigment",
+   "angle": "colour change with tunable nanocrystals in the skin (Teyssier et al. 2015); a ballistic tongue among the fastest movements in vertebrates",
+   "wiki": [
+    "Chameleon",
+    "Iridophore"
+   ],
+   "status": "idea"
+  },
+  {
+   "slug": "woodpecker-head",
+   "topic": "Woodpecker head (shock absorber myth)",
+   "title": "We Were Wrong About Woodpecker Heads",
+   "angle": "the old shock-absorber idea vs the 2022 study showing the head works as a stiff hammer (Van Wassenbergh et al.); a tongue that wraps around the skull",
+   "wiki": [
+    "Woodpecker"
+   ],
+   "status": "idea"
+  },
+  {
+   "slug": "sloth",
+   "topic": "Sloth (slow metabolism, ecosystem in fur)",
+   "title": "Why Sloths Are So Slow",
+   "angle": "one of the slowest metabolisms of any mammal, algae and moths living in their fur, the risky weekly trip down to the ground to defecate",
+   "wiki": [
+    "Sloth",
+    "Bradypus"
+   ],
+   "status": "idea"
+  },
+  {
+   "slug": "pangolin",
+   "topic": "Pangolin (scales, most trafficked mammal)",
+   "title": "The Only Mammal Covered in Scales",
+   "angle": "keratin scales, a tongue anchored near the pelvis, rolling into a ball; the most trafficked mammal in the world",
+   "wiki": [
+    "Pangolin"
+   ],
+   "status": "idea"
+  },
+  {
+   "slug": "star-nosed-mole",
+   "topic": "Star-nosed mole (fastest eater)",
+   "title": "The Mammal With a Star on Its Face",
+   "angle": "22 fleshy rays with about 25,000 touch receptors; finds and eats food in about a quarter of a second (Catania); smells underwater by blowing bubbles",
+   "wiki": [
+    "Star-nosed mole"
+   ],
+   "status": "idea"
+  },
+  {
+   "slug": "aye-aye",
+   "topic": "Aye-aye (percussive foraging)",
+   "title": "The Primate That Hunts by Tapping",
+   "angle": "a thin middle finger for tapping wood and listening for grubs; why superstition endangered it; the 2022 nose-picking study",
+   "wiki": [
+    "Aye-aye"
+   ],
+   "status": "idea"
+  },
+  {
+   "slug": "okapi",
+   "topic": "Okapi (the forest giraffe)",
+   "title": "The Giraffe That Hid in the Jungle Until 1901",
+   "angle": "known to Europeans only from rumours until 1901; zebra stripes on a giraffe relative; the Okapi Wildlife Reserve and conflict in DR Congo",
+   "wiki": [
+    "Okapi"
+   ],
+   "status": "idea"
+  },
+  {
+   "slug": "sea-cucumber",
+   "topic": "Sea cucumbers (evisceration)",
+   "title": "The Animal That Throws Out Its Own Guts",
+   "angle": "defensive evisceration and regrowth, breathing through 'respiratory trees' near the anus, and the pearlfish that lives inside",
+   "wiki": [
+    "Sea cucumber",
+    "Pearlfish"
+   ],
+   "status": "idea"
+  },
+  {
+   "slug": "sea-star",
+   "topic": "Sea stars (regeneration, wasting disease)",
+   "title": "The Animal That Can Regrow From One Arm",
+   "angle": "some sea stars regrow a whole body from one arm; no brain, no blood; sea star wasting disease killed billions from 2013 (cause identified 2025)",
+   "wiki": [
+    "Starfish",
+    "Sea star wasting disease"
+   ],
+   "status": "idea"
+  },
+  {
+   "slug": "planarian",
+   "topic": "Planarian flatworms (regeneration)",
+   "title": "The Worm You Can Cut Into Hundreds of Pieces",
+   "angle": "Thomas Hunt Morgan's 1898 experiments (a 1/279th piece regrew), neoblast stem cells, the debated memory experiments then and in 2013",
+   "wiki": [
+    "Planarian",
+    "Regeneration (biology)"
+   ],
+   "status": "idea"
+  },
+  {
+   "slug": "hydra",
+   "topic": "Hydra (no aging)",
+   "title": "The Animal That Doesn't Seem to Grow Old",
+   "angle": "freshwater Hydra keeps renewing itself with stem cells; Daniel Martínez's mortality studies (1998, 2015); what that says about aging",
+   "wiki": [
+    "Hydra (genus)",
+    "Biological immortality"
+   ],
+   "status": "idea"
+  },
+  {
+   "slug": "lobster-myth",
+   "topic": "Lobsters (immortality myth)",
+   "title": "Are Lobsters Really Immortal?",
+   "angle": "the internet claim vs the science: telomerase, growth without a fixed end, and why moulting eventually kills old lobsters",
+   "wiki": [
+    "Lobster",
+    "Senescence"
+   ],
+   "status": "idea"
+  },
+  {
+   "slug": "bowhead-whale",
+   "topic": "Bowhead whale (200-year lifespan)",
+   "title": "The Whale That Lives Over 200 Years",
+   "angle": "old harpoon tips found in living whales; eye-lens dating (George et al. 1999); DNA repair genes (2025 study) and Peto's paradox",
+   "wiki": [
+    "Bowhead whale",
+    "Peto's paradox"
+   ],
+   "status": "idea"
+  },
+  {
+   "slug": "elephant-cancer",
+   "topic": "Elephants and cancer (TP53)",
+   "title": "Why Elephants Almost Never Get Cancer",
+   "angle": "about 20 copies of the TP53 gene (Abegglen et al. 2015), the revived 'zombie gene' LIF6, and Peto's paradox",
+   "wiki": [
+    "Peto's paradox",
+    "P53"
+   ],
+   "status": "idea"
+  },
+  {
+   "slug": "camel",
+   "topic": "Camel (water and heat)",
+   "title": "How a Camel Survives Weeks Without Water",
+   "angle": "the hump stores fat, not water; oval red blood cells, a body temperature that swings several degrees, kidneys and nose that save water",
+   "wiki": [
+    "Dromedary",
+    "Camel"
+   ],
+   "status": "idea"
+  },
+  {
+   "slug": "kangaroo-rat",
+   "topic": "Kangaroo rat (never drinks)",
+   "title": "The Animal That Never Needs to Drink",
+   "angle": "gets water from seeds and its own metabolism; super-concentrated urine; escapes rattlesnakes with acrobatic kicks (Freymiller et al. 2019)",
+   "wiki": [
+    "Kangaroo rat",
+    "Metabolic water"
+   ],
+   "status": "idea"
+  },
+  {
+   "slug": "arctic-ground-squirrel",
+   "topic": "Arctic ground squirrel (supercooling)",
+   "title": "The Animal Whose Body Drops Below Freezing",
+   "angle": "hibernating at −2.9 °C body temperature (Barnes 1989) without freezing; how it reheats itself and what medicine learns from it",
+   "wiki": [
+    "Arctic ground squirrel",
+    "Hibernation"
+   ],
+   "status": "idea"
+  },
+  {
+   "slug": "wood-frog",
+   "topic": "Wood frog (freezes solid)",
+   "title": "The Frog That Freezes Solid and Comes Back to Life",
+   "angle": "no heartbeat, no breathing, ice in its body; glucose as antifreeze; Alaska frogs survive around −18 °C (Larson et al. 2014)",
+   "wiki": [
+    "Wood frog",
+    "Cryoprotectant"
+   ],
+   "status": "idea"
+  },
+  {
+   "slug": "icefish",
+   "topic": "Antarctic icefish (no red blood cells)",
+   "title": "The Fish With Clear Blood",
+   "angle": "the only vertebrates without hemoglobin; antifreeze proteins; the giant icefish nesting colony found in the Weddell Sea in 2021 (about 60 million nests)",
+   "wiki": [
+    "Channichthyidae",
+    "Antifreeze protein"
+   ],
+   "status": "idea"
+  },
+  {
+   "slug": "lungfish",
+   "topic": "African lungfish (estivation)",
+   "title": "The Fish That Can Live for Years Without Water",
+   "angle": "it seals itself in a mucus cocoon in dried mud and breathes air; the Australian lungfish has the biggest animal genome sequenced (2021)",
+   "wiki": [
+    "African lungfish",
+    "Aestivation"
+   ],
+   "status": "idea"
+  },
+  {
+   "slug": "archerfish",
+   "topic": "Archerfish (spitting at insects)",
+   "title": "The Fish That Shoots Insects Out of the Air",
+   "angle": "water jets that correct for refraction; archerfish that learned to recognise human faces (Newport et al. 2016)",
+   "wiki": [
+    "Archerfish"
+   ],
+   "status": "idea"
+  },
+  {
+   "slug": "four-eyed-fish",
+   "topic": "Four-eyed fish (Anableps)",
+   "title": "The Fish That Sees Above and Below Water at Once",
+   "angle": "split pupils, two retina zones, and a lens shaped for air and water at the same time",
+   "wiki": [
+    "Anableps"
+   ],
+   "status": "idea"
+  },
+  {
+   "slug": "mudskipper",
+   "topic": "Mudskipper (fish on land)",
+   "title": "The Fish That Walks, Climbs and Breathes Air",
+   "angle": "breathing through skin and gill chambers, eyes that drop into sockets to stay wet (blinking studied in 2023), and what it says about the move to land",
+   "wiki": [
+    "Mudskipper"
+   ],
+   "status": "idea"
+  },
+  {
+   "slug": "flying-fish",
+   "topic": "Flying fish",
+   "title": "How a Fish Learned to Fly",
+   "angle": "glides of hundreds of meters, a tail used like an outboard motor, and why gliding evolved",
+   "wiki": [
+    "Flying fish"
+   ],
+   "status": "idea"
+  },
+  {
+   "slug": "flying-snake",
+   "topic": "Paradise flying snake",
+   "title": "The Snake That Flies",
+   "angle": "Chrysopelea flattens its body and undulates in the air (Yeaton, Socha et al. 2020 motion-capture study)",
+   "wiki": [
+    "Chrysopelea",
+    "Chrysopelea paradisi"
+   ],
+   "status": "idea"
+  },
+  {
+   "slug": "draco-lizard",
+   "topic": "Draco lizard (rib wings)",
+   "title": "The Lizard With Wings Made of Ribs",
+   "angle": "Draco spreads its ribs as a gliding membrane and grips it with its front legs (Dehling 2017)",
+   "wiki": [
+    "Draco (lizard)"
+   ],
+   "status": "idea"
+  },
+  {
+   "slug": "basilisk-lizard",
+   "topic": "Basilisk lizard (runs on water)",
+   "title": "How a Lizard Runs on Water",
+   "angle": "the 'Jesus Christ lizard' slaps and strokes the surface to stay up (Glasheen & McMahon 1996); why a human could not",
+   "wiki": [
+    "Common basilisk",
+    "Basiliscus"
+   ],
+   "status": "idea"
+  },
+  {
+   "slug": "gecko-feet",
+   "topic": "Gecko feet (van der Waals)",
+   "title": "How Geckos Walk on Ceilings",
+   "angle": "millions of setae and van der Waals forces (Autumn et al. 2000); self-cleaning feet; gecko-inspired adhesives",
+   "wiki": [
+    "Gecko",
+    "Synthetic setae"
+   ],
+   "status": "idea"
+  },
+  {
+   "slug": "horned-lizard",
+   "topic": "Texas horned lizard (blood squirting)",
+   "title": "The Lizard That Shoots Blood From Its Eyes",
+   "angle": "squirts blood from its eye sockets at coyotes and dogs; why the blood tastes bad to canines; harvester-ant diet and decline",
+   "wiki": [
+    "Texas horned lizard"
+   ],
+   "status": "idea"
+  },
+  {
+   "slug": "hairy-frog",
+   "topic": "Hairy frog (breaks own bones for claws)",
+   "title": "The Frog That Breaks Its Own Bones to Make Claws",
+   "angle": "Trichobatrachus robustus pushes bone through its toe skin (Blackburn et al. 2008); the 'hairs' are skin for breathing",
+   "wiki": [
+    "Trichobatrachus"
+   ],
+   "status": "idea"
+  },
+  {
+   "slug": "surinam-toad",
+   "topic": "Surinam toad (babies from the back)",
+   "title": "The Toad That Grows Babies in Its Back",
+   "angle": "eggs embed in the mother's back skin and froglets emerge; a flat aquatic frog that hunts by touch",
+   "wiki": [
+    "Surinam toad"
+   ],
+   "status": "idea"
+  },
+  {
+   "slug": "gastric-brooding-frog",
+   "topic": "Gastric-brooding frog and de-extinction",
+   "title": "The Frog That Gave Birth Through Its Mouth",
+   "angle": "Rheobatrachus brooded tadpoles in its stomach, vanished in the 1980s; the 2013 Lazarus Project cloned embryos (a recent extinction, not Deep Time's deep past)",
+   "wiki": [
+    "Gastric-brooding frog",
+    "De-extinction"
+   ],
+   "status": "idea"
+  },
+  {
+   "slug": "seahorse",
+   "topic": "Seahorses (male pregnancy)",
+   "title": "The Only Animal Where the Father Gets Pregnant",
+   "angle": "male seahorses carry a placenta-like pouch; the 2016 seahorse genome; why seahorses are shaped like that",
+   "wiki": [
+    "Seahorse",
+    "Male pregnancy"
+   ],
+   "status": "idea"
+  },
+  {
+   "slug": "flashlight-fish",
+   "topic": "Flashlight fish and bobtail squid (light from bacteria)",
+   "title": "The Animals That Keep Glowing Bacteria as Lights",
+   "angle": "flashlight fish blink symbiotic light organs to hunt and signal; the Hawaiian bobtail squid uses bacteria as an invisibility cloak",
+   "wiki": [
+    "Anomalopidae",
+    "Hawaiian bobtail squid"
+   ],
+   "status": "idea"
+  },
+  {
+   "slug": "deinococcus",
+   "topic": "Deinococcus radiodurans (radiation)",
+   "title": "The Bacterium That Shrugs Off Radiation",
+   "angle": "'Conan the Bacterium' rebuilds its shattered DNA; found in irradiated canned meat (1956); survived three years outside the ISS (2020)",
+   "wiki": [
+    "Deinococcus radiodurans"
+   ],
+   "status": "idea"
+  },
+  {
+   "slug": "permafrost-revival",
+   "topic": "Nematode revived after 46,000 years",
+   "title": "The Worm That Woke Up After 46,000 Years",
+   "angle": "Panagrolaimus kolymaensis revived from Siberian permafrost (Shatilovich et al. 2023); how cryptobiosis pauses life",
+   "wiki": [
+    "Panagrolaimus kolymaensis",
+    "Cryptobiosis"
+   ],
+   "status": "idea"
+  },
+  {
+   "slug": "brine-shrimp",
+   "topic": "Brine shrimp cysts (Sea-Monkeys)",
+   "title": "The Eggs That Wait Years for Water",
+   "angle": "Artemia cysts survive drying for years; how 'Sea-Monkeys' were marketed; the salty lakes where they live",
+   "wiki": [
+    "Artemia",
+    "Sea-Monkeys"
+   ],
+   "status": "idea"
+  },
+  {
+   "slug": "killifish",
+   "topic": "Turquoise killifish",
+   "title": "The Fish That Lives Only a Few Months",
+   "angle": "Nothobranchius furzeri lives in temporary African pools; eggs wait out the dry season in diapause; a model for aging research",
+   "wiki": [
+    "Nothobranchius furzeri",
+    "Diapause"
+   ],
+   "status": "idea"
+  },
+  {
+   "slug": "devils-hole-pupfish",
+   "topic": "Devils Hole pupfish (rarest fish)",
+   "title": "The Fish That Lives in One Hole in the Desert",
+   "angle": "the whole species lives in one water-filled cavern in Nevada; counts fell to 35 in 2013; earthquakes that slosh its home",
+   "wiki": [
+    "Devils Hole pupfish",
+    "Devils Hole"
+   ],
+   "status": "idea"
+  },
+  {
+   "slug": "olm",
+   "topic": "Olm (cave salamander)",
+   "title": "The Cave Salamander That Didn't Move for Seven Years",
+   "angle": "the 'baby dragon' of Balkan caves: blind, may live about 100 years, one tagged olm stayed in place for over seven years (Balázs et al. 2020)",
+   "wiki": [
+    "Olm"
+   ],
+   "status": "idea"
+  },
+  {
+   "slug": "cave-fish",
+   "topic": "Mexican blind cavefish (losing eyes)",
+   "title": "Why Cave Fish Lost Their Eyes",
+   "angle": "Astyanax mexicanus surface and cave forms of one species; how eyes are lost; insulin resistance without disease (Riddle et al. 2018)",
+   "wiki": [
+    "Mexican tetra"
+   ],
+   "status": "idea"
+  },
+  {
+   "slug": "antarctic-midge",
+   "topic": "Antarctic midge (only insect of Antarctica)",
+   "title": "The Only Insect That Lives in Antarctica",
+   "angle": "Belgica antarctica: flightless, a tiny genome, survives freezing and drying, a two-year life cycle",
+   "wiki": [
+    "Belgica antarctica"
+   ],
+   "status": "idea"
+  },
+  {
+   "slug": "snow-leopard",
+   "topic": "Snow leopard (high altitude)",
+   "title": "How the Snow Leopard Survives on the Roof of the World",
+   "angle": "a tail used as blanket and balance, big nasal cavities for thin air, camera-trap science and altitude genetics",
+   "wiki": [
+    "Snow leopard"
+   ],
+   "status": "idea"
+  },
+  {
+   "slug": "bar-headed-goose",
+   "topic": "Bar-headed goose (flying over the Himalaya)",
+   "title": "The Bird That Flies Over the Himalayas",
+   "angle": "hemoglobin tuned to thin air, the 2015 wind-tunnel study, and the 'over Everest' myth vs tracked data (Hawkes et al. 2011)",
+   "wiki": [
+    "Bar-headed goose"
+   ],
+   "status": "idea"
+  },
+  {
+   "slug": "emperor-penguin",
+   "topic": "Emperor penguin winter",
+   "title": "The Bird That Raises Its Chick in the Antarctic Winter",
+   "angle": "males incubate for about two months without eating; huddling physics; colonies found from space by their droppings (2009, 2012) and sea-ice loss",
+   "wiki": [
+    "Emperor penguin"
+   ],
+   "status": "idea"
+  },
+  {
+   "slug": "musk-ox",
+   "topic": "Musk ox",
+   "title": "The Ice Age Animal That Never Left",
+   "angle": "qiviut wool warmer than sheep's wool, defensive circles, near-extinction and return; living animal focus, the Ice Age only as context",
+   "wiki": [
+    "Muskox"
+   ],
+   "status": "idea"
+  },
+  {
+   "slug": "devil-worm",
+   "topic": "Halicephalobus mephisto (devil worm)",
+   "title": "The Worm Found More Than a Kilometer Underground",
+   "angle": "the 'devil worm' from a South African gold mine (Borgonie et al. 2011) and the hidden deep biosphere in rock",
+   "wiki": [
+    "Halicephalobus mephisto",
+    "Deep biosphere"
+   ],
+   "status": "idea"
+  },
+  {
+   "slug": "hyperthermophiles",
+   "topic": "Hyperthermophiles and Thermus aquaticus",
+   "title": "The Life That Grows Above Boiling",
+   "angle": "microbes from vents that grow at 121 °C; Thermus aquaticus from Yellowstone gave us PCR; the limits of life",
+   "wiki": [
+    "Hyperthermophile",
+    "Thermus aquaticus"
+   ],
+   "status": "idea"
+  },
+  {
+   "slug": "fire-ant-rafts",
+   "topic": "Fire ant rafts and army ant bridges",
+   "title": "How Ants Build Living Rafts and Bridges",
+   "angle": "fire ants link bodies into waterproof rafts during floods (Mlot et al. 2011); army ant bridges",
+   "wiki": [
+    "Red imported fire ant",
+    "Army ant"
+   ],
+   "status": "idea"
+  },
+  {
+   "slug": "crow-tools",
+   "topic": "New Caledonian crows (tool making)",
+   "title": "The Bird That Makes Its Own Tools",
+   "angle": "crows that craft hooked tools, use tools in sequence (Taylor et al. 2010), and solve the Aesop's fable test; corvid brains dense with neurons",
+   "wiki": [
+    "New Caledonian crow",
+    "Corvidae"
+   ],
+   "status": "idea"
+  },
+  {
+   "slug": "alex-parrot",
+   "topic": "Alex the African grey parrot",
+   "title": "The Parrot That Seemed to Understand 'Zero'",
+   "angle": "Irene Pepperberg's 30-year study: colours, shapes, a zero-like concept; his last words; what bird brains can and cannot do",
+   "wiki": [
+    "Alex (parrot)",
+    "Grey parrot"
+   ],
+   "status": "idea"
+  },
+  {
+   "slug": "waggle-dance",
+   "topic": "Honeybee waggle dance",
+   "title": "How Bees Tell Each Other Where Food Is",
+   "angle": "Karl von Frisch's Nobel-winning decoding (1973); distance and direction; the 2023 study showing bees partly learn the dance",
+   "wiki": [
+    "Waggle dance",
+    "Western honey bee"
+   ],
+   "status": "idea"
+  },
+  {
+   "slug": "bumblebee-play",
+   "topic": "Bumblebee play and learning",
+   "title": "Do Bees Play?",
+   "angle": "bumblebees roll balls with no reward (Dona et al. 2022); string-pulling culture (2016); the debate about insect sentience",
+   "wiki": [
+    "Bumblebee",
+    "Animal consciousness"
+   ],
+   "status": "idea"
+  },
+  {
+   "slug": "dolphin-names",
+   "topic": "Dolphin signature whistles",
+   "title": "Dolphins Call Each Other by Name",
+   "angle": "signature whistles (Janik et al. 2006, King & Janik 2013), remembered for 20 years (Bruck 2013); what counts as a 'name'",
+   "wiki": [
+    "Common bottlenose dolphin",
+    "Signature whistle"
+   ],
+   "status": "idea"
+  },
+  {
+   "slug": "elephant-mourning",
+   "topic": "Elephant memory and mourning",
+   "title": "Do Elephants Mourn Their Dead?",
+   "angle": "elephants investigate bones, reports of Asian elephants burying calves (2024 study, debated), matriarch memory and drought survival",
+   "wiki": [
+    "Elephant cognition",
+    "Animal grief"
+   ],
+   "status": "idea"
+  },
+  {
+   "slug": "chimp-war",
+   "topic": "Gombe Chimpanzee War",
+   "title": "The Four-Year War Between Chimpanzees",
+   "angle": "Jane Goodall's observations of the 1974–78 Gombe war; Ngogo territory expansion; what it does and does not say about humans (both sides). Real people only from archive photos",
+   "wiki": [
+    "Gombe Chimpanzee War",
+    "Chimpanzee"
+   ],
+   "status": "idea"
+  },
+  {
+   "slug": "orangutan-medicine",
+   "topic": "Orangutan wound healing (Rakus)",
+   "title": "The Orangutan That Treated Its Own Wound",
+   "angle": "Rakus chewed a medicinal plant and applied it to a facial wound (Laumer et al. 2024); self-medication across animals",
+   "wiki": [
+    "Bornean orangutan",
+    "Zoopharmacognosy"
+   ],
+   "status": "idea"
+  },
+  {
+   "slug": "octopus-sleep",
+   "topic": "Octopus sleep",
+   "title": "Do Octopuses Dream?",
+   "angle": "two sleep stages in octopus (Pophale et al. 2023), skin colour flashing in active sleep; what sleep is for",
+   "wiki": [
+    "Octopus",
+    "Sleep in non-human animals"
+   ],
+   "status": "idea"
+  },
+  {
+   "slug": "fish-pain",
+   "topic": "Do fish feel pain?",
+   "title": "Do Fish Feel Pain?",
+   "angle": "Lynne Sneddon's trout experiments (2003), the counter-arguments (Key, Rose), and how scientists test pain in animals without words",
+   "wiki": [
+    "Pain in fish",
+    "Animal consciousness"
+   ],
+   "status": "idea"
+  },
+  {
+   "slug": "cleaner-wrasse",
+   "topic": "Cleaner wrasse (mirror test)",
+   "title": "The Fish That Recognised Itself in a Mirror",
+   "angle": "Kohda et al. 2019 and 2023; why the mirror test is disputed; cleaning stations and cheaters",
+   "wiki": [
+    "Bluestreak cleaner wrasse",
+    "Mirror test"
+   ],
+   "status": "idea"
+  },
+  {
+   "slug": "jumping-spider",
+   "topic": "Jumping spiders (vision, planning)",
+   "title": "The Spider That Plans Its Attack",
+   "angle": "Portia spiders plan detours to reach prey; eyes with a moving retina; signs of REM-like sleep (Rößler et al. 2022)",
+   "wiki": [
+    "Jumping spider",
+    "Portia (spider)"
+   ],
+   "status": "idea"
+  },
+  {
+   "slug": "bat-echolocation",
+   "topic": "Bat echolocation",
+   "title": "How Bats See With Sound",
+   "angle": "Spallanzani's 1790s experiments, Donald Griffin's 1938 discovery, tiger moths that jam bat sonar",
+   "wiki": [
+    "Animal echolocation",
+    "Bat"
+   ],
+   "status": "idea"
+  },
+  {
+   "slug": "shark-sixth-sense",
+   "topic": "Shark electroreception (ampullae of Lorenzini)",
+   "title": "The Sixth Sense of Sharks",
+   "angle": "ampullae of Lorenzini sense the electric fields of hidden prey; hammerhead heads as wide scanners; platypus and dolphins with similar senses",
+   "wiki": [
+    "Ampullae of Lorenzini",
+    "Electroreception and electrogenesis"
+   ],
+   "status": "idea"
+  },
+  {
+   "slug": "magnetoreception",
+   "topic": "Magnetoreception (birds, turtles)",
+   "title": "How Animals Feel the Earth's Magnetic Field",
+   "angle": "cryptochrome and quantum biology in robins, magnetic maps in sea turtles (Lohmann); what is still unknown",
+   "wiki": [
+    "Magnetoreception",
+    "Cryptochrome"
+   ],
+   "status": "idea"
+  },
+  {
+   "slug": "pit-viper-heat",
+   "topic": "Pit vipers (infrared sensing)",
+   "title": "The Snakes That See Heat",
+   "angle": "pit organs detect infrared through TRPA1 channels (Gracheva et al. 2010); pythons and vampire bats sense heat too",
+   "wiki": [
+    "Pit viper",
+    "Infrared sensing in snakes"
+   ],
+   "status": "idea"
+  },
+  {
+   "slug": "dog-nose",
+   "topic": "Dog's sense of smell",
+   "title": "How a Dog's Nose Smells in Stereo",
+   "angle": "separate airflow for breathing and smelling, nostrils that smell in stereo, dogs trained to detect disease (trials and caveats)",
+   "wiki": [
+    "Dog anatomy",
+    "Olfaction"
+   ],
+   "status": "idea"
+  },
+  {
+   "slug": "wax-moth-hearing",
+   "topic": "Greater wax moth (highest hearing)",
+   "title": "The Animal With the Highest-Pitched Hearing on Earth",
+   "angle": "greater wax moths respond to sound up to 300 kHz (Moir et al. 2013), probably an arms race with bats",
+   "wiki": [
+    "Greater wax moth",
+    "Animal echolocation"
+   ],
+   "status": "idea"
+  },
+  {
+   "slug": "leafcutter-ants",
+   "topic": "Leafcutter ants (fungus farming)",
+   "title": "Ants Were Farming Long Before Humans",
+   "angle": "leafcutters grow a fungus garden protected with antibiotics from bacteria on their bodies; colonies of millions; how old ant farming is (estimates vary)",
+   "wiki": [
+    "Leafcutter ant",
+    "Ant–fungus mutualism"
+   ],
+   "status": "idea"
+  },
+  {
+   "slug": "army-ants",
+   "topic": "Army ants (superorganism)",
+   "title": "The Ant Colony That Moves Like One Animal",
+   "angle": "bivouacs built from living ants, raids of hundreds of thousands, ant mills (the 'death spiral')",
+   "wiki": [
+    "Army ant",
+    "Ant mill"
+   ],
+   "status": "idea"
+  },
+  {
+   "slug": "salmon-homing",
+   "topic": "Salmon homing",
+   "title": "How Salmon Find the River They Were Born In",
+   "angle": "smell imprinting (Hasler, 1950s), magnetic maps (Putman et al. 2013), dying after spawning and feeding the forest",
+   "wiki": [
+    "Salmon run",
+    "Oncorhynchus"
+   ],
+   "status": "idea"
+  },
+  {
+   "slug": "eel-mystery",
+   "topic": "European eel (Sargasso Sea mystery)",
+   "title": "The Fish Whose Birthplace Is Still a Mystery",
+   "angle": "eels breed somewhere in the Sargasso Sea and nobody has seen it; Johannes Schmidt's larva hunt (1904–1922) and satellite-tagged eels (Wright et al. 2022)",
+   "wiki": [
+    "European eel",
+    "Sargasso Sea"
+   ],
+   "status": "idea"
+  },
+  {
+   "slug": "turtle-navigation",
+   "topic": "Loggerhead turtle navigation",
+   "title": "How a Baby Turtle Crosses an Ocean",
+   "angle": "hatchlings read the magnetic field to ride the North Atlantic gyre (Lohmann); natal homing decades later",
+   "wiki": [
+    "Loggerhead sea turtle",
+    "Natal homing"
+   ],
+   "status": "idea"
+  },
+  {
+   "slug": "bar-tailed-godwit",
+   "topic": "Bar-tailed godwit (nonstop flight)",
+   "title": "The Bird That Flies Across the Pacific Without Stopping",
+   "angle": "non-stop Alaska to New Zealand; the 2022 juvenile record of 13,560 km in 11 days; organs that shrink before the flight",
+   "wiki": [
+    "Bar-tailed godwit"
+   ],
+   "status": "idea"
+  },
+  {
+   "slug": "christmas-island-crabs",
+   "topic": "Christmas Island red crab migration",
+   "title": "The Tens of Millions of Crabs That March to the Sea",
+   "angle": "red crabs migrate to spawn in time with the moon; crab bridges and road closures; invasive yellow crazy ants",
+   "wiki": [
+    "Christmas Island red crab",
+    "Yellow crazy ant"
+   ],
+   "status": "idea"
+  },
+  {
+   "slug": "wildebeest-migration",
+   "topic": "Serengeti Great Migration",
+   "title": "How a Million Wildebeest Follow the Rain",
+   "angle": "the loop between the Serengeti and Masai Mara, river crossings, how herds track rain and grass, and the threat of fences and roads",
+   "wiki": [
+    "Great Migration (Serengeti)",
+    "Blue wildebeest"
+   ],
+   "status": "idea"
+  },
+  {
+   "slug": "dung-beetle-stars",
+   "topic": "Dung beetles and the Milky Way",
+   "title": "The Insect That Navigates by the Milky Way",
+   "angle": "Dacke et al. 2013 planetarium experiments; why dung beetles roll balls in straight lines",
+   "wiki": [
+    "Dung beetle",
+    "Scarabaeus satyrus"
+   ],
+   "status": "idea"
+  },
+  {
+   "slug": "humpback-song",
+   "topic": "Humpback whale song",
+   "title": "The Song That Spreads Across an Ocean",
+   "angle": "songs that change every year and spread between populations like hits (Garland et al. 2011); the 1970 'Songs of the Humpback Whale' album",
+   "wiki": [
+    "Humpback whale",
+    "Whale song"
+   ],
+   "status": "idea"
+  },
+  {
+   "slug": "gray-whale",
+   "topic": "Gray whale migration",
+   "title": "One of the Longest Migrations of Any Mammal",
+   "angle": "gray whales travel up to about 20,000 km round trip between the Arctic and Baja lagoons; the 'friendly whales' of San Ignacio; recent die-offs",
+   "wiki": [
+    "Gray whale"
+   ],
+   "status": "idea"
+  },
+  {
+   "slug": "locust-swarm",
+   "topic": "Desert locust (solitary to swarm)",
+   "title": "How a Harmless Grasshopper Turns Into a Plague",
+   "angle": "serotonin flips desert locusts into the swarming phase (Anstey et al. 2009); the 2019–2021 East Africa swarms",
+   "wiki": [
+    "Desert locust",
+    "Locust"
+   ],
+   "status": "idea"
+  },
+  {
+   "slug": "wood-wide-web",
+   "topic": "Mycorrhizal networks ('wood wide web')",
+   "title": "We Were Wrong About the Wood Wide Web",
+   "angle": "fungi linking tree roots are real; the claim that 'mother trees' feed seedlings is disputed (Karst et al. 2023 review); both sides",
+   "wiki": [
+    "Mycorrhizal network",
+    "Mycorrhiza"
+   ],
+   "status": "idea"
+  },
+  {
+   "slug": "venus-flytrap",
+   "topic": "Venus flytrap (counting)",
+   "title": "The Plant That Can Count",
+   "angle": "the trap shuts after two touches within about 20 seconds and digests after more (Böhm et al. 2016); grows wild only in the Carolinas",
+   "wiki": [
+    "Venus flytrap"
+   ],
+   "status": "idea"
+  },
+  {
+   "slug": "humongous-fungus",
+   "topic": "Armillaria (largest organism)",
+   "title": "The Biggest Living Thing Is a Fungus",
+   "angle": "the Armillaria ostoyae in Oregon's Malheur National Forest covers about 9.6 km² and may be thousands of years old; how DNA mapped it",
+   "wiki": [
+    "Armillaria ostoyae",
+    "Largest organisms"
+   ],
+   "status": "idea"
+  },
+  {
+   "slug": "pando",
+   "topic": "Pando aspen clone",
+   "title": "The Forest That Is a Single Tree",
+   "angle": "Pando in Utah: about 47,000 stems from one root system, one of the heaviest organisms; deer eating the young shoots",
+   "wiki": [
+    "Pando (tree)",
+    "Clonal colony"
+   ],
+   "status": "idea"
+  },
+  {
+   "slug": "corpse-flower",
+   "topic": "Titan arum (corpse flower)",
+   "title": "The Flower That Smells Like a Dead Body",
+   "angle": "Amorphophallus titanum heats itself and smells of rot to attract carrion insects; blooms only every few years",
+   "wiki": [
+    "Amorphophallus titanum"
+   ],
+   "status": "idea"
+  },
+  {
+   "slug": "rafflesia",
+   "topic": "Rafflesia (biggest flower, parasite)",
+   "title": "The Biggest Flower on Earth Has No Leaves or Roots",
+   "angle": "Rafflesia arnoldii lives inside a vine and has lost its chloroplast genome (Cai et al. 2021); conservation in Southeast Asia",
+   "wiki": [
+    "Rafflesia arnoldii",
+    "Rafflesia"
+   ],
+   "status": "idea"
+  },
+  {
+   "slug": "mimosa-learning",
+   "topic": "Mimosa pudica (plant learning)",
+   "title": "Can a Plant Learn?",
+   "angle": "Monica Gagliano's 2014 drop experiment where mimosa stopped folding; the replication debate",
+   "wiki": [
+    "Mimosa pudica",
+    "Plant cognition"
+   ],
+   "status": "idea"
+  },
+  {
+   "slug": "plant-sounds",
+   "topic": "Plants making sounds under stress",
+   "title": "Plants Click When They're Thirsty",
+   "angle": "tomato and tobacco plants emit ultrasonic clicks when stressed (Khait et al. 2023, Cell); what it does and does not mean",
+   "wiki": [
+    "Plant bioacoustics",
+    "Plant perception (physiology)"
+   ],
+   "status": "idea"
+  },
+  {
+   "slug": "welwitschia",
+   "topic": "Welwitschia (two leaves for a thousand years)",
+   "title": "The Plant That Grows Only Two Leaves for a Thousand Years",
+   "angle": "the Namib desert plant with two endless leaves; the 2021 genome showing how it slowed its metabolism",
+   "wiki": [
+    "Welwitschia"
+   ],
+   "status": "idea"
+  },
+  {
+   "slug": "bristlecone-pine",
+   "topic": "Great Basin bristlecone pine (oldest trees)",
+   "title": "The Oldest Living Trees on Earth",
+   "angle": "Methuselah (over 4,800 years); the 1964 cutting of Prometheus; how old wood survives in thin mountain air",
+   "wiki": [
+    "Pinus longaeva",
+    "Methuselah (tree)"
+   ],
+   "status": "idea"
+  },
+  {
+   "slug": "fig-wasp",
+   "topic": "Strangler figs and fig wasps",
+   "title": "The Tree That Can't Live Without One Tiny Wasp",
+   "angle": "figs that grow from the top down, and the ancient partnership with tiny fig wasps (often one wasp species per fig species)",
+   "wiki": [
+    "Strangler fig",
+    "Fig wasp"
+   ],
+   "status": "idea"
+  },
+  {
+   "slug": "cicada-fungus",
+   "topic": "Massospora (cicada fungus)",
+   "title": "The Fungus That Turns Cicadas Into Zombies",
+   "angle": "Massospora makes cicadas' abdomens fall off while they keep flying and mating, with amphetamine-like chemicals (Boyce et al. 2019)",
+   "wiki": [
+    "Massospora cicadina",
+    "Massospora"
+   ],
+   "status": "idea"
+  },
+  {
+   "slug": "glowing-mushrooms",
+   "topic": "Bioluminescent fungi (foxfire)",
+   "title": "Why Some Mushrooms Glow in the Dark",
+   "angle": "foxfire and glowing mushrooms; the 2015 study suggesting the glow attracts spore-spreading insects (Oliveira et al.)",
+   "wiki": [
+    "Foxfire",
+    "Bioluminescent fungi"
+   ],
+   "status": "idea"
+  },
+  {
+   "slug": "giant-viruses",
+   "topic": "Giant viruses (Mimivirus)",
+   "title": "The Virus That Was Mistaken for a Bacterium",
+   "angle": "Mimivirus (2003) was bigger than some bacteria; Pandoravirus; a 30,000-year-old Pithovirus revived from permafrost (2014); are viruses alive?",
+   "wiki": [
+    "Mimivirus",
+    "Giant virus"
+   ],
+   "status": "idea"
+  },
+  {
+   "slug": "microbiome",
+   "topic": "The human microbiome",
+   "title": "The Trillions of Living Things Inside You",
+   "angle": "the '10 to 1' bacteria myth vs the 2016 estimate (about 1:1, Sender et al.), what gut microbes do, and what is still hype",
+   "wiki": [
+    "Human microbiome",
+    "Gut microbiota"
+   ],
+   "status": "idea"
+  },
+  {
+   "slug": "toxoplasma",
+   "topic": "Toxoplasma gondii",
+   "title": "The Parasite That Makes Mice Lose Their Fear of Cats",
+   "angle": "infected rodents lose their fear of cat urine; the claims about human behaviour and how weak most of that evidence is",
+   "wiki": [
+    "Toxoplasma gondii"
+   ],
+   "status": "idea"
+  },
+  {
+   "slug": "tongue-eating-louse",
+   "topic": "Tongue-eating louse (Cymothoa exigua)",
+   "title": "The Parasite That Replaces a Fish's Tongue",
+   "angle": "it destroys a fish's tongue and then works as its tongue; the only known parasite thought to replace a host organ",
+   "wiki": [
+    "Cymothoa exigua"
+   ],
+   "status": "idea"
+  },
+  {
+   "slug": "hairworm",
+   "topic": "Horsehair worm",
+   "title": "The Worm That Makes Crickets Jump Into Water",
+   "angle": "Nematomorpha push crickets into water so the adult worm can emerge (Thomas et al. 2002)",
+   "wiki": [
+    "Nematomorpha"
+   ],
+   "status": "idea"
+  },
+  {
+   "slug": "jewel-wasp",
+   "topic": "Emerald cockroach wasp",
+   "title": "The Wasp That Turns Cockroaches Into Zombies",
+   "angle": "two precise stings into the cockroach's nervous system, then leading it by the antenna (Libersat's studies)",
+   "wiki": [
+    "Ampulex compressa"
+   ],
+   "status": "idea"
+  },
+  {
+   "slug": "cuckoo",
+   "topic": "Common cuckoo (brood parasite)",
+   "title": "The Bird That Tricks Others Into Raising Its Chicks",
+   "angle": "egg mimicry, chicks that push out the host's eggs, the arms race with reed warblers, and a cuckoo that looks like a hawk",
+   "wiki": [
+    "Common cuckoo",
+    "Brood parasite"
+   ],
+   "status": "idea"
+  },
+  {
+   "slug": "clownfish",
+   "topic": "Clownfish and sea anemone",
+   "title": "Why Anemones Don't Sting Clownfish",
+   "angle": "mucus protection (still debated), clownfish that change sex from male to female; reef bleaching",
+   "wiki": [
+    "Amphiprioninae",
+    "Sequential hermaphroditism"
+   ],
+   "status": "idea"
+  },
+  {
+   "slug": "honeyguide",
+   "topic": "Greater honeyguide and humans",
+   "title": "The Wild Bird That Works With Humans",
+   "angle": "honeyguides answer Yao honey-hunters' special call in Mozambique (Spottiswoode et al. 2016) and Hadza whistles (2023)",
+   "wiki": [
+    "Greater honeyguide"
+   ],
+   "status": "idea"
+  },
+  {
+   "slug": "oxpecker",
+   "topic": "Oxpeckers",
+   "title": "Are Oxpeckers Friends or Vampires?",
+   "angle": "birds that eat ticks off rhinos and buffalo but also keep wounds open to drink blood; oxpecker alarm calls warn rhinos (Plotz & Linklater 2020)",
+   "wiki": [
+    "Oxpecker"
+   ],
+   "status": "idea"
+  },
+  {
+   "slug": "coral-bleaching",
+   "topic": "Coral and zooxanthellae (bleaching)",
+   "title": "Why Corals Turn White",
+   "angle": "corals are animals that farm algae in their cells; heat breaks the partnership; the fourth global bleaching event (2023–2024)",
+   "wiki": [
+    "Coral bleaching",
+    "Zooxanthellae"
+   ],
+   "status": "idea"
+  },
+  {
+   "slug": "vampire-bat",
+   "topic": "Vampire bats (blood sharing)",
+   "title": "The Bat That Shares Blood With Its Friends",
+   "angle": "vampire bats regurgitate blood for hungry roost-mates and build friendships (Carter & Wilkinson); anticoagulant saliva; running on all fours",
+   "wiki": [
+    "Common vampire bat",
+    "Reciprocal altruism"
+   ],
+   "status": "idea"
+  },
+  {
+   "slug": "ant-aphid",
+   "topic": "Ants farming aphids",
+   "title": "The Ants That Keep Insect Cattle",
+   "angle": "ants milk aphids for honeydew, guard them and control them with chemicals",
+   "wiki": [
+    "Ant–aphid mutualism",
+    "Aphid"
+   ],
+   "status": "idea"
+  },
+  {
+   "slug": "mitochondria",
+   "topic": "Mitochondria (endosymbiosis)",
+   "title": "The Ancient Invasion Inside Every Cell You Have",
+   "angle": "Lynn Margulis's 1967 theory, mocked then confirmed: mitochondria were free-living bacteria with their own DNA (living-cell focus; deep history only as lineage)",
+   "wiki": [
+    "Mitochondrion",
+    "Symbiogenesis"
+   ],
+   "status": "idea"
+  },
+  {
+   "slug": "lichen",
+   "topic": "Lichens (three-way partnership)",
+   "title": "The Organism That Is Really Three",
+   "angle": "a fungus, an alga and (Spribille et al. 2016) a yeast; lichens that survived exposure to space",
+   "wiki": [
+    "Lichen"
+   ],
+   "status": "idea"
+  },
+  {
+   "slug": "solar-sea-slug",
+   "topic": "Elysia sea slugs (stolen chloroplasts)",
+   "title": "The Animal That Steals Solar Panels",
+   "angle": "Elysia chlorotica keeps algae chloroplasts working for months (kleptoplasty); Elysia marginata regrows a whole body from its head (Mitoh & Yusa 2021)",
+   "wiki": [
+    "Elysia chlorotica",
+    "Kleptoplasty"
+   ],
+   "status": "idea"
+  },
+  {
+   "slug": "wolbachia",
+   "topic": "Wolbachia",
+   "title": "The Bacteria That Can Stop Mosquitoes Spreading Disease",
+   "angle": "Wolbachia manipulates insect reproduction; the Yogyakarta trial cut dengue cases by 77% (Utarini et al. 2021)",
+   "wiki": [
+    "Wolbachia",
+    "World Mosquito Program"
+   ],
+   "status": "idea"
+  },
+  {
+   "slug": "peacock-tail",
+   "topic": "Peacock tail (sexual selection)",
+   "title": "The Tail That Made Darwin Sick",
+   "angle": "Darwin's line about the peacock's feather making him sick; sexual selection, the handicap principle, what peahens actually look at (eye-tracking, Yorzinski 2013)",
+   "wiki": [
+    "Peafowl",
+    "Sexual selection"
+   ],
+   "status": "idea"
+  },
+  {
+   "slug": "birds-of-paradise",
+   "topic": "Birds of paradise (display)",
+   "title": "Why Birds of Paradise Dance Like That",
+   "angle": "super-black feathers that absorb up to 99.95% of light (McCoy et al. 2018), courtship dances, and isolation on New Guinea",
+   "wiki": [
+    "Bird-of-paradise",
+    "Lophorina"
+   ],
+   "status": "idea"
+  },
+  {
+   "slug": "bowerbird",
+   "topic": "Bowerbirds (forced perspective)",
+   "title": "The Bird That Builds Optical Illusions",
+   "angle": "great bowerbirds arrange objects to create forced perspective (Endler et al. 2010, 2012)",
+   "wiki": [
+    "Bowerbird",
+    "Great bowerbird"
+   ],
+   "status": "idea"
+  },
+  {
+   "slug": "darwins-finches",
+   "topic": "Darwin's finches (evolution watched live)",
+   "title": "The Birds That Showed Evolution Happening in Real Time",
+   "angle": "Peter and Rosemary Grant's 40 years on Daphne Major; the 1977 drought; a new lineage from a hybrid ('Big Bird', Lamichhaney et al. 2017)",
+   "wiki": [
+    "Darwin's finches",
+    "Peter and Rosemary Grant"
+   ],
+   "status": "idea"
+  },
+  {
+   "slug": "peppered-moth",
+   "topic": "Peppered moth (industrial melanism)",
+   "title": "The Moth That Changed Colour With the Industrial Revolution",
+   "angle": "Kettlewell's 1950s experiments, the critics, Michael Majerus's 2001–2007 rerun, and the cortex gene (van't Hof et al. 2016)",
+   "wiki": [
+    "Peppered moth evolution",
+    "Industrial melanism"
+   ],
+   "status": "idea"
+  },
+  {
+   "slug": "croatia-lizards",
+   "topic": "Pod Mrčaru lizards (rapid evolution)",
+   "title": "The Lizards That Evolved New Guts in 36 Years",
+   "angle": "Italian wall lizards moved to a Croatian islet in 1971 evolved bigger heads and new gut valves for eating plants (Herrel et al. 2008)",
+   "wiki": [
+    "Italian wall lizard",
+    "Pod Mrčaru"
+   ],
+   "status": "idea"
+  },
+  {
+   "slug": "lake-victoria-cichlids",
+   "topic": "Lake Victoria cichlids",
+   "title": "The Lake Where Hundreds of Species Evolved in 15,000 Years",
+   "angle": "Lake Victoria dried up around 15,000 years ago; hundreds of cichlid species since; the Nile perch disaster",
+   "wiki": [
+    "Cichlid",
+    "Lake Victoria"
+   ],
+   "status": "idea"
+  },
+  {
+   "slug": "lenski-experiment",
+   "topic": "E. coli long-term evolution experiment",
+   "title": "The Experiment That Has Watched Evolution Since 1988",
+   "angle": "Richard Lenski's flasks, the bacteria that evolved to eat citrate (2008), the frozen 'fossil record' in freezers",
+   "wiki": [
+    "E. coli long-term evolution experiment",
+    "Richard Lenski"
+   ],
+   "status": "idea"
+  },
+  {
+   "slug": "silver-foxes",
+   "topic": "Belyaev's domesticated foxes",
+   "title": "The Experiment That Turned Foxes Into Dogs",
+   "angle": "Dmitry Belyaev's 1959 Novosibirsk experiment; floppy ears and curly tails after selecting only for tameness; the domestication syndrome debate",
+   "wiki": [
+    "Domesticated red fox",
+    "Domestication syndrome"
+   ],
+   "status": "idea"
+  },
+  {
+   "slug": "wolves-to-dogs",
+   "topic": "How wolves became dogs",
+   "title": "How Wolves Became Dogs",
+   "angle": "genetic studies on when and where (estimates differ), the 'puppy-dog eyes' muscle (Kaminski et al. 2019), self-domestication vs taming",
+   "wiki": [
+    "Domestication of the dog",
+    "Origin of the domestic dog"
+   ],
+   "status": "idea"
+  },
+  {
+   "slug": "cat-domestication",
+   "topic": "How cats domesticated themselves",
+   "title": "The Animal That Domesticated Itself",
+   "angle": "cats followed farmers' mice from the Near East (Driscoll et al. 2007; Ottoni et al. 2017); why cats changed less than dogs",
+   "wiki": [
+    "Domestication of the cat",
+    "Cat"
+   ],
+   "status": "idea"
+  },
+  {
+   "slug": "why-sex",
+   "topic": "Why sex exists (Red Queen)",
+   "title": "Why Does Sex Exist at All?",
+   "angle": "the two-fold cost of sex, the Red Queen hypothesis, New Zealand mud snails and parasites (Lively), all-female whiptail lizards",
+   "wiki": [
+    "Evolution of sexual reproduction",
+    "Red Queen hypothesis"
+   ],
+   "status": "idea"
+  },
+  {
+   "slug": "why-we-age",
+   "topic": "Evolution of aging",
+   "title": "Why Do Animals Grow Old?",
+   "angle": "Medawar, Williams and the disposable soma; why mice die in two years while some bats live over 40",
+   "wiki": [
+    "Evolution of ageing",
+    "Disposable soma theory"
+   ],
+   "status": "idea"
+  },
+  {
+   "slug": "octopus-eye",
+   "topic": "Octopus eye vs human eye (blind spot)",
+   "title": "Why the Octopus Eye Has No Blind Spot",
+   "angle": "vertebrate retinas are wired 'backwards' with a blind spot; octopus eyes are not; two camera eyes evolved separately",
+   "wiki": [
+    "Cephalopod eye",
+    "Blind spot (vision)"
+   ],
+   "status": "idea"
+  },
+  {
+   "slug": "giraffe-nerve",
+   "topic": "Recurrent laryngeal nerve",
+   "title": "The Nerve That Takes a Five-Meter Detour",
+   "angle": "the giraffe's recurrent laryngeal nerve loops down the neck and back; its fish ancestry and other 'bad designs' evolution keeps",
+   "wiki": [
+    "Recurrent laryngeal nerve"
+   ],
+   "status": "idea"
+  },
+  {
+   "slug": "chronic-wasting",
+   "topic": "Chronic wasting disease (prions in deer)",
+   "title": "The Infection With No DNA Spreading Through Deer",
+   "angle": "prions: misfolded proteins that spread; chronic wasting disease in North American deer and elk; what scientists know about the risk to people",
+   "wiki": [
+    "Chronic wasting disease",
+    "Prion"
+   ],
+   "status": "idea"
+  },
+  {
+   "slug": "devil-tumour",
+   "topic": "Tasmanian devil facial tumour (contagious cancer)",
+   "title": "The Cancer That Spreads Like a Virus",
+   "angle": "a transmissible cancer killing Tasmanian devils since 1996, a second one found in 2014, devils evolving resistance",
+   "wiki": [
+    "Devil facial tumour disease",
+    "Tasmanian devil"
+   ],
+   "status": "idea"
+  },
+  {
+   "slug": "venomous-mammals",
+   "topic": "Venomous mammals",
+   "title": "The Few Mammals That Are Venomous",
+   "angle": "slow loris venom from elbow glands, shrews, solenodons, platypus spurs; why venom is so rare in mammals",
+   "wiki": [
+    "Slow loris",
+    "Solenodon"
+   ],
+   "status": "idea"
+  },
+  {
+   "slug": "komodo-dragon",
+   "topic": "Komodo dragon (venom debate, virgin birth)",
+   "title": "We Were Wrong About the Komodo Dragon's Bite",
+   "angle": "the 'deadly bacteria' myth vs venom glands (Fry et al. 2009, still debated); virgin births in zoos (2006); island gigantism",
+   "wiki": [
+    "Komodo dragon",
+    "Parthenogenesis"
+   ],
+   "status": "idea"
+  },
+  {
+   "slug": "virgin-births",
+   "topic": "Parthenogenesis",
+   "title": "Animals That Give Birth Without a Father",
+   "angle": "virgin births in sharks, Komodo dragons, California condors (2021) and an American crocodile (2023); all-female whiptail lizards",
+   "wiki": [
+    "Parthenogenesis",
+    "Whiptail lizard"
+   ],
+   "status": "idea"
+  },
+  {
+   "slug": "great-white",
+   "topic": "Great white shark (what we know now)",
+   "title": "We Were Wrong About Great White Sharks",
+   "angle": "the 'White Shark Café' in the mid-Pacific, orcas hunting great whites for their livers (South Africa, 2017–2022), satellite tags",
+   "wiki": [
+    "Great white shark",
+    "White Shark Café"
+   ],
+   "status": "idea"
+  },
+  {
+   "slug": "orcas-boats",
+   "topic": "Iberian orcas ramming boats",
+   "title": "Why Orcas Started Ramming Boats",
+   "angle": "since 2020 a small group of Iberian orcas has been ramming sailboat rudders; the play, fad and trauma theories (none proven)",
+   "wiki": [
+    "Iberian orcas",
+    "Orca"
+   ],
+   "status": "idea"
+  },
+  {
+   "slug": "orca-cultures",
+   "topic": "Orca ecotypes and culture",
+   "title": "Why Some Orcas Only Eat Fish and Others Never Do",
+   "angle": "resident, transient and offshore ecotypes that rarely interbreed; Tahlequah's grief (2018, 2024); menopause in orcas",
+   "wiki": [
+    "Orca",
+    "Southern resident orcas"
+   ],
+   "status": "idea"
+  },
+  {
+   "slug": "ostrich",
+   "topic": "Ostrich (head-in-sand myth)",
+   "title": "Do Ostriches Really Bury Their Heads?",
+   "angle": "the head-in-sand myth, the fastest two-legged runner, the biggest eggs, and the ratites' family tree",
+   "wiki": [
+    "Common ostrich",
+    "Ratite"
+   ],
+   "status": "idea"
+  },
+  {
+   "slug": "goldfish-memory",
+   "topic": "Goldfish memory myth",
+   "title": "Do Goldfish Really Have a Three-Second Memory?",
+   "angle": "experiments show goldfish remember for months; fish learning; released goldfish turning into giant invasive pests",
+   "wiki": [
+    "Goldfish",
+    "Fish intelligence"
+   ],
+   "status": "idea"
+  },
+  {
+   "slug": "daddy-longlegs",
+   "topic": "Daddy longlegs myth",
+   "title": "Is the Daddy Longlegs Really the Most Venomous Spider?",
+   "angle": "harvestmen are not spiders, cellar spiders have weak venom; how the myth spread",
+   "wiki": [
+    "Opiliones",
+    "Pholcidae"
+   ],
+   "status": "idea"
+  },
+  {
+   "slug": "bumblebee-flight",
+   "topic": "Bumblebee flight myth",
+   "title": "Science Never Said Bumblebees Can't Fly",
+   "angle": "the 1930s myth from a fixed-wing calculation; how insect wings make lift with vortices (Dickinson et al. 1999)",
+   "wiki": [
+    "Bumblebee",
+    "Insect flight"
+   ],
+   "status": "idea"
+  },
+  {
+   "slug": "lemmings",
+   "topic": "Lemming suicide myth",
+   "title": "The Film That Faked Lemming Suicide",
+   "angle": "Disney's White Wilderness (1958) and how the lemmings were filmed; what really happens in lemming population cycles",
+   "wiki": [
+    "Lemming",
+    "White Wilderness (film)"
+   ],
+   "status": "idea"
+  },
+  {
+   "slug": "cockroach-radiation",
+   "topic": "Cockroaches and nuclear war",
+   "title": "Would Cockroaches Really Survive a Nuclear War?",
+   "angle": "radiation tolerance tests (MythBusters 2008 and earlier lab data); what actually survives radiation best; the headless cockroach",
+   "wiki": [
+    "Cockroach",
+    "Radioresistance"
+   ],
+   "status": "idea"
+  },
+  {
+   "slug": "lions",
+   "topic": "Lions (who really hunts)",
+   "title": "We Were Wrong About Lions",
+   "angle": "male lions hunt more than thought (Funston et al. 2001), coalitions, the Tsavo man-eaters' bad teeth and diet (2017 study)",
+   "wiki": [
+    "Lion",
+    "Tsavo Man-Eaters"
    ],
    "status": "idea"
   }
