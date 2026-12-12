@@ -13,7 +13,7 @@ const font = process.platform === "win32" ? "fontfile='C\\:/Windows/Fonts/arialb
 function kaggleReady() {
   const env = existsSync(path.join(ROOT, ".env")) ? readFileSync(path.join(ROOT, ".env"), "utf8") : "";
   const user = process.env.KAGGLE_USERNAME || /^KAGGLE_USERNAME=\S+/m.test(env);
-  const key = process.env.KAGGLE_KEY || process.env.KAGGLE_API_TOKEN || /^KAGGLE_(KEY|API_TOKEN)=\S+/m.test(env) || existsSync(path.join(process.env.HOME || process.env.USERPROFILE || "", ".kaggle/kaggle.json")) || existsSync(path.join(process.env.HOME || process.env.USERPROFILE || "", ".kaggle/access_token"));
+  const key = process.env.KAGGLE_KEY || process.env.KAGGLE_API_TOKEN || /^KAGGLE_(KEY|API_TOKEN)=\S+/m.test(env) || existsSync(path.join(process.env.HOME || process.env.USERPROFILE || "", ".kaggle/kaggle.json")) || existsSync(path.join(process.env.HOME || process.env.USERPROFILE || "", ".kaggle/access_token")) || existsSync(path.join(process.env.HOME || process.env.USERPROFILE || "", ".kaggle/credentials.json")); // credentials.json = `kaggle auth login` (browser OAuth)
   return !!(user && key);
 }
 
