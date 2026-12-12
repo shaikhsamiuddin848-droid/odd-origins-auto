@@ -1,0 +1,772 @@
+You are the picture editor for the faceless YouTube documentary channel ODD ORIGINS (@OddOriginsDocs). Video: "Why the Axolotl Refuses to Grow Up".
+I am attaching 7 CONTACT SHEETS (20 numbered pictures each: cNNN = real photos from Wikimedia Commons, aNN = our AI renders). LOOK AT EVERY PICTURE. Below: the picture list and every narration sentence with its start time in seconds.
+
+YOUR JOB: choose the picture for every sentence and return the edit plan.
+Rules:
+- At least 40% of the running time must be REAL material (cNNN photos: the animal itself, its habitat, specimens, ROVs/ships/labs, maps). AI renders (aNN) show what no camera could: ancestors, cut-aways, microscopic scale, the unfilmed deep. Never show a real photo of a DIFFERENT species while the narration names this one; mark wrong-place, off-topic, blurry or text-heavy photos "junk" and never use them.
+- A cut every 5–7 seconds (never under 3.5 s, never over 9 s); every shot starts exactly on a sentence start time of its scene ("t" = seconds from the scene start; the first shot of each scene is t: 0). Never the same picture twice in a row; vary render / real photo / graphic; reuse a picture at most 3 times in the whole video.
+- Scene 01 = the strongest pictures for the cold open.
+- Big numbers on 4–8 key facts the narration says: on a picture beat add "num": {"big": "1,000×", "unit": "REGROWS A WHOLE LIMB", "note": "short line", "to": 1000 (optional count-up, plain number)}.
+- Scale strip (OO.era) for depth, size or time on the animal's lineage: {"t": …, "s": "g:era", "era": {"label": "3,300 FT · THE MIDNIGHT ZONE" or "SPLIT FROM SALAMANDERS 20 MILLION YEARS AGO", "pos": 0.0-1.0 (marker position), "left": "SURFACE", "right": "SEAFLOOR", "title": "SHORT TITLE"}}.
+- Timeline for a sequence of dated discoveries: {"s": "g:timeline", "timeline": [["1909", "the giant jaw"], ["2022", "3D model"]], "hi": index of the item to light}.
+- A short quote the narration reads from a paper/interview: {"s": "g:quote", "quote": {"text": "…", "by": "WHO · PAPER YEAR"}}.
+- "note": "SHORT TRUE CAPTION" on real photos where it adds information (where, depth or size); the FIRST time an animal appears use a specimen label "Common name · Latin name · ONE DATA LINE" (e.g. "Axolotl · Ambystoma mexicanum · UP TO 12 IN"); not on every shot. "pos": "50% 20%" to keep the top of a portrait photo.
+- music: 4–7 sections [track, first scene] from: bathed-in-the-light, clean-soul, darkest-child, dreamy-flashback, ice-flow, meditation-impromptu-02 (calm wonder / ambient / low tension for predators; switch at chapters).
+- thumbs: 3 options {"img": "aNN or cNNN", "l1": "SMALL WORDS", "hl": "BIG WORD", "side": "left"|"right", "era": "DEPTH 3,300 FT" (optional small tag), "pos": "50% 50%", "zoom": "120%", "size": "96"}: 2–4 words total that do NOT repeat the title, one big focal subject, no real people.
+
+ANSWER WITH ONE JSON CODE BLOCK ONLY:
+```json
+{
+ "kinds": { "c001": "real", "c002": "junk" },
+ "scenes": {
+  "01": [ { "t": 0, "s": "a03" }, { "t": 5.42, "s": "c014", "note": "AXOLOTL · LAKE XOCHIMILCO", "num": { "big": "4 WEEKS", "unit": "TO REGROW A LEG", "note": "bone, muscle and nerves" } }, { "t": 11.9, "s": "g:era", "era": { "label": "7,400 FT · LAKE XOCHIMILCO", "pos": 0.6, "left": "SEA LEVEL", "right": "10,000 FT", "title": "A LAKE IN THE SKY" } } ],
+  "02": [ { "t": 0, "s": "c019" } ]
+ },
+ "music": [["meditation-impromptu-02", "01"], ["darkest-child", "05"]],
+ "thumbs": [ { "img": "c014", "l1": "IT NEVER", "hl": "GROWS UP", "side": "left", "era": "AMBYSTOMA MEXICANUM", "pos": "60% 40%", "zoom": "118%", "size": "96" } ]
+}
+```
+"kinds": give "real" or "junk" for EVERY cNNN photo. Include EVERY scene (01, 02, 03, 04, 05, 06, 07, 08, 09, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20).
+
+========== PICTURES (id | type | title | description | date | scene it was searched for) ==========
+c001 | real | Ambystoma mexicanum in Ouwehands Dierenpark 01.jpg | Ambystoma mexicanum (axolotl) in Ouwehands Dierenpark | 2022-10-10 | scene 1
+c002 | real | Lake Xochimilco in Southern Mexico.jpg | This is a photo of the Lake Xochimilco, showing what it looks like. | 2011-10-22 | scene 2
+c003 | real | Grape worker.jpg | Vineyard worker at Guadalupe Valley, Baja California, Mexico, where 95% of Mexican wines are produced. | 2003-09-06 | scene 2
+c004 | real | Ambystoma mexicanum (6337858006).jpg | This is a picture of Ambystoma mexicanum (Axolotl). For more pictures visit www.beebeetle.com/animals/?id=137028. | 2011-10-11 | scene 3
+c005 | real | How to feed an axolotl.jpg | feed axolotl | 2013-10-07 | scene 4
+c006 | real | Axolot's head (Ambystoma mexicanum).jpg | A sexually mature male adult axolotl. This is the wild type animal and it's 4 years old. The head is wide and it can ope | 2015-11-16 | scene 4
+c007 | real | The brain of the tiger salamander, Ambystoma tigrinum (1948) (20219655038).jpg | Title: The brain of the tiger salamander, Ambystoma tigrinum Identifier: brainoftigersala00herr (find matches) Year: 194 | 1948 | scene 5
+c008 | real | California Tiger Salamander.jpg | California Tiger Salamander (Ambystoma californiense) in the grass at the Jepson Prairie Preserve | 2 March 20 | scene 5
+c009 | real | Cerisier du Japon Prunus serrulata.jpg | Japanese Cherry 'Kanzan' (Prunus serrulata (Sato-zakura Group) 'Kanzan') in bloom - Jardin des Plantes, Paris, France. | 2012-04-01 | scene 6
+c010 | real | Panthère de Chine du Nord (Ménagerie du Jardin des plantes).jpg | OLYMPUS DIGITAL CAMERA | 2024-08-04 | scene 6
+c011 | real | Axolotl WSA 268 (25826281887).jpg | BLM Photo The Axolotl Lakes WSA is a picturesque land of numerous small lakes, grasslands, meadows, and forests. The abu | Taken on 1 | scene 7
+c012 | real | Ambystoma velasci 2834209.jpg | Mexican Tiger Salamander (Ambystoma velasci) | 2016-01-01 | scene 7
+c013 | real | Axolot's gills (Ambystoma mexicanum).jpg | A sexually mature male adult axolotl. This is the wild type animal and it's 4 years old. The gills change color, from bl | 2015-11-16 | scene 7
+c014 | real | Ambystoma mavortium 126804027.jpg | Barred Tiger Salamander (Ambystoma mavortium) | 2021-05-05 | scene 8
+c015 | real | Histopathology of Wilms' tumor, original.jpg | Histopathology of Wilms' tumor tumor, showing its three elements: blastema, mesenchyme (stroma) and epithelium. H&amp;E  | 2021-04-06 | scene 10
+c016 | real | Signet-ring-cell-like foamy macrophage and normal macrophage.jpg | Signet-ring-cell-like foamy macrophage and normal macrophage. Wright stain. Sample from cerebrospinal fluid | 2022-08-28 | scene 11
+c017 | real | Week one axolotl embryo - Flickr - cgalvin233 Colleen.jpg | My son has 2 axolotl and these are the resulting embryos ready to spring into their new life! | Taken on 2 | scene 12
+c018 | real | Larva de axolote con piel translúcida donde se hace visible el cerebro.jpg | The translucence of an axolotl larva’s skin is explained by how light interacts with the electrons of its molecules. In  | 2025-03-21 | scene 12
+c019 | real | Séquençage du génome d'une microalgue au laboratoire GENALG (Ifremer 00944-10554 | Genome sequencing consists of determining the nucleotide sequence of the DNA present in each cell of a given organism. T | 25 Februar | scene 13
+c020 | real | Karaurus 22DB.jpg | Karaurus sharovi, stem-salamander from Middle to Late Jurassic (Callovian–Kimmeridgian) Karabastau Formation of Kazakhst | 2020-04-20 | scene 15
+c021 | real | Ambystoma maculatum 339964801 (cropped).jpg | Spotted Salamander (Ambystoma maculatum) | 2023-12-09 | scene 15
+c022 | real | Ambystoma tigrinum 94895869.jpg | Tiger Salamander (Ambystoma tigrinum) | 2020-09-12 | scene 16
+c023 | real | Map of Tenochtitlan and Gulf of Mexico, 1524.jpg | The map of Mexico City and the Gulf of Mexico included in Hernán Cortés' Praeclara Ferdina[n]di Cortesii de noua maris o | scene 17
+c024 | real | Remera en trajinera en Xochimilco.jpg | Remera en trajinera en Xochimilco | 2022-03-27 | scene 18
+c025 | real | Giant kingfisher (Megaceryle maxima) female composite.jpg | Giant kingfisher (Megaceryle maxima) female with tilapia, Lake Naivasha, Kenya - composite of four images.Left to right: | 2016-11-01 | scene 18
+c026 | real | Elotes y esquites en el canal de Xochimilco 09.jpg | Elotes y esquites en el canal de Xochimilco | 2025-01-15 | scene 18
+c027 | real | Axolotl im Aquarium Oberwiesenthal (4).jpg | Axolotl im Aquarium Oberwiesenthal | 2019-03-10 | scene 19
+c028 | real | Neurulación de huevo de axolote Ambystoma Mexicanum.jpg | Neurulation of an axolotl (Ambystoma mexicanum) egg | 2024-06-14 | scene 1
+c029 | real | Axolotl Wild Type.jpg | Adultes Ambystoma Mexicanum Männchen in Wildlingsfärbung | 2013-09-15 | scene 1
+c030 | real | June 2007 Tourism boating in Xochimilco.jpg | June 2007 Tourism boating in Xochimilco | 20 June 20 | scene 2
+c031 | real | The Valley of Mexico from Chapultepec (Mexico City), 1850 Casimiro Castro.jpg | painting made by Casimiro Castro in 1850 showing the Valley of Mexico and part of the Chapultepec Castle. | 1850date Q | scene 2
+c032 | real | Ambystoma mexicanum (Wroclaw zoo).JPG | Picture taken in the zoo of Wrocław (Poland): Ambystoma mexicanum (Shaw and Nodder, 1798) | —————————— | scene 4
+c033 | real | Das Süsswasser-Aquarium - Geschichte, Flora und Fauna des Süsswasser-Aquariums,  | Ambystoma tigrinum adult (1) and larva (2). Title: Das Süsswasser-Aquarium : Geschichte, Flora und Fauna des Süsswasser- | 1898 | scene 5
+c034 | real | Tiger Salamander (29527619454).jpg | Eastern tiger salamanders are on the move! This one was spotted crossing the road at St. Croix Wetland Management Distri | Taken on 6 | scene 5
+c035 | real | Jardin des plantes de Paris.jpg | Promenade dans l'enceinte du Jardin des Plantes de Paris. | 2016-06-22 | scene 6
+c036 | real | Ailurus fulgens - Ménagerie du Jardin des Plantes 05.jpg | Ailurus fulgens (Red Panda) in Ménagerie du Jardin des Plantes. | 2026-01-22 | scene 6
+c037 | real | Axolotl WSA 255 (39987424844).jpg | BLM Photo The Axolotl Lakes WSA is a picturesque land of numerous small lakes, grasslands, meadows, and forests. The abu | Taken on 1 | scene 7
+c038 | real | Ambystoma velasci 58216149.jpg | Mexican Tiger Salamander (Ambystoma velasci) | 2019-10-13 | scene 7
+c039 | real | Аксолотль мексиканской амбистомы (Ambystoma mexicanum).jpg | The axolotl also known as a Mexican salamander (Ambystoma mexicanum) or a Mexican walking fish, is a neotenic salamander | 2014-07-08 | scene 7
+c040 | real | Axolotl with wounds.JPG | An axolotl in a quarantine aquarium, after an attack from another axolotl. The picture shows that its front legs were bi | 2009-04 | scene 9
+c041 | real | Histopathology of Wilms' tumor, annotated.jpg | Histopathology of Wilms' tumor, showing its three elements: blastema, mesenchyme (stroma) and epithelium. H&amp;E stain. | 2021-04-06 | scene 10
+c042 | real | TheAxolotl.jpg | An axolotl. | 2024-04-27 | scene 11
+c043 | real | My Public Lands Roadtrip- Axolotl Lakes in Montana (20690773521).jpg | Montana’s Axolotl Lakes are named after a peculiar creature that live just under their waters. The Montana axolotl is a  | Taken on 1 | scene 12
+c044 | real | Séquençage du génome d'une microalgue au laboratoire GENALG (Ifremer 00944-10554 | Genome sequencing consists of determining the nucleotide sequence of the DNA present in each cell of a given organism. T | 25 Februar | scene 13
+c045 | real | Karaurus sharovi 435.jpg | Fossil Karaurus | 2019-06-20 | scene 15
+c046 | real | Spotted Salamander (Ambystoma maculatum) 1.jpg | High of 66 degrees Fahrenheit Low of 37 degrees Fahrenheit 63 degrees Fahrenheit at capture This large adult salamander  | Taken on 2 | scene 15
+c047 | real | Ambystoma tigrinum black background.jpg | Photographed at Gavins Point National Fish Hatchery in Yankton, SD by Sam Stukel (USFWS) | 2024-09-25 | scene 16
+c048 | real | La pelea en Tacuba durante la batalla de Colhuacatonco & la evacuación de Tenoch | Two folios of Codex Azcatitlan, an early 16th-century Mexican manuscript telling about the history of pre-Hispanic Mexic | 1530 | scene 17
+c049 | real | First European map of Tenochtitlan.jpg | First European map of Tenochtitlan. | 1524 | scene 17
+c050 | real | Paseo en trajinera - Xochimilco, Ciudad de México.jpg | Paseo en trajinera. Xochimilco, CDMX, México. | 2013-03-27 | scene 18
+c051 | real | Elotes y esquites en el canal de Xochimilco 04.jpg | Elotes y esquites en el canal de Xochimilco | 2025-01-15 | scene 18
+c052 | real | Tilapia del Nilo (Oreochromis niloticus), cenote El Pit, Yucatán, México, 2025-1 | Nile tilapia (Oreochromis niloticus), cenote El Pit, Yucatán, Mexico | 2025-12-23 | scene 18
+c053 | real | Axolotl Ambystoma mexicanum Aquarium Zoo Berlin, 2007.jpg | Axolotl im Aquarium Zoo Berlin, 2007 | 2007-07 | scene 19
+c054 | real | Ambystoma mexicanum Natural History Museum University of Pisa 2.jpg | Axolotl, Ambystoma mexicanum (Shaw, 1789), Natural History Museum University of Pisa | 29 October | scene 1
+c055 | real | Xochimilco Isla la Llorona 20220219.jpg | La Llorona island, Xochimilco, Mexico City | 2022-02-19 | scene 2
+c056 | real | Nyctinorax nyctinorax in Xochimilco.png | A black and white photo of a Black-crowned Night Heron on a small boat in lake Xochimilco, Mexico City | 2025-06-29 | scene 2
+c057 | real | Valley of Mexico in Pleistocene.jpg | Prehistoric Mexico Gallery, INAH, National Anthropology Museum, Mexico City. Complete indexed photo collection at WorldH | 2012-07-05 | scene 2
+c058 | real | Axolote leucístico dentro del huevo.jpg | Leucistic axolotl inside the egg | 2024-06-22 | scene 3
+c059 | real | Ambystoma mexicanum- triton du mexique wiki12.JPG | Ambystoma mexicanum- triton du mexique wiki12 | 2014-11-01 | scene 4
+c060 | real | Plancha VII del Códice Xolotl (detalle), muerte de Ixtlilxóchitl.jpg | Detail of page 7 of Codex Xolotl, depicting the death of king Ixtlilxochitl Ome Tochtli of Texcoco at the hands of Tepan | circa 1541 | scene 4
+c061 | real | Image from page 277 of "Introduction to zoology; a guide to the study of animals | Identifier: introductiontozo00dave Title: Introduction to zoology; a guide to the study of animals, for the use of secon | scene 5
+c062 | real | Tiger Salamander in Minnesota (29076354482).jpg | This tiger salamander was spotted at Rydell National Wildlife Refuge in Minnesota. These salamanders eat worms, insects, | Taken on 2 | scene 5
+c063 | real | Grenouilles rieuses - Jardin des plantes de Paris.jpg | Frogs in their natural environment. | 2016-06-22 | scene 6
+c064 | real | Ailurus fulgens - Ménagerie du Jardin des Plantes 06.jpg | Ailurus fulgens (Red Panda) in Ménagerie du Jardin des Plantes. | 2026-01-22 | scene 6
+c065 | real | Portrait d'Auguste Duméril (1774-1860), médecin et naturaliste, S451.jpg | Auteur(s): David d'Angers, Pierre-Jean (Angers, 12–03–1788 - Paris, 05–01–1856), sculpteur Richard, Louis (Paris, en 179 | En 1828 | scene 6
+c066 | real | Axolotl WSA 244 (25826281997).jpg | BLM Photo The Axolotl Lakes WSA is a picturesque land of numerous small lakes, grasslands, meadows, and forests. The abu | Taken on 1 | scene 7
+c067 | real | Ambystoma velasci 183457633.jpg | Mexican Tiger Salamander (Ambystoma velasci) | 2022-03-04 | scene 7
+c068 | real | Axolot's skin (Ambystoma mexicanum).jpg | A sexually mature male adult axolotl. This is the wild type animal and it's 4 years old. It has a very important and par | 2015-11-16 | scene 7
+c069 | real | Blastema live 2011.jpg | Concerto dei Blastema a San Damaso, frazione di Modena. | 2011-09-02 | scene 10
+c070 | real | Dwarf axolotl.jpg | short body axolotl | 2026-01-18 | scene 11
+c071 | real | Nanopore DNA sequencing.png | (A) A single Mycobacterium smegmatis porin A (MspA) channel is inserted into a lipid bilayer membrane. Positive (blue) K | 2017-07-27 | scene 13
+c072 | real | Séquençage du génome d'une microalgue au laboratoire GENALG (Ifremer 00944-10554 | Genome sequencing consists of determining the nucleotide sequence of the DNA present in each cell of a given organism. T | 25 Februar | scene 13
+c073 | real | Karaurus - Baoding.jpg | Skeletal reconstruction of Karaurus on display at the Baoding Natural History Museum. | 2024-12-16 | scene 15
+c074 | real | Ambystoma maculatum 352677868.jpg | Spotted Salamander (Ambystoma maculatum) | 2024-02-19 | scene 15
+c075 | real | Tiger Salamander (Ambystoma tigrinum).jpg | Photographed at Gavins Point National Fish Hatchery in Yankton, SD by Sam Stukel (USFWS) | 2024-09-25 | scene 16
+c076 | real | 20260614 lago texcoco 3.jpg | Texcoco Lake 2026 | 2026-06-14 | scene 17
+c077 | real | Tenochtitlan in a Michoacan map.jpg | Photo I took of an indigenous Michoacan map depicting the city of Mexico Tenochtitlan. The map is located in display at  | 2017 | scene 17
+c078 | real | Trajinera de Xochimilco - Ciudad de México.jpg | Trajinera de Xochimilco. CDMX, México. | 2013-03-27 | scene 18
+c079 | real | Elotes y esquites en el canal de Xochimilco 07.jpg | Elotes y esquites en el canal de Xochimilco | 2025-01-15 | scene 18
+c080 | real | Pesca artesanal de Tilapia (Oreochromis niloticus).jpg | pesca artesanal de tilapia de rio | 2020-10-25 | scene 18
+c081 | real | Axolotl inside the Vancouver Aquarium (July 26, 2026).jpg | Axolotl inside the Vancouver Aquarium (July 26, 2026) | 2026-07-26 | scene 19
+c082 | real | Puesta de huevos de axolote Ambystoma mexicanum.jpg | Axolotl (Ambystoma mexicanum) egg clutch | 2024-06-22 | scene 1
+c083 | real | Canal de Aplataco Xochimilco.jpg | Garzas blancas volando sobre Canal de Apatlaco, Xochimilco | 2015-12-12 | scene 2
+c084 | real | Canales de Barrio San Marcos, Xochimilco.jpg | Justo Xochimilco lake and common life aroujnd it. | 2018-11-15 | scene 2
+c085 | real | HHBHM V1 D703 Valley of Mexico.jpg | Valley of Mexico | 1853-06-12 | scene 2
+c086 | real | Leucistic Axolotl front 2010-02-24.JPG | leucistic female Axolotl | 2010-02-24 | scene 3
+c087 | real | Axolot's eye (Ambystoma mexicanum).jpg | A sexually mature male adult axolotl. This is the wild type animal and it's 4 years old. They can retract inside their e | 2015-11-16 | scene 4
+c088 | real | Plancha VIII del Códice Xolotl (detalle), Nezahualcóyotl en Cuauhyacac.jpg | Detail of page 8 of Codex Xolotl, depicting the young prince Nezahualcoyotl of Texcoco hiding at the hill of Cuauhyacac  | circa 1541 | scene 4
+c089 | real | Larval Tiger Salamander.jpg | A larval tiger salamander (Ambystoma tigrinum) photographed at Gavins Point National Fish Hatchery (Yankton, SD). Photo: | 2020-06-23 | scene 5
+c090 | real | Ailurus fulgens - Ménagerie du Jardin des Plantes 10.jpg | Ailurus fulgens (Red Panda) in Ménagerie du Jardin des Plantes. | 2026-01-22 | scene 6
+c091 | real | Portrait d'Henri André Duméril (1812-1870), (savant, professeur de zoologie), PH | Auteur(s): Disdéri, André-Adolphe-Eugène (Paris, 28–03–1819 - Nice, 04–10–1889), photographe Date de production: En 1870 | En 1870 | scene 6
+c092 | real | Ambystoma velasci 183456676.jpg | Mexican Tiger Salamander (Ambystoma velasci) | 2022-03-04 | scene 7
+c093 | real | Albino Axolotl Salamander Paired with Regular Coloration Axolotl (5544566230).jp | These axolotl salamanders (Ambystoma mexicanum) were paired for reproduction trials. | 2010-08-24 | scene 8
+c094 | real | Ambystoma mavortium 126804058.jpg | Barred Tiger Salamander (Ambystoma mavortium) | 2021-05-05 | scene 8
+c095 | real | Gram stain of a macrophage with ingested S epidermidis bacteria.jpg | Gram stained section of a macrophage with ingested S epidermidis bacteria, seen as purple granules within its cytoplasm. | 2023-10-05 | scene 11
+c096 | real | NIE 1905 Axolotl.png | Axolotl, 1. Larval axolotl (Amblystoma Mexicanum); 2. Adult form, from the New International Encyclopaedia 1st edition 1 | 1905-01-01 | scene 11
+c097 | real | Branquia de larva de axolote.jpg | Gill of axolotl larva. | 2022-09-21 | scene 12
+c098 | real | DNA sequencing technologies used in marine metagenomics.jpg | DNA sequencing technologies used in marine metagenomics The discovery process involves marine sampling, DNA sequencing a | 2015-12 | scene 13
+c099 | real | Séquençage du génome d'une microalgue au laboratoire GENALG (Ifremer 00944-10554 | Genome sequencing consists of determining the nucleotide sequence of the DNA present in each cell of a given organism. T | 25 Februar | scene 13
+c100 | real | Karaurus sharovi.JPG | Fossil of Karaurus, an extinct amphibian- Took the picture at Dinosaurium, Prague | 2014-06-21 | scene 15
+c101 | real | Ambystoma maculatum 339964801.jpg | Spotted Salamander (Ambystoma maculatum) | 2023-12-09 | scene 15
+c102 | real | Ambystoma tigrinum 100136053.jpg | Tiger Salamander (Ambystoma tigrinum) | 2020-10-13 | scene 16
+c103 | real | 20260614 lago texcoco.jpg | Texcoco Lake 2026 | 2026-06-14 | scene 17
+c104 | real | Xochimilco Trajinera (46540573935).jpg | Xochimilco Trajinera | 2019-02-16 | scene 18
+c105 | real | Elotes y esquites en el canal de Xochimilco 10.jpg | Elotes y esquites en el canal de Xochimilco | 2025-01-15 | scene 18
+c106 | real | Tilapia oreochromis niloticus fish.jpg | Image title: Tilapia oreochromis niloticus fish Image from Public domain images website, https://www.public-domain-image | Not given  | scene 18
+c107 | real | Axolotl in aquarium.jpg | Ein Axolotl in einem Aquarium | 2016-12-30 | scene 19
+c108 | real | Detalle a larva de axolote Ambystoma mexicanum dentro del huevo.jpg | Detail of an Ambystoma mexicanum axolotl larva inside the egg | 2024-06-22 | scene 1
+c109 | real | Artesania Xochimilco 09.jpg | Artesanía de Xochimilco, Mexico City, Foto by @ulisespichardo | 2018-12-28 | scene 2
+c110 | real | Commerce and the care of the vegetation are important for subsistence of Xochimi | Commerce and the care of the vegetation are two of the most important economic sources for the subsistence of Xochimilco | 2016-11-30 | scene 2
+c111 | real | Leucistic female Axolotl from behind 2010-02-24.jpg | Leucistic female Axolotl from behind | 2010-02-24 | scene 3
+c112 | real | 白化六角恐龍 Ambystoma nexicanum albino - panoramio.jpg | 白化六角恐龍 Ambystoma nexicanum albino | Taken on 4 | scene 4
+c113 | real | Plancha VIII del Códice Xolotl (detalle), pesadilla de Tezozómoc.jpg | Detail of page 8 of the Codex Xolotl, showing Tezozomoc, king of Azcapotzalco, sitting on his throne (icpalli) and speak | circa 1541 | scene 4
+c114 | real | Tiger Salamander (52827353365).jpg | Either a western or either tiger salamander, their ranges overlap in our area and identification is difficult. Photograp | Taken on 8 | scene 5
+c115 | real | Ailurus fulgens - Ménagerie du Jardin des Plantes 08.jpg | Ailurus fulgens (Red Panda) in Ménagerie du Jardin des Plantes. | 2026-01-22 | scene 6
+c116 | real | Ambystoma velasci 2640195.jpg | Mexican Tiger Salamander (Ambystoma velasci) | 2014-10-03 | scene 7
+c117 | real | Albino Axolotl (Ambystoma mexicanum) (13532447665).jpg | An axolotl (Ambystoma mexicanum) in the Grand Aquarium de Touraine in Lussault-sur-Loire, Indre-et-Loire, France | 2014-03-08 | scene 8
+c118 | real | Ambystoma mavortium 105953585.jpg | Barred Tiger Salamander (Ambystoma mavortium) | 2020-11-28 | scene 8
+c119 | real | Signet ring-like foamy macrophage.png | Signet ring-like foamy macrophage. Wright stain. Sample from cerebrospinal fluid. | 2022-09-01 | scene 11
+c120 | real | Larva de axolote Abystoma Mexicanum.jpg | One-week-old axolotl larva, image captured with stereoscopic microscopy at 25x magnification. | 2023-01-27 | scene 12
+c121 | real | Comparative chromosome map of birds and mammals inferred human homologies on chr | A comparative chromosome map of birds and mammals inferred human homologies (right numbers) on chromosome ideograms. a.  | 2011-10-12 | scene 13
+c122 | real | Ambystoma maculatum Stanton 2.jpg | Photo of an adult Ambystoma maculatum photographed near Rochester, New York | 2023-09-24 | scene 15
+c123 | real | Ambystoma tigrinum 19981384.jpg | Tiger Salamander (Ambystoma tigrinum) | 2018-06-19 | scene 16
+c124 | real | Parque Ecológico de Xochimilco 2026 05.jpg | Entrance to the Flor de Chinampas/Chinampaxóchitl Museum. Xochimilco Ecological Park, Xochimilco alcaldía, Mexico City,  | 2026-04-26 | scene 17
+c125 | real | Entrada parque lago de texcoco - Cruzando el lago de Texcoco en carretera 09.jpg | Entrada parque lago de texcoco - Cruzando el lago de Texcoco en carretera | 2024-09-21 | scene 17
+c126 | real | La Gran Tenochtitlan.JPG | Mural pintado por Diego Rivera en 1945 en el Palacio Nacional de México | 1945 (see  | scene 17
+c127 | real | Xochimilco Trajinera (46540575785).jpg | Xochimilco Trajinera | 2019-02-16 | scene 18
+c128 | real | Elotes y esquites en el canal de Xochimilco 03.jpg | Elotes y esquites en el canal de Xochimilco | 2025-01-15 | scene 18
+c129 | real | Nile Tilapia (Oreochromis niloticus) - Carwash Cenote QR.jpg | Carwash Cenote, West of Tulum, Quintana Roo, MEXICO | 2020-02-26 | scene 18
+c130 | real | Axolotl @ Sunshine Aquarium @ Ikebukuro (9353596780).jpg | Axolotl @ Sunshine Aquarium @ Ikebukuro | 2013-07-23 | scene 19
+c131 | real | Ambystoma mexicanum in Ouwehands Dierenpark 02.jpg | Ambystoma mexicanum (axolotl) in Ouwehands Dierenpark | 2022-10-10 | scene 1
+c132 | real | Artesania Xochimilco 04.jpg | Artesanía de Xochimilco, Mexico City, Foto by @ulisespichardo | 2018-12-28 | scene 2
+c133 | real | Lake Xochimilco reserve.jpg | Natural reserve in Xochimilco located in Mexico City South. | 2016-05-01 | scene 2
+c134 | real | HHBHM V5 D490 Valley of Mexico.jpg | Valley of Mexico | 1885-06-12 | scene 2
+c135 | real | Leucistic female Axolotl head side view1 2010-02-24.jpg | Leucistic female Axolotl from behind | 2010-02-24 | scene 3
+c136 | real | Plancha VI del Códice Xolotl (detalle), familia de Nezahualcóyotl.jpg | Detail of page 6 of Codex Xolotl, showing the family members of Nezahualcoyotl, king of Texcoco in the 15th century. Nez | circa 1541 | scene 4
+c137 | real | Pin de Wollemi, Jardin des plantes de Paris.jpg | Pin de Wollemi, arbre remarcable du Jardin des plantes de Paris, Muséum national d'histoire naturelle | 2026-10-30 | scene 6
+c138 | real | Ailurus fulgens - Ménagerie du Jardin des Plantes 04.jpg | Ailurus fulgens (Red Panda) in Ménagerie du Jardin des Plantes. | 2026-01-22 | scene 6
+c139 | real | Ambystoma velasci 183456275.jpg | Mexican Tiger Salamander (Ambystoma velasci) | 2022-03-04 | scene 7
+c140 | real | Ambystoma mavortium 119402172.jpg | Barred Tiger Salamander (Ambystoma mavortium) | 2021-04-04 | scene 8
+
+========== NARRATION (start time in seconds | sentence) ==========
+SCENE 01 (length 96s)
+  0.58  Somewhere in the canals of southern Mexico City,
+  4.61  under green water and floating weeds,
+  8.08  an animal is living out its whole life as a child.
+  13.30  Feathery gills sprout from the back of its head like a crown.
+  18.34  A soft fin runs down its back.
+  21.58  Its face is wide and smooth,
+  24.57  the face of a larva that should have changed long ago.
+  28.92  And yet it is an adult.
+  31.14  It can breed.
+  32.82  In the wild it can live ten to fifteen years.
+  36.90  It simply never does the one thing its closest relatives all do.
+  42.18  It never grows up.
+  44.02  That is only the first strange thing about it.
+  47.13  Cut off one of its legs,
+  49.27  and over the next weeks to months,
+  51.95  the leg comes back.
+  53.96  Not a stump,
+  55.40  and not a scar.
+  57.39  Bone, muscle,
+  59.47  nerves and skin,
+  61.32  rebuilt in the right order and the right shape.
+  65.02  Parts of its eyes,
+  66.81  its heart,
+  68.00  and even parts of its brain can be restored.
+  71.47  This is the axolotl.
+  73.26  Its genetic code is about ten times longer than ours.
+  77.63  Laboratories around the world breed it for medical research.
+  82.27  And in the only place on Earth it comes from,
+  85.39  it has almost disappeared.
+  87.96  So why does this animal refuse to grow up?
+  91.38  And could staying young be part of how it rebuilds itself?
+SCENE 02 (chapter card: THE WATER MONSTER) (length 99.9s)
+  0.47  To understand the axolotl,
+  2.82  start with where it lives,
+  5.25  and how high.
+  7.24  The valley of Mexico is a great basin in the highlands of central Mexico,
+  13.46  with an average elevation of about seven thousand three hundred feet,
+  18.82  or two thousand two hundred meters,
+  22.27  above the sea.
+  24.12  For most of its history, this valley held water.
+  28.28  Around eleven thousand years ago, Lake Texcoco reached its largest size,
+  33.41  about two thousand two hundred square miles,
+  36.43  and more than five hundred feet deep in places.
+  39.64  Around it, and sometimes joined to it,
+  42.55  lay a chain of smaller lakes,
+  44.87  Zumpango,
+  46.34  Xaltocan, Chalco,
+  48.67  and Xochimilco.
+  50.58  The axolotl lived in this system of lakes and wetlands.
+  54.99  It is known from the smaller lakes of Xochimilco and Chalco,
+  59.92  and it is presumed
+  61.08  to have lived in the larger lakes of Texcoco and Zumpango as well.
+  66.45  This was cold water.
+  68.48  Even today, the water in Xochimilco
+  71.31  rarely rises above sixty eight degrees Fahrenheit, twenty degrees Celsius,
+  76.56  and in winter, it can fall to the low forties.
+  80.33  The wild axolotl prefers channels and deep water lakes thick with water plants.
+  86.98  It spends its life down there,
+  89.53  near the bottom, among the stems and roots,
+  93.07  in a world of soft silt and green light,
+  96.43  never once climbing out onto land.
+SCENE 03 (length 101.6s)
+  0.49  Its full name is Ambystoma mexicanum,
+  4.02  the Mexican axolotl,
+  6.33  a member of the mole salamanders.
+  9.22  A mature adult is usually about nine inches long,
+  12.92  around twenty three centimeters.
+  15.32  Anything over twelve inches is rare,
+  18.01  though the range runs from six to eighteen.
+  21.13  It reaches maturity at around eighteen to twenty seven months.
+  25.53  The head is wide,
+  27.53  and the eyes have no lids.
+  30.08  The legs are small and underdeveloped,
+  33.28  with long thin toes.
+  35.92  The most striking part is the gills.
+  39.68  Three pairs of gill stalks rise from behind the head,
+  44.24  each one lined with fine filaments
+  47.03  that add surface area for taking oxygen from the water.
+  51.30  Beneath them are four gill slits,
+  54.31  guarded by gill rakers that stop food from slipping out.
+  59.19  But the axolotl also has lungs.
+  62.39  It can rise to the surface and gulp air,
+  65.82  pumping it down with its mouth.
+  68.60  In the wild, an axolotl is not pink.
+  72.06  The natural form is brown or tan,
+  75.50  with gold speckles and an olive tint,
+  78.86  and it can subtly shift its color for camouflage by changing its pigment cells.
+  84.37  The famous pink axolotl with black eyes
+  88.13  is a mutant called leucistic.
+  90.69  There are others,
+  92.21  gray, white, or pale pink with red eyes, and almost black.
+  97.01  They are all the same species, bred in captivity.
+SCENE 04 (length 101.1s)
+  0.58  That gentle face belongs to a hunter.
+  3.68  The axolotl is a carnivore.
+  6.23  In the wild it eats snails and other mollusks,
+  10.02  worms,
+  11.05  aquatic insects,
+  12.78  crayfish, small fish,
+  15.30  and other salamanders,
+  17.38  including its own kind.
+  19.41  It finds food mostly by smell.
+  22.34  When something edible drifts close,
+  24.95  the axolotl snaps.
+  27.04  Its mouth opens wide in an instant.
+  29.86  The gill rakers lock together to seal the gill slits,
+  34.01  and the prey is pulled in by suction, like a small vacuum.
+  38.89  Its teeth are barely visible, tiny and vestigial,
+  43.05  because it does not need to chew.
+  45.45  Its name is older than any scientific one.
+  48.97  Axolotl is a word from Nahuatl, the language of the Aztecs.
+  53.75  It has been translated as water slave, water servant,
+  58.01  water dog, water sprite, and even water monster.
+  63.21  The name points to Xolotl, an Aztec god of fire and lightning,
+  68.18  of the dead and the resurrected, of twins and of strange and misshapen beings.
+  73.90  In one story, Xolotl turned himself
+  77.53  into an axolotl to escape being sacrificed by the other gods.
+  82.65  People in the valley also ate it.
+  84.97  In the nineteenth century, the explorer Alexander von Humboldt described people
+  90.16  forced to live on water plants, insects, and what he called a problematical
+  95.44  reptile called axolotl. Problematical turned out to be the right word.
+SCENE 05 (chapter card: NEVER GROWS UP) (length 103.2s)
+  0.58  Most amphibians begin life in water.
+  3.75  A frog starts as a tadpole.
+  6.50  A salamander starts as a gilled larva.
+  9.85  Then comes metamorphosis.
+  12.25  The gills shrink and disappear,
+  14.73  the fin is absorbed, the skin toughens,
+  18.10  eyelids form,
+  19.59  and the animal walks out onto land.
+  22.57  The axolotl's own relatives do exactly this.
+  26.60  Tiger salamanders, which share its genus, hatch as gilled larvae
+  31.84  in ponds and then transform into land animals with striped skin.
+  37.44  The axolotl does not.
+  39.84  It reaches sexual maturity while keeping its larval body, gills, fin and all,
+  46.23  and it stays in the water for life.
+  48.85  Biologists call this neoteny,
+  52.07  or paedomorphosis,
+  54.23  an adult that keeps the shape of a youngster.
+  58.07  The trigger for metamorphosis in amphibians is thyroid hormone,
+  63.02  released by the thyroid gland when the brain and the pituitary gland send the
+  67.82  signal.
+  69.26  In the axolotl,
+  70.94  that signal seems to stay quiet.
+  73.58  A review by Crowner and colleagues in two thousand nineteen notes that
+  78.05  thyroid hormone levels in axolotls stay low throughout larval life,
+  83.17  and do not rise at the age when tiger salamanders transform.
+  87.97  Young axolotls do take up iodine into
+  90.85  their thyroid glands from about thirty days after fertilization,
+  95.09  but adult axolotls show no detectable thyroid hormone at all,
+  99.72  unless something forces the change.
+SCENE 06 (length 104.1s)
+  0.58  The outside world met this mystery in Paris.
+  4.46  In eighteen sixty three,
+  6.48  a shipment of thirty four adult axolotls was sent from Mexico City
+  11.69  to the Jardin des Plantes,
+  13.94  the great natural history garden of Paris.
+  17.21  They bred well in captivity.
+  19.38  Thousands of their offspring were raised there
+  22.21  and sent to laboratories across Europe,
+  24.98  and that single shipment
+  26.69  is where much of the world's research axolotl story begins.
+  31.30  Then something happened that no one expected.
+  35.28  The French zoologist Auguste Duméril,
+  38.97  who was looking after the animals,
+  41.29  found in the vivarium a creature that looked like a new species.
+  46.17  It looked like an ordinary land salamander, without gills.
+  50.89  Some of the axolotls,
+  52.65  which everyone had taken for a permanent aquatic animal, had transformed.
+  57.63  Duméril's surprise
+  59.71  became the starting point of the scientific study of neoteny.
+  64.04  In eighteen eighty five,
+  65.95  the anatomist Julius Kollmann coined the word neoteny itself,
+  71.36  after describing how the axolotl
+  73.44  matures while staying in its tadpole like aquatic stage.
+  77.95  There is one honest caveat.
+  80.34  Historians of the species note
+  82.80  that it is not certain the original shipment held only Mexican axolotls.
+  88.40  Some of the animals may have been a close relative,
+  91.68  the plateau tiger salamander,
+  94.20  Ambystoma velasci,
+  96.16  which normally does transform.
+  98.78  Even the first famous experiment on this animal carries a question mark.
+SCENE 07 (length 94.2s)
+  0.48  If the axolotl does not transform on its own,
+  4.08  could it be made to?
+  5.89  In Prague, the Czech doctor,
+  8.35  Vilém Laufberger, gave an axolotl injections of thyroid hormone,
+  13.46  and it grew into a land- dwelling adult salamander.
+  17.05  Later, the English biologist Julian Huxley,
+  20.33  unaware that it had already been done,
+  22.79  repeated the experiment by feeding axolotls ground animal thyroid glands.
+  28.01  It worked again.
+  29.36  Today, laboratories can reliably trigger the change with thyroid hormones.
+  34.87  What happens then is dramatic.
+  37.21  The gills and fins are absorbed into the body.
+  40.49  Eyelids develop.
+  41.82  The limb muscles gain tone.
+  43.93  The skin becomes less permeable to water,
+  46.72  so the animal can stay hydrated on land, and the lungs develop further.
+  51.83  The result looks much like an adult plateau tiger salamander,
+  56.65  except for its longer toes.
+  59.12  So the axolotl has not lost the machinery of growing up.
+  63.44  It has lost the natural trigger.
+  65.92  But the transformation has a price.
+  68.72  In the pet trade,
+  70.34  forced metamorphosis often ends in death,
+  73.90  during or after the change,
+  76.24  and keepers are warned not to try it.
+  79.43  And for scientists, there is a second cost.
+  82.79  In axolotls that have transformed,
+  85.43  the ability to regenerate limbs is greatly reduced.
+  89.35  The animal that grows up loses much of what made it extraordinary.
+SCENE 08 (length 101.3s)
+  0.47  So where is the off switch written?
+  3.30  Researchers have hunted for it by crossing axolotls with tiger salamanders,
+  9.03  which normally transform.
+  11.56  Crowner and colleagues point out that every first generation hybrid
+  15.45  between an axolotl and a tiger salamander goes through metamorphosis.
+  20.73  That suggests the tiger salamander's versions of the key genes are dominant.
+  26.33  One working copy is enough to flip the switch.
+  30.01  By following how the trait passes down through further crosses,
+  34.24  geneticists mapped a stretch of chromosome they named met one,
+  38.97  along with two other regions,
+  41.16  met two and met three,
+  43.36  that together shift the timing of metamorphosis.
+  47.04  With the full genome now available,
+  49.98  the list of candidate genes in the met one region has been narrowed down.
+  55.06  Here is the puzzle.
+  56.89  None of those candidates is a known gland or hormone gene.
+  61.35  The authors suggest some may control how active the brain is during early
+  65.86  development,
+  67.10  because brain gene activity is generally lower in young axolotls
+  71.75  than in young tiger salamanders.
+  74.39  There is another twist.
+  76.70  The neoteny genes found in laboratory
+  79.51  axolotls do not appear to be linked to the same genes in wild populations,
+  85.18  which suggests that the total,
+  87.47  unbreakable neoteny of lab and pet axolotls was partly shaped by people,
+  93.26  through generations of breeding.
+  95.74  The answer to why the axolotl never grows up is still being written.
+SCENE 09 (chapter card: THE REGROWN LIMB) (length 91.9s)
+  0.48  Now the second mystery.
+  2.41  When you cut your arm badly,
+  4.64  your body rushes to close the wound,
+  7.50  and it closes it with a scar.
+  9.90  Scar tissue is fast and strong,
+  12.89  but it is a patch,
+  14.57  not a rebuild.
+  15.97  An axolotl does not scar.
+  18.65  When it loses a limb,
+  20.41  it starts something else.
+  22.64  Within hours, skin cells crawl across the open stump and seal it.
+  28.72  This thin cap is called the wound epithelium,
+  32.88  and it is the first of three requirements for regrowing a limb.
+  38.15  The second is nerves.
+  40.32  Signals from the nerves in the stump are needed,
+  43.27  and without them the process fails.
+  46.07  The third is information.
+  48.31  Cells from the different sides and axes of the old limb must be present,
+  53.58  so the new one knows which way is front and back, top and bottom.
+  58.70  Over the next few days,
+  60.78  signals from the wound cap gather a growing mass of cells under it.
+  65.73  This mass is called the blastema,
+  68.29  and it is where the new limb will come from.
+  70.93  In the axolotl's embryo,
+  73.49  a ridge of skin cells at the tip of the developing limb
+  77.92  directs how it grows and extends.
+  81.08  In the adult, the wound cap seems to take on a similar job, sending
+  86.20  growth signals that wake the blastema up and set the rebuilding in motion.
+SCENE 10 (length 100.7s)
+  0.45  For a long time, scientists believed that the blastema worked
+  5.62  by turning the limb's cells back into blank stem cells,
+  10.31  able to become anything.
+  12.50  In two thousand nine, a team from Tanakas laboratory,
+  16.58  with Kragl as first author, tested that idea directly.
+  21.03  They used axolotls carrying a green fluorescent marker,
+  25.61  so that cells from one tissue, such as cartilage,
+  29.38  muscle or skin,
+  31.13  glowed and could be followed as the limb regrew.
+  34.60  What they saw,
+  36.01  published in the journal Nature,
+  38.29  overturned the old picture.
+  40.55  Each tissue made its own progenitor cells,
+  43.78  with restricted potential.
+  45.87  Cartilage cells made cartilage again.
+  49.40  Skin made skin.
+  51.46  Cells
+  52.63  kept a memory of their tissue of origin.
+  55.86  The blastema is not a pot of blank cells.
+  59.38  It is a carefully mixed crowd of specialists,
+  62.78  each one remembering what it used to be.
+  65.85  The team also found that some cells carry a sense of position,
+  70.33  where in the limb they belong,
+  72.57  and some do not.
+  74.30  Blastema cells that came from cartilage
+  77.69  carry that positional identity,
+  80.43  while cells from the sheath around nerves do not.
+  84.81  Then the blastema grows, divides,
+  88.25  and patterns itself until a new limb, with bone,
+  92.41  muscle, nerves and skin, is complete.
+  97.14  Usually over weeks to months.
+SCENE 11 (length 105.6s)
+  0.46  So why do we scar while the axolotl rebuilds?
+  5.02  One answer came from the immune system.
+  8.11  In twenty thirteen,
+  9.71  James Godwin and
+  10.82  colleagues at the Australian Regenerative Medicine Institute at Monash University
+  16.12  studied what the axolotl's immune cells do after an amputation.
+  20.69  Within the first twenty four hours, the axolotl switched on both
+  25.38  inflammatory and anti-inflammatory signals at the same time,
+  30.31  more dynamically than mammals do.
+  33.20  Then the team tested one kind of immune cell,
+  36.66  the macrophage,
+  38.33  a cell that swallows debris and helps direct healing.
+  42.52  When they removed macrophages from the axolotl's body
+  46.58  during that early window,
+  48.50  the wound still closed,
+  50.74  but the limb never came back.
+  53.14  The stump healed with dense fibrous scar tissue instead,
+  57.52  much like ours.
+  59.70  Later,
+  60.98  once the animal's macrophages had returned,
+  64.08  the researchers cut the scarred stumps again,
+  67.15  and full regeneration came back.
+  69.76  The study was published in the Proceedings of the National Academy of Sciences.
+  75.79  Godwin told reporters that scientists had
+  78.98  previously thought macrophages were bad for regeneration,
+  83.51  and that this was not the case.
+  85.75  In his words,
+  87.26  we can look to salamanders
+  89.61  as a template of what perfect regeneration looks like.
+  93.46  Not every study agrees on exactly how the axolotl keeps inflammation in check,
+  98.84  and that debate is still open.
+  101.14  But the scar, it seems, is not inevitable.
+SCENE 12 (length 96.6s)
+  0.58  Limbs are only the beginning.
+  3.30  Axolotls can regrow their tails and their gills.
+  7.62  In some cases they can restore more vital structures,
+  11.14  such as tissues of the eye and of the heart,
+  14.39  and even parts of the central nervous system,
+  17.38  including non vital parts of the brain.
+  19.97  They readily accept transplants from other axolotls,
+  24.19  eyes and parts of the brain among them,
+  27.24  and these foreign organs can become fully functional.
+  31.23  Now and then,
+  32.56  a damaged limb is repaired, and an extra limb grows as well.
+  37.70  The axolotl also keeps growing throughout its life,
+  41.52  which some researchers think helps explain its regeneration.
+  45.62  That ability declines with age,
+  48.42  but it never completely disappears.
+  51.14  Its embryos are large and easy to watch,
+  54.41  which makes it a classic model for development.
+  57.86  One mutant line carries a gene that causes heart failure,
+  61.86  yet the embryo survives almost to hatching,
+  65.06  with no heart function,
+  66.77  so the defect can be studied as it unfolds.
+  70.36  In twenty twenty two,
+  72.18  researchers published a map of how the axolotl brain regenerates,
+  77.46  cell by cell and over time.
+  80.43  And in twenty twenty five, scientists found a way to deliver genes into the
+  85.40  axolotl's brain and nervous system,
+  88.22  using harmless viruses,
+  90.47  and discovered a two way line of communication between its brain
+  94.50  and its eyes.
+SCENE 13 (chapter card: THE GIANT GENOME) (length 104.2s)
+  0.48  If the axolotl can rebuild itself,
+  3.50  the instructions must be somewhere in its DNA.
+  7.38  Reading them turned out to be a giant task.
+  10.67  In two thousand eighteen,
+  12.69  a team led by Nowoshilow,
+  15.11  with Tanaka and Myers among the senior authors,
+  18.76  published the axolotl genome in Nature.
+  21.93  It was thirty two billion base pairs long,
+  25.74  the largest animal genome sequenced at the time,
+  29.59  and about ten times the size of the human genome.
+  33.53  To assemble it, the team combined long read sequencing with optical mapping,
+  39.37  and they had to build a new assembly program,
+  42.38  called MARVEL.
+  44.05  And yet for all that length, the axolotl does not have many more genes than we do.
+  50.14  Its genome encodes about twenty three thousand two hundred proteins,
+  55.52  compared with about twenty thousand in ours.
+  58.59  Most of the extra length is repetition.
+  62.09  Long stretches of self copying genetic elements,
+  65.82  called retro elements,
+  67.89  multiplied over time,
+  69.84  and swelled the spaces inside and between genes.
+  74.53  The typical non coding stretch inside an axolotl gene,
+  78.96  is about thirteen times longer than in a human gene.
+  83.35  The team also found surprises.
+  86.32  The axolotl genome lacks Pax three,
+  89.51  a gene thought to be essential for development in other animals.
+  93.67  A related gene,
+  95.19  Pax seven, seems to cover its job.
+  98.55  And some genes found only in salamanders may help power limb regeneration.
+SCENE 14 (length 89.8s)
+  0.48  A genome that size raises its own question.
+  4.10  During regeneration,
+  5.62  the axolotl has to switch genes on and off quickly and precisely.
+  10.34  How does it do that when its genes are scattered across such enormous distances?
+  15.31  In twenty twenty one, Schloissnig and colleagues,
+  18.52  again with Tanakas group and with partners including Voss,
+  22.94  published a chromosome scale version of the genome in the Proceedings of
+  27.25  the National Academy of Sciences.
+  29.84  They placed it onto fourteen chromosomes.
+  32.80  They noted that salamanders and lungfish
+  35.28  have some of the largest vertebrate genomes,
+  38.13  more than ten times the size of ours.
+  41.28  Using methods that capture how DNA folds inside the nucleus,
+  46.00  they studied how such giant chromosomes are organized,
+  50.16  and they examined the control region around a growth factor gene called
+  54.47  FGF eight,
+  56.23  which is important in building limbs.
+  59.03  The paper calls the question of how fast gene control works inside such
+  63.48  a vast genome a riddle,
+  65.58  and it is still not fully solved.
+  67.81  What is clear is that the genome is not a simple recipe for regeneration.
+  73.50  It is a huge library,
+  75.75  mostly filled with copies of copies,
+  78.70  with the key pages spread far apart.
+  82.15  Scientists now have the complete library open on the table.
+  86.86  Reading it will take years.
+SCENE 15 (chapter card: A FAMILY OF TIGERS) (length 102.2s)
+  0.47  Where did an animal like this come from?
+  3.62  Salamanders are an ancient branch of the amphibians.
+  7.28  The earliest known animal on the salamander line, called Triassurus,
+  12.53  comes from rocks of the Triassic period in Kyrgyzstan, in Central Asia.
+  18.56  By the Middle and Late Jurassic,
+  20.99  true salamanders were spreading across Eurasia.
+  24.58  One of them, Karaurus, from Kazakhstan,
+  28.43  looked much like a modern mole salamander,
+  31.63  and probably burrowed as they do.
+  34.34  Another, Marmorerpeton,
+  37.00  known from the Middle Jurassic of England and Scotland,
+  40.51  appears to have been neotenic,
+  42.80  an aquatic animal that kept its larval features.
+  46.30  So the axolotl's way of life is not a new invention.
+  49.70  The trick of staying in the water with a juvenile body seems to be very old,
+  55.21  and it has appeared again and again among salamanders.
+  59.55  Living salamander families split from each other at least one hundred fifty
+  64.33  million years ago,
+  65.85  and by the Late Cretaceous,
+  68.09  most of the families alive today had probably appeared.
+  72.41  One of them is the mole salamander family,
+  75.96  and its main genus,
+  78.01  Ambystoma,
+  79.47  spread across North America,
+  82.02  from the boreal forests of Canada to the dry mountains of central Mexico.
+  88.64  Within that genus,
+  90.33  some species always transform,
+  93.21  some sometimes keep their larval form,
+  96.10  and a few,
+  97.29  like the axolotl,
+  99.10  almost never transform at all.
+SCENE 16 (length 110.3s)
+  0.46  The axolotl belongs to the tiger salamander complex,
+  4.74  a group of closely related salamanders across North America,
+  9.22  that includes every Mexican species of Ambystoma.
+  13.08  In this family,
+  14.52  keeping the larval body is not rare at all.
+  18.26  Some populations always transform,
+  21.00  some never do,
+  22.57  and some do both.
+  24.10  A twenty twenty one study led by Everson,
+  27.22  using genetic data from hundreds of samples,
+  30.29  found that geography
+  31.54  has mattered more than life history in splitting these salamanders into lineages,
+  36.55  and that genes still flow between neighboring populations that transform
+  40.92  and those that do not.
+  42.74  The diversification of the complex,
+  45.30  the authors write,
+  46.63  is recent.
+  48.17  Why would evolution favor staying a larva?
+  51.11  In twenty twenty four,
+  53.38  Lyons and Arbuckle compared species across the genus.
+  58.18  Neoteny turned up mostly in a narrow band of latitude,
+  62.58  between twenty and thirty degrees north,
+  65.59  and species that sometimes keep their larval form live,
+  69.67  on average,
+  70.90  at more than twice the elevation of other species.
+  74.58  The authors suggest that more stable water,
+  77.62  with weaker seasons,
+  79.33  favors it.
+  80.67  And they found that full,
+  82.86  permanent neoteny,
+  84.87  is lost more than four times faster than it evolves,
+  89.30  which helps explain why it is so rare.
+  92.43  The axolotl's lake fit the pattern.
+  95.63  High,
+  96.64  cold,
+  98.03  permanent water,
+  99.63  surrounded by harsher land.
+  102.25  Though a land living relative,
+  104.55  the plateau tiger salamander,
+  107.15  still breeds in the same place.
+SCENE 17 (chapter card: THE LAST CANALS) (length 102.9s)
+  0.44  For thousands of years,
+  2.44  permanent water was exactly what the Valley of Mexico offered.
+  7.11  Then it began to vanish.
+  9.57  Between twelve thousand and six thousand years ago,
+  13.54  the climate warmed and the snowmelt feeding Lake Texcoco largely disappeared.
+  19.52  The lake's surface dropped by hundreds of feet over the following millennia.
+  24.66  By about two thousand years ago,
+  27.30  Xochimilco had become a bay at the southern end of Texcoco.
+  32.39  In the thirteenth or fourteenth century,
+  35.35  the Aztecs built great causeways that effectively created a separate lake.
+  41.44  Around its shores, farmers built chinampas,
+  45.14  floating gardens of mud and plants anchored in the shallow water.
+  50.10  In fifteen twenty one,
+  51.95  during the Spanish siege of the Aztec capital,
+  55.39  Tenochtitlan,
+  57.14  the dams were destroyed and never rebuilt,
+  60.46  and floods became a constant danger for the new Mexico City built on top of it.
+  66.26  The city flooded in sixteen oh four
+  69.06  and again in sixteen oh seven.
+  71.76  In sixteen twenty nine,
+  73.78  another flood kept most of the city underwater for five years.
+  78.66  So people drained the lakes, through channels and later a tunnel.
+  84.02  The drying that the Aztecs began was accelerated in the twentieth century.
+  89.72  Lake Chalco has been drained repeatedly for flood control.
+  94.24  Of Lake Xochimilco,
+  96.29  only a network of canals is left,
+  99.22  inside one of the largest cities in the world.
+SCENE 18 (length 100.3s)
+  0.66  Scientists have been counting the axolotls in Xochimilco for decades,
+  5.86  and the numbers tell the story.
+  8.50  Surveys in nineteen ninety eight found about six thousand axolotls per square
+  13.46  kilometer,
+  14.63  an area of about four tenths of a square mile.
+  18.21  In two thousand three,
+  19.90  the figure was about one thousand.
+  22.33  In two thousand eight,
+  23.87  about one hundred.
+  25.49  In two thousand thirteen,
+  27.30  a four month search found no axolotls in the wild at all.
+  32.01  A month later,
+  33.29  two were spotted in a network of canals leading out of Xochimilco.
+  37.53  The causes are not hard to find.
+  39.69  The canals are kept full partly with partially treated wastewater.
+  43.69  Tests show water poor in oxygen and rich in algae.
+  47.25  Pesticides from farms
+  49.13  wash in and sharply raise the death rate of axolotl embryos and larvae,
+  54.50  and survivors show more abnormalities.
+  57.60  Then there are the fish.
+  59.85  Nile tilapia and common carp were introduced into the lake.
+  64.16  They eat young axolotls and compete for their food,
+  67.54  and axolotls have become less active to avoid them,
+  70.88  which cuts into their feeding and mating.
+  73.44  One threat at least has spared them.
+  77.12  The chytrid fungus that has devastated amphibians worldwide
+  81.98  has been found in axolotls,
+  84.72  but they resist it.
+  86.68  Today, the International Union for Conservation of Nature
+  91.04  lists the axolotl as critically endangered,
+  95.03  with an estimated fifty to one thousand adults left in the wild.
+SCENE 19 (length 106s)
+  0.58  That leaves a strange situation,
+  3.46  which three researchers, Voss,
+  6.34  Woodcock, and Zambrano,
+  8.66  summed up in two thousand fifteen with the title,
+  12.08  A Tale of Two Axolotls.
+  14.42  In the wild, the species is close to extinction.
+  18.25  In captivity, it thrives,
+  20.52  in labs, aquariums, and homes around the world.
+  24.25  But the two are not the same.
+  26.33  Most captive axolotls descend from a single
+  29.37  group of fewer than thirty six animals,
+  32.49  and they differ genetically from the wild population.
+  36.01  A twenty seventeen study found that the albino trait in laboratory axolotls
+  41.40  was brought in from tiger salamanders from Minnesota,
+  45.21  and that this old cross changed the lab axolotl's genome so much
+  50.00  that it is a distinct hybrid strain.
+  52.72  So the captive population is not a perfect ark for putting axolotls back.
+  58.80  The wild one meanwhile has lost genetic diversity through repeated
+  63.44  crashes and shows signs of inbreeding.
+  67.26  People are trying.
+  69.27  A university laboratory in Mexico had built up
+  72.51  a population of one hundred captive bred axolotls by twenty twenty one,
+  78.15  with plans for a protected wetland on campus.
+  81.51  A twenty twenty five study released
+  83.83  captive bred axolotls into the wild and recaptured some that had gained weight,
+  89.43  though several were eaten by great egrets.
+  92.39  And Mexico has embraced its animal.
+  95.11  In twenty twenty one, an axolotl appeared on the new fifty peso banknote, and so
+  100.79  many people kept the note that up to fifty million were held out of circulation.
+SCENE 20 (length 38s)
+  0.58  The axolotl never had to grow up.
+  3.84  In cold,
+  5.11  permanent highland water, it could stay a larva for life,
+  9.92  and keep a body that keeps building itself.
+  13.51  When it is forced to grow up,
+  15.67  it loses much of that power.
+  18.23  Now the water it depends on is the thing disappearing.
+  22.14  The animal that taught science how a body can rebuild itself,
+  26.46  cannot rebuild its own lake.
+  29.17  That part is up to us.
+  31.25  If this story stayed with you,
+  33.61  subscribe to Odd Origins for the next strange animal.

@@ -49,13 +49,32 @@
    "seconds": 106
   },
   "photos": {
-   "status": "todo"
+   "status": "done",
+   "error": null,
+   "started": "2026-12-12T12:11:32.755Z",
+   "at": "2026-12-12T12:33:46.034Z",
+   "result": {
+    "photos": 140,
+    "searched": 60
+   },
+   "seconds": 1332
   },
   "renders": {
-   "status": "todo"
+   "status": "done",
+   "error": null,
+   "started": "2026-12-12T12:33:46.034Z",
+   "at": "2026-12-12T12:33:54.525Z",
+   "result": {
+    "ai": 0,
+    "real": 140,
+    "sheets": 7,
+    "skipped": "no Kaggle login (KAGGLE_USERNAME + KAGGLE_KEY)"
+   },
+   "seconds": 7
   },
   "plan": {
-   "status": "todo"
+   "status": "waiting",
+   "at": "2026-12-12T12:33:54.525Z"
   },
   "draft": {
    "status": "todo"
@@ -95,5 +114,5 @@
    "note": "run on the PC (repo secret AI33_API_KEY missing)"
   }
  ],
- "updated": "2026-12-12T12:08:09.287Z"
+ "updated": "2026-12-12T12:33:54.525Z"
 }
