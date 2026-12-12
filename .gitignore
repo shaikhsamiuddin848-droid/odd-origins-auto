@@ -1,0 +1,14 @@
+*.log
+.env
+node_modules/
+worker/.dev.vars
+worker/.wrangler/
+engine/.env
+engine/projects/
+engine/output/
+engine/graphics/compositions/*/
+!engine/graphics/compositions/odd-origins-brand/
+engine/graphics/assets/*/
+!engine/graphics/assets/explainer/
+!engine/graphics/assets/odd-origins/
+*.tgz

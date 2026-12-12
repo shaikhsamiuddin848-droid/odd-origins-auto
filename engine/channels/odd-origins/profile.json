@@ -1,0 +1,74 @@
+{
+  "id": "odd-origins",
+  "displayName": "Odd Origins",
+  "handle": "@OddOriginsDocs (check availability when creating the channel; fallbacks @OddOriginsNature, @OddOriginsDocumentaries)",
+  "tagline": "Why life is so strange.",
+  "audience": "United States first (English-speaking worldwide second)",
+  "style": "footage",
+  "niche": "Nature and evolution documentaries about the strangest LIVING animals and how life works: the deep ocean's creatures, bodies that shouldn't work, animals that barely age, minds without brains, migrations, and how evolution built each of them. Every video = one strange animal (or living phenomenon) + how its body works + how evolution made it + how scientists found out + what threatens it or what it means for us.",
+  "laneVsOtherChannels": "Deep Time = Earth's lost past, extinct animals, ancient worlds. Strange Earth = strange real PLACES today. Odd Origins = living animals and how life works (extinct ancestors only as part of a living animal's lineage). If a topic could sit on two lists, make it on one channel only.",
+  "description": "Faceless, voiceover-only (no AI avatar or presenter) cinematic nature-and-evolution films, 25–35 min. Real photos and footage of the animal (Wikimedia Commons, NOAA, museum and research-institute media) for at least 40% of every film; photoreal AI renders only for what no camera has filmed (ancestors, inside-the-body cut-aways, microscopic scale, the unfilmed deep). Calm, warm nature-documentary narrator. Own look: night-ocean ink, bioluminescent cyan, specimen amber, Fraunces serif. Separate from Deep Time (obsidian/limestone/lichen, Cinzel), Strange Earth (field journal), Last Light (cold teal survival film).",
+  "referenceChannel": "New Nature, Astrum Earth, Mr. Science formula (channels/_research/discovery-niche.md) applied to living animals; deep-sea creature videos with 'Why…' titles reach millions (e.g. 'Why Deep Sea Creatures Get Creepier the Deeper You Go', ~9.6M per a 2026 niche report, unverified)",
+  "language": "English (American spelling; miles/feet/°F first, metric in brackets; common name first, Latin name once)",
+  "minMinutes": 25,
+  "targetMinutes": [25, 35],
+  "script": { "wordsTarget": 4000, "wordsRange": [3000, 5000], "rules": "rules.md", "topics": "topics.md" },
+  "voice": {
+    "engine": "ai33",
+    "id": "elevenlabs_Ovio1nb5Thj5cZeW3MPS",
+    "name": "Alec - Nature Documentary Narrator (calm, warm, cinematic; ElevenLabs via ai33.pro)",
+    "speed": 0.95,
+    "note": "Chosen by the user 2026-12-11. Used only by Odd Origins (George = Deep Time, Adam = Strange Earth, Christian = Last Light, David = Bell to Bell, Pierre = Dernier Souffle). Key AI33_API_KEY in .env; ~1.25 credits per character (~30K credits for 4,000 words): check credits (node scripts/ai33-tts.mjs --credits) before voicing. Speed 0.95 like Deep Time; adjust after the first sample.",
+    "fallback": { "engine": "edge-tts", "id": "en-US-AndrewMultilingualNeural", "rate": "-6%" }
+  },
+  "music": {
+    "folder": "music/odd-origins",
+    "file": "music/odd-origins/main.mp3",
+    "dbUnderVoice": -20,
+    "crossfade": 4,
+    "credit": "Music by Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0 (https://creativecommons.org/licenses/by/4.0/): \"Clean Soul\", \"Meditation Impromptu 02\", \"Darkest Child\", \"Ice Flow\", \"Dreamy Flashback\", \"Bathed in the Light\"",
+    "note": "Own set in music/odd-origins/ (see CREDITS.txt), used only by Odd Origins. Epidemic Sound MCP returned 401 on 2026-12-11; switch to Epidemic tracks later if the licence works. Never another channel's tracks."
+  },
+  "loudnessLUFS": -14,
+  "look": {
+    "feel": "a night dive with a naturalist: dark, calm, wondrous; the animal glows out of the dark like a specimen under a lamp",
+    "grade": "deep ink-blue blacks, natural animal colour kept true, slight lift in the mids; never Deep Time's obsidian/limestone museum look, Last Light's cold teal, or Strange Earth's sulphur journal",
+    "shotSeconds": [5, 7],
+    "motion": "every still gets a slow push/pan; real clips full screen; macro-style slow zooms on details",
+    "text": "very little: a specimen label (common name, Latin name in italic, size/depth) the first time an animal appears, a big JetBrains Mono number on 4–8 key facts, a scale/depth strip, a small credit/AI tag; no headline cards, no news bars",
+    "transitions": "hard cuts inside a chapter; a 1.2 s 'ink bloom' (dark dissolve with a cyan glow) between chapters",
+    "realShare": "at least 40% real material (the animal itself, habitat, specimens, ROV/ship/lab material, maps). AI renders only for what no camera filmed; tagged AI RECONSTRUCTION when they could pass for a photo."
+  },
+  "thumbnail": "one big striking animal image (real photo whenever possible, else a photoreal render) lit out of a dark ink background, 2–4 words in Fraunces bold (pearl white, one word in bioluminescent cyan), optional tiny JetBrains Mono Latin-name or depth tag. No arrows, red circles, shocked faces, logos or news bars.",
+  "titleFormula": "honest curiosity, short: 'Why the <animal> <does something impossible>' / 'The Animal That <…>' / 'How the <animal> Survives <…>' / 'We Were Wrong About <animal>' / 'The <thing> That Shouldn't Exist'. Never SHOCKING / BREAKING / UNREAL / terrifying / ALL CAPS.",
+  "footageSources": [
+    "npm run archive (Wikimedia Commons: the animal, specimens, habitats, expedition photos, under free licences)",
+    "NOAA Ocean Exploration, NOAA Fisheries, USFWS, NPS, USGS (public domain US government); MBARI / Schmidt Ocean Institute media only where the licence allows",
+    "npm run footage (Pexels/Pixabay: only when the clip shows the SAME species, labelled honestly)",
+    "npm run kaggle (free photoreal AI renders of ancestors, cut-aways, microscopic scale, the unfilmed deep)",
+    "npm run clip (photo moves, short fair-use excerpts ≤8 s, webm→mp4)"
+  ],
+  "projectsDir": "projects/odd-origins",
+  "outputDir": "output/odd-origins",
+  "publish": {
+    "tags": ["animal documentary", "evolution", "nature documentary", "deep sea creatures", "biology", "Odd Origins"],
+    "hashtags": ["#OddOrigins", "#Nature", "#Documentary"],
+    "footer": "ODD ORIGINS: why life is so strange. Voiceover documentaries about the strangest animals on Earth and the evolution that built them.",
+    "chapters": true,
+    "sources": true,
+    "disclaimer": "Some scenes (ancestors, inside-the-body views, unfilmed moments) are AI reconstructions based on the research listed below; real photos and footage of the animals are credited. Where scientists still disagree, the video says so."
+  },
+  "brand": {
+    "colors": { "ink": "#0a0e14", "deep": "#111823", "tide": "#2f5d73", "pearl": "#eef1ea", "biolume": "#63e6e2", "amber": "#f3b34c", "coral": "#ff7a59" },
+    "fonts": { "title": "Fraunces", "text": "Manrope", "data": "JetBrains Mono" },
+    "signature": [
+      "Specimen label: thin cyan hairline card lower-left with common name (Fraunces), Latin name (Fraunces italic), and one data line (JetBrains Mono: SIZE 30 CM · DEPTH 3,300 FT)",
+      "Scale / depth strip: thin gradient ribbon (surface → abyss, or a lineage line) with a glowing cyan marker",
+      "PLATE chapter cards: 'PLATE III' in small JetBrains Mono + chapter name in Fraunces, inside a hairline specimen-plate frame",
+      "Big numbers: JetBrains Mono count-up in biolume cyan, unit in pearl",
+      "Plankton dots: a few drifting cyan particles on graphics pages"
+    ],
+    "files": ["brand/logo.png", "brand/avatar.png", "brand/banner.png", "brand/watermark.png"],
+    "kit": "graphics/assets/odd-origins/oo.js"
+  }
+}

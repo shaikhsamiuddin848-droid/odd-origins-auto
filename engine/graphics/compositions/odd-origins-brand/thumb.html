@@ -1,0 +1,37 @@
+<!doctype html>
+<!-- Odd Origins thumbnail (1280x720). Rendered by projects/odd-origins-auto/stages/finish.mjs via headless Chrome:
+     thumb.html?img=<file url>&pos=50% 50%&zoom=120%&l1=IT NEVER&hl=GROWS UP&side=left&era=AMBYSTOMA MEXICANUM
+     One big animal image lit out of ink, 2–4 words in Fraunces bold (pearl + one biolume-cyan line), optional tiny Mono tag.
+     No arrows, circles, logos, news bars. Bottom-right stays free. -->
+<html lang="en"><head><meta charset="UTF-8" />
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,700;9..144,900&family=JetBrains+Mono:wght@500&display=block" rel="stylesheet" />
+<style>
+* { margin:0; padding:0; box-sizing:border-box; }
+html, body { width:1280px; height:720px; overflow:hidden; background:#0a0e14; }
+#bg { position:absolute; inset:0; background-size:cover; background-position:50% 50%; filter:saturate(1.15) contrast(1.12) brightness(1.03); }
+#shade { position:absolute; inset:0; }
+#vig { position:absolute; inset:0; background:radial-gradient(ellipse at 55% 50%,rgba(0,0,0,0) 45%,rgba(10,14,20,.78) 100%); }
+#text { position:absolute; top:0; bottom:0; display:flex; flex-direction:column; justify-content:center; font-family:'Fraunces',Georgia,serif; font-weight:900; line-height:.98; letter-spacing:.005em; }
+#l1 { font-size:96px; color:#eef1ea; text-shadow:0 4px 24px rgba(0,0,0,.9),0 2px 0 rgba(0,0,0,.6); }
+#hl { font-size:96px; color:#63e6e2; text-shadow:0 0 30px rgba(99,230,226,.35),0 4px 24px rgba(0,0,0,.9); }
+#era { margin-top:22px; font-family:'JetBrains Mono',monospace; font-weight:500; font-size:24px; letter-spacing:.22em; color:#f3b34c; }
+#rule { width:110px; height:3px; background:#f3b34c; margin:22px 0 0; }
+</style></head>
+<body>
+<div id="bg"></div><div id="shade"></div><div id="vig"></div>
+<div id="text"><div id="l1"></div><div id="hl"></div><div id="rule"></div><div id="era"></div></div>
+<script>
+const q = new URLSearchParams(location.search);
+const $ = (id) => document.getElementById(id);
+$("bg").style.backgroundImage = `url("${q.get("img")}")`;
+if (q.get("zoom")) $("bg").style.backgroundSize = q.get("zoom");
+if (q.get("pos")) $("bg").style.backgroundPosition = q.get("pos");
+if (q.get("size")) ["l1", "hl"].forEach((i) => $(i).style.fontSize = q.get("size") + "px");
+$("l1").textContent = q.get("l1") || ""; $("hl").textContent = q.get("hl") || "";
+$("era").textContent = q.get("era") || ""; if (!q.get("era")) $("era").style.display = "none";
+if (q.get("v") === "top") { $("text").style.justifyContent = "flex-start"; $("text").style.paddingTop = "58px"; }
+const side = q.get("side") || "left";
+$("text").style[side] = "64px"; $("text").style.textAlign = side; $("text").style.alignItems = side === "left" ? "flex-start" : "flex-end";
+$("shade").style.background = side === "left" ? "linear-gradient(90deg,rgba(10,14,20,.86),rgba(10,14,20,.35) 45%,rgba(10,14,20,0) 70%)" : "linear-gradient(270deg,rgba(10,14,20,.86),rgba(10,14,20,.35) 45%,rgba(10,14,20,0) 70%)";
+</script>
+</body></html>

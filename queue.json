@@ -1,0 +1,337 @@
+{
+ "note": "Odd Origins Auto topic queue (from channels/odd-origins/topics.md). status: idea | active | done | uploaded; manual = made by hand. Optional per topic: wiki [titles], urls [papers], photoQueries, photoExclude, scenes, words. One video a week at most (rules.md).",
+ "weeklyTarget": 1,
+ "topics": [
+  {
+   "slug": "axolotl",
+   "topic": "Axolotl (neoteny and limb regeneration)",
+   "title": "Why the Axolotl Refuses to Grow Up",
+   "angle": "an adult that keeps its larval body for life (neoteny), regrows legs, spinal cord and parts of its heart and brain; the 1864 Paris specimens, the 2018 genome (32 billion letters, ~10x ours), and why it is almost extinct in its only wild home, Lake Xochimilco",
+   "wiki": [
+    "Axolotl",
+    "Neoteny",
+    "Regeneration (biology)"
+   ],
+   "status": "idea"
+  },
+  {
+   "slug": "greenland-shark",
+   "topic": "Greenland shark (longest-lived vertebrate)",
+   "title": "The Shark That Was Swimming Before America Existed",
+   "angle": "eye-lens radiocarbon dating (Nielsen et al. 2016) put one at 392 ± 120 years; grows ~1 cm a year, matures at ~150; slow, half-blind, eats polar bears and reindeer; the 2024 genome and why it barely ages",
+   "wiki": [
+    "Greenland shark",
+    "Maximum life span"
+   ],
+   "status": "idea"
+  },
+  {
+   "slug": "immortal-jellyfish",
+   "topic": "Turritopsis dohrnii (biological immortality)",
+   "title": "The Animal That Can Reverse Its Own Aging",
+   "angle": "Turritopsis dohrnii turns back from adult medusa into a polyp; discovered by accident by a student in the 1980s (Bavestrello / Boero / Piraino 1996), the 2022 genome study, and why it is not truly immortal",
+   "wiki": [
+    "Turritopsis dohrnii",
+    "Biological immortality"
+   ],
+   "status": "idea"
+  },
+  {
+   "slug": "tardigrades",
+   "topic": "Tardigrades (cryptobiosis)",
+   "title": "How Tardigrades Survive Everything",
+   "angle": "water bears survive drying out, freezing, radiation and the vacuum of space (FOTON-M3 2007) by turning into a 'tun'; the Dsup protein that shields DNA (2016), and the 2019 Beresheet crash that spilled them on the Moon",
+   "wiki": [
+    "Tardigrade",
+    "Cryptobiosis"
+   ],
+   "status": "idea"
+  },
+  {
+   "slug": "octopus-minds",
+   "topic": "Octopus intelligence and distributed nervous system",
+   "title": "The Alien Mind on Our Own Planet",
+   "angle": "two-thirds of the neurons are in the arms, RNA editing instead of DNA change, escape artists in labs, the last common ancestor with us was a worm ~600 million years ago, and why they live only a year or two",
+   "wiki": [
+    "Octopus",
+    "Cephalopod intelligence"
+   ],
+   "status": "idea"
+  },
+  {
+   "slug": "vampire-squid",
+   "topic": "Vampire squid (oxygen minimum zone)",
+   "title": "The 'Vampire' of the Deep Isn't What We Thought",
+   "angle": "Vampyroteuthis infernalis lives in water with almost no oxygen, eats marine snow (Hoving & Robison 2012), turns itself inside out, and is the last of an ancient lineage; first described 1903 from the Valdivia expedition",
+   "wiki": [
+    "Vampire squid",
+    "Oxygen minimum zone"
+   ],
+   "status": "idea"
+  },
+  {
+   "slug": "anglerfish-mates",
+   "topic": "Deep-sea anglerfish (sexual parasitism, bioluminescent lure)",
+   "title": "The Fish That Fuses With Its Mate",
+   "angle": "tiny males bite females and fuse their blood supply; the immune-system genes they switched off (Swann et al. 2020); bacteria that light the lure; first filmed mating pair 2018 (Rebikoff-Niggeler Foundation)",
+   "wiki": [
+    "Anglerfish",
+    "Sexual parasitism"
+   ],
+   "status": "idea"
+  },
+  {
+   "slug": "giant-squid",
+   "topic": "Giant squid (first filmed 2004/2012)",
+   "title": "The Monster No One Could Film",
+   "angle": "sea-serpent legends, the first live photos (Kubodera & Mori 2004), the 2012 footage off Chichijima, the 2019 Gulf of Mexico video with a fake-jellyfish lure (Medusa camera, Edith Widder), and how big it really gets",
+   "wiki": [
+    "Giant squid",
+    "Architeuthis"
+   ],
+   "status": "idea"
+  },
+  {
+   "slug": "colossal-squid",
+   "topic": "Colossal squid (first footage 2025)",
+   "title": "The Biggest Invertebrate Was Finally Seen Alive",
+   "angle": "a century known only from sperm-whale stomachs; the 2007 495-kg specimen; first video of a live juvenile in the South Sandwich Islands (Schmidt Ocean Institute, 2025) and the swiveling hooks on its arms",
+   "wiki": [
+    "Colossal squid"
+   ],
+   "status": "idea"
+  },
+  {
+   "slug": "siphonophores",
+   "topic": "Siphonophores (colonial organisms, longest animal)",
+   "title": "Is This the Longest Animal on Earth?",
+   "angle": "a 'creature' that is really a colony of clones; the ~45 m spiral Apolemia filmed off Western Australia in 2020 (Schmidt Ocean); Portuguese man o' war; what an individual even means",
+   "wiki": [
+    "Siphonophorae",
+    "Apolemia",
+    "Portuguese man o' war"
+   ],
+   "status": "idea"
+  },
+  {
+   "slug": "barreleye",
+   "topic": "Barreleye fish (transparent head)",
+   "title": "The Fish With a See-Through Head",
+   "angle": "Macropinna microstoma: tubular eyes inside a transparent dome that rotate upward; a mystery from 1939 until MBARI filmed a living one (Robison & Reisenbichler 2008)",
+   "wiki": [
+    "Barreleye",
+    "Macropinna microstoma"
+   ],
+   "status": "idea"
+  },
+  {
+   "slug": "whale-fall",
+   "topic": "Whale falls (deep-sea ecosystems on whale carcasses)",
+   "title": "What Happens When a Whale Dies",
+   "angle": "a whale carcass feeds the deep for up to 50+ years; Osedax bone-eating worms (2004), the 1987 discovery by the submersible Alvin, and the stages of a whale fall",
+   "wiki": [
+    "Whale fall",
+    "Osedax"
+   ],
+   "status": "idea"
+  },
+  {
+   "slug": "mantis-shrimp",
+   "topic": "Mantis shrimp (fastest punch, 12–16 photoreceptor types)",
+   "title": "The Animal With the Fastest Punch on Earth",
+   "angle": "a strike that accelerates like a .22 bullet and boils water (cavitation, Patek et al. 2004); 12+ photoreceptor types that do NOT mean super colour vision (Thoen et al. 2014); armour that inspired materials science",
+   "wiki": [
+    "Mantis shrimp",
+    "Cavitation"
+   ],
+   "status": "idea"
+  },
+  {
+   "slug": "naked-mole-rat",
+   "topic": "Naked mole-rat (no aging, no cancer, eusocial mammal)",
+   "title": "The Mammal That Doesn't Seem to Age",
+   "angle": "lives 30+ years (a mouse lives 2–3), hardly any cancer, survives 18 minutes without oxygen (Park et al. 2017), a queen like ants; the hyaluronan discovery (2013) and the 2018 'non-aging' mortality data",
+   "wiki": [
+    "Naked mole-rat",
+    "Eusociality"
+   ],
+   "status": "idea"
+  },
+  {
+   "slug": "platypus",
+   "topic": "Platypus (egg-laying mammal, electroreception)",
+   "title": "The Animal Scientists Thought Was a Hoax",
+   "angle": "a 1799 pelt British naturalists thought was stitched together; lays eggs, venomous spurs, electroreception, glows under UV (2020), 10 sex chromosomes; what the 2021 genome says about the first mammals",
+   "wiki": [
+    "Platypus",
+    "Monotreme"
+   ],
+   "status": "idea"
+  },
+  {
+   "slug": "hagfish-slime",
+   "topic": "Hagfish (slime defence, ancient lineage)",
+   "title": "The Animal That Hasn't Changed in 300 Million Years",
+   "angle": "a fish with no jaws and no true vertebrae that can fill a bucket with slime in seconds; the 2017 Oregon highway spill, slime fibres stronger than nylon, and where it sits on the tree of life",
+   "wiki": [
+    "Hagfish"
+   ],
+   "status": "idea"
+  },
+  {
+   "slug": "electric-eel",
+   "topic": "Electric eel (860-volt discharge)",
+   "title": "How an Animal Makes 860 Volts",
+   "angle": "not an eel; three electric organs made of stacked cells; Humboldt's 1800 horse story, Kenneth Catania's leaping experiments (2016), the 2019 discovery of a new species that hits 860 volts",
+   "wiki": [
+    "Electric eel",
+    "Electrocyte"
+   ],
+   "status": "idea"
+  },
+  {
+   "slug": "cuttlefish-camouflage",
+   "topic": "Cuttlefish (colour change while colour-blind)",
+   "title": "The Colour-Blind Master of Camouflage",
+   "angle": "changes colour and texture in a fraction of a second with chromatophores, yet has one photoreceptor type; the debate over how (skin opsins, pupil shape), and the 2021 marshmallow-test intelligence study",
+   "wiki": [
+    "Common cuttlefish",
+    "Chromatophore"
+   ],
+   "status": "idea"
+  },
+  {
+   "slug": "lyrebird",
+   "topic": "Superb lyrebird (vocal mimicry)",
+   "title": "The Bird That Copies Chainsaws",
+   "angle": "mimicry of other birds, camera shutters and alarms (how much is myth), the 2021 'flock illusion' study (Dalziell et al.), and why mimicry evolves",
+   "wiki": [
+    "Superb lyrebird",
+    "Animal mimicry"
+   ],
+   "status": "idea"
+  },
+  {
+   "slug": "slime-mold",
+   "topic": "Physarum polycephalum (problem-solving without a brain)",
+   "title": "The Blob That Solves Mazes Without a Brain",
+   "angle": "a single cell that finds the shortest path through a maze (Nakagaki 2000) and redrew the Tokyo rail network (Tero et al. 2010); memory without neurons, and what counts as intelligence",
+   "wiki": [
+    "Physarum polycephalum",
+    "Slime mold"
+   ],
+   "status": "idea"
+  },
+  {
+   "slug": "arctic-tern",
+   "topic": "Arctic tern migration (longest migration)",
+   "title": "The Bird That Sees Two Summers Every Year",
+   "angle": "geolocator tracking (Egevang et al. 2010) showed ~44,000 miles a year, ~1.5 million miles in a lifetime; how they navigate (sun, magnetic field), and what warming seas are changing",
+   "wiki": [
+    "Arctic tern",
+    "Bird migration"
+   ],
+   "status": "idea"
+  },
+  {
+   "slug": "monarch-migration",
+   "topic": "Monarch butterfly migration",
+   "title": "How a Butterfly Finds a Forest It Has Never Seen",
+   "angle": "the great-grandchildren fly 3,000 miles to the same Mexican mountain forests; the 1975 discovery of the overwintering sites (Urquhart, Brugger and Aguado), the time-compensated sun compass, and the decline",
+   "wiki": [
+    "Monarch butterfly migration",
+    "Monarch butterfly"
+   ],
+   "status": "idea"
+  },
+  {
+   "slug": "bombardier-beetle",
+   "topic": "Bombardier beetle (chemical defence, evolution debates)",
+   "title": "The Beetle With a Boiling Chemical Weapon",
+   "angle": "mixes chemicals in a reaction chamber and fires a 100 °C spray in pulses (Arndt et al. 2015, X-ray video); why creationists used it, and how evolution actually built it",
+   "wiki": [
+    "Bombardier beetle"
+   ],
+   "status": "idea"
+  },
+  {
+   "slug": "cordyceps-ant",
+   "topic": "Ophiocordyceps (zombie-ant fungus)",
+   "title": "The Fungus That Controls Ant Minds",
+   "angle": "Ophiocordyceps unilateralis makes carpenter ants climb and bite a leaf at noon; 48-million-year-old fossil leaf with the death grip (Hughes et al. 2011); 2017 study showing the fungus wraps the muscles, not the brain",
+   "wiki": [
+    "Ophiocordyceps unilateralis",
+    "Zombie ant fungus"
+   ],
+   "status": "idea"
+  },
+  {
+   "slug": "bioluminescence",
+   "topic": "Bioluminescence (how and why life makes light)",
+   "title": "Why 76% of Deep-Sea Animals Glow",
+   "angle": "the MBARI survey (Martini & Haddock 2017) found most animals in the deep make light; luciferin chemistry, counter-illumination, the 'burglar alarm' jellyfish, and the GFP Nobel Prize 2008",
+   "wiki": [
+    "Bioluminescence",
+    "Green fluorescent protein"
+   ],
+   "status": "idea"
+  },
+  {
+   "slug": "hydrothermal-life",
+   "topic": "Giant tubeworms (chemosynthesis at hydrothermal vents)",
+   "title": "The Animals That Live Without the Sun",
+   "angle": "1977 Alvin dive at the Galápagos Rift found life where none was expected; Riftia tubeworms with no mouth or gut and bacteria inside them; how this changed where we look for life (stays off Strange Earth's Lost City place story)",
+   "wiki": [
+    "Riftia pachyptila",
+    "Chemosynthesis",
+    "Hydrothermal vent"
+   ],
+   "status": "idea"
+  },
+  {
+   "slug": "eye-evolution",
+   "topic": "Evolution of the eye",
+   "title": "How Evolution Built the Eye",
+   "angle": "Darwin's 'absurd in the highest degree' line and what came next; the 1994 Nilsson & Pelger model (a light-sensitive patch to a fish eye in < 400,000 generations), the box jellyfish's 24 eyes, and Pax6",
+   "wiki": [
+    "Evolution of the eye",
+    "Pax6",
+    "Box jellyfish"
+   ],
+   "status": "idea"
+  },
+  {
+   "slug": "convergent-crabs",
+   "topic": "Carcinisation (why everything turns into a crab)",
+   "title": "Why Evolution Keeps Making Crabs",
+   "angle": "the crab body evolved at least five separate times (Wolfe et al. 2021); king crabs came from hermit crabs; convergent evolution and the 'body plans' that keep coming back",
+   "wiki": [
+    "Carcinisation",
+    "Convergent evolution"
+   ],
+   "status": "idea"
+  },
+  {
+   "slug": "whale-legs",
+   "topic": "Whale evolution (from land to sea)",
+   "title": "How a Wolf-Sized Land Animal Became the Blue Whale",
+   "angle": "Pakicetus to Basilosaurus (fossils as the lineage only); the hind-leg bones still inside whales; the blue whale is the biggest animal ever and how it grew so big (2017 baleen study); check the popular 'heart the size of a car' claim against the sources",
+   "wiki": [
+    "Evolution of cetaceans",
+    "Blue whale"
+   ],
+   "status": "idea"
+  },
+  {
+   "slug": "horizontal-genes",
+   "topic": "Horizontal gene transfer and the bdelloid rotifer",
+   "title": "The Animal That Steals Genes From Other Life",
+   "angle": "bdelloid rotifers have lived without males for tens of millions of years and carry genes taken from bacteria and fungi; how genes jump between species, and the 2021 revival of 24,000-year-old rotifers from Siberian permafrost",
+   "wiki": [
+    "Bdelloidea",
+    "Horizontal gene transfer"
+   ],
+   "status": "idea"
+  }
+ ]
+}
