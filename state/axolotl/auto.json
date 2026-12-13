@@ -73,8 +73,11 @@
    "seconds": 7
   },
   "plan": {
-   "status": "waiting",
-   "at": "2026-12-12T12:33:54.525Z"
+   "status": "done",
+   "at": "2026-12-13T06:05:35.196Z",
+   "note": "Claude: 321 shots · 32.5 min · real 67% · AI 25% · graphics 8% (real ≥ 40% required)",
+   "request": null,
+   "error": null
   },
   "draft": {
    "status": "todo"
@@ -112,7 +115,22 @@
    "at": "2026-12-12T12:06:23.199Z",
    "stage": "voice",
    "note": "run on the PC (repo secret AI33_API_KEY missing)"
+  },
+  {
+   "at": "2026-12-13T06:05:12.697Z",
+   "stage": "plan",
+   "note": "Claude: 321 shots · 32.5 min · real 67% · AI 25% · graphics 8% (real ≥ 40% required) · 19 warnings"
+  },
+  {
+   "at": "2026-12-13T06:05:25.610Z",
+   "stage": "plan",
+   "note": "Claude: 321 shots · 32.5 min · real 68% · AI 24% · graphics 8% (real ≥ 40% required) · 13 warnings"
+  },
+  {
+   "at": "2026-12-13T06:05:35.196Z",
+   "stage": "plan",
+   "note": "Claude: 321 shots · 32.5 min · real 67% · AI 25% · graphics 8% (real ≥ 40% required)"
   }
  ],
- "updated": "2026-12-12T12:33:54.525Z"
+ "updated": "2026-12-13T06:05:35.197Z"
 }
