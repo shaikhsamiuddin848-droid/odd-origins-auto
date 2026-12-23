@@ -97,7 +97,7 @@ export function exportState() {
   }
 }
 let buildPacketSync = () => { throw new Error("packet module not loaded"); };
-const loadPacket = async () => { const m = await import("./packet.mjs"); buildPacketSync = (s, g) => m.buildPacket(s, g).text; return m; };
+export const loadPacket = async () => { const m = await import("./packet.mjs"); buildPacketSync = (s, g) => m.buildPacket(s, g).text; return m; };
 
 // ---------------------------------------------------------------- dashboard actions (state/inbox.json, written by the Worker)
 const appliedFile = path.join(AUTO, "cloud/applied.json");
