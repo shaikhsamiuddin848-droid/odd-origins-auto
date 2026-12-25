@@ -5,6 +5,7 @@ import { writeFileSync, existsSync, readdirSync, rmSync, mkdirSync } from "node:
 import { execFileSync } from "node:child_process";
 import path from "node:path";
 import { ROOT, OUT, logTo, dirOf, readJson, profile } from "../lib.mjs";
+import { isStock, stockLine } from "./clips-core.mjs";
 import { buildScenes } from "../build-scenes.mjs";
 
 const TRACKS = { "clean-soul": "Clean Soul", "meditation-impromptu-02": "Meditation Impromptu 02", "darkest-child": "Darkest Child", "ice-flow": "Ice Flow", "dreamy-flashback": "Dreamy Flashback", "bathed-in-the-light": "Bathed in the Light", main: "Clean Soul" };
@@ -25,7 +26,8 @@ export default async function finish(slug) {
   const chapters = [`0:00 ${sc1}`, ...Object.entries(outline.chapters || {}).sort().map(([n, name]) => `${ts(start[n] || 0)} ${title(name)}`)];
   // credits (short here, full list in the pinned comments)
   const rows = usedReal.map((x) => credits.find((c) => c.file === x.file)).filter(Boolean);
-  const authors = new Set(rows.map((c) => c.author)), lics = [...new Set(rows.map((c) => c.license))].slice(0, 6);
+  const free = rows.filter((c) => !isStock(c)), nClips = free.filter((c) => c.clip).length;
+  const authors = new Set(free.map((c) => c.author)), lics = [...new Set(free.map((c) => c.license))].slice(0, 6);
   const tracks = [...new Set((edit.music || []).map((m) => m[0]))];
   const music = `Music: ${(tracks.length ? tracks : ["clean-soul"]).map((t) => `"${TRACKS[t] || t}"`).join(", ")} by Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0 (creativecommons.org/licenses/by/4.0/)`;
   const disclaimer = usedAi.length ? prof.publish?.disclaimer || "Some scenes are AI reconstructions." : "Every picture in this video is a real photo, map or illustration from the credited sources; diagrams are simplified.";
@@ -33,7 +35,7 @@ export default async function finish(slug) {
   const sources = (pub.sources || []).map((s) => `- ${s}`);
   const build = (srcLines) => [
     pub.title, "", pub.hook, "", disclaimer, "", "Chapters:", ...chapters, "", "Sources:", ...srcLines, "",
-    "Credits:", music, `Photos: ${rows.length} real photos from Wikimedia Commons by ${authors.size} photographers and institutions (${lics.join(", ")}); full list with links in the pinned comment.`,
+    "Credits:", music, `${nClips ? "Photos + clips" : "Photos"}: ${free.length - nClips} real photos${nClips ? ` and ${nClips} video clips` : ""} from Wikimedia Commons by ${authors.size} photographers and institutions (${lics.join(", ")}); full list with links in the pinned comment.`, ...(stockLine(rows) ? [stockLine(rows)] : []),
     ...(usedAi.length ? [`AI reconstructions (${usedAi.length} stills, tagged on screen): FLUX on Kaggle, based on the papers above. No real person is AI-generated.`] : []), "",
     p.footer || "ODD ORIGINS: why life is so strange.", "", (p.hashtags || ["#OddOrigins"]).join(" "),
   ].join("\n");
