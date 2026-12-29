@@ -11,15 +11,39 @@
   "referenceChannel": "New Nature, Astrum Earth, Mr. Science formula (channels/_research/discovery-niche.md) applied to living animals; deep-sea creature videos with 'Why…' titles reach millions (e.g. 'Why Deep Sea Creatures Get Creepier the Deeper You Go', ~9.6M per a 2026 niche report, unverified)",
   "language": "English (American spelling; miles/feet/°F first, metric in brackets; common name first, Latin name once)",
   "minMinutes": 25,
-  "targetMinutes": [25, 35],
-  "script": { "wordsTarget": 4000, "wordsRange": [3000, 5000], "rules": "rules.md", "topics": "topics.md" },
+  "targetMinutes": [
+    25,
+    35
+  ],
+  "script": {
+    "wordsTarget": 4000,
+    "wordsRange": [
+      3000,
+      5000
+    ],
+    "rules": "rules.md",
+    "topics": "topics.md"
+  },
   "voice": {
-    "engine": "ai33",
-    "id": "elevenlabs_Ovio1nb5Thj5cZeW3MPS",
-    "name": "Alec - Nature Documentary Narrator (calm, warm, cinematic; ElevenLabs via ai33.pro)",
-    "speed": 0.95,
-    "note": "Chosen by the user 2026-12-11. Used only by Odd Origins (George = Deep Time, Adam = Strange Earth, Christian = Last Light, David = Bell to Bell, Pierre = Dernier Souffle). Key AI33_API_KEY in .env; ~1.25 credits per character (~30K credits for 4,000 words): check credits (node scripts/ai33-tts.mjs --credits) before voicing. Speed 0.95 like Deep Time; adjust after the first sample.",
-    "fallback": { "engine": "edge-tts", "id": "en-US-AndrewMultilingualNeural", "rate": "-6%" }
+    "engine": "edge-tts",
+    "id": "en-US-AndrewMultilingualNeural",
+    "rate": "-6%",
+    "pitch": "+0Hz",
+    "name": "Andrew 2 (free Microsoft en-US, -6%, +0Hz)",
+    "speed": 1,
+    "note": "Free Microsoft voice (edge-tts, made on the PC). Switch: projects/network-auto/voices/free.mjs",
+    "paid": {
+      "engine": "ai33",
+      "id": "elevenlabs_Ovio1nb5Thj5cZeW3MPS",
+      "name": "Alec - Nature Documentary Narrator (calm, warm, cinematic; ElevenLabs via ai33.pro)",
+      "speed": 0.95,
+      "note": "Chosen by the user 2026-12-11. Used only by Odd Origins (George = Deep Time, Adam = Strange Earth, Christian = Last Light, David = Bell to Bell, Pierre = Dernier Souffle). Key AI33_API_KEY in .env; ~1.25 credits per character (~30K credits for 4,000 words): check credits (node scripts/ai33-tts.mjs --credits) before voicing. Speed 0.95 like Deep Time; adjust after the first sample.",
+      "fallback": {
+        "engine": "edge-tts",
+        "id": "en-US-AndrewMultilingualNeural",
+        "rate": "-6%"
+      }
+    }
   },
   "music": {
     "folder": "music/odd-origins",
@@ -33,7 +57,10 @@
   "look": {
     "feel": "a night dive with a naturalist: dark, calm, wondrous; the animal glows out of the dark like a specimen under a lamp",
     "grade": "deep ink-blue blacks, natural animal colour kept true, slight lift in the mids; never Deep Time's obsidian/limestone museum look, Last Light's cold teal, or Strange Earth's sulphur journal",
-    "shotSeconds": [5, 7],
+    "shotSeconds": [
+      5,
+      7
+    ],
     "motion": "every still gets a slow push/pan; real clips full screen; macro-style slow zooms on details",
     "text": "very little: a specimen label (common name, Latin name in italic, size/depth) the first time an animal appears, a big JetBrains Mono number on 4–8 key facts, a scale/depth strip, a small credit/AI tag; no headline cards, no news bars",
     "transitions": "hard cuts inside a chapter; a 1.2 s 'ink bloom' (dark dissolve with a cyan glow) between chapters",
@@ -51,16 +78,39 @@
   "projectsDir": "projects/odd-origins",
   "outputDir": "output/odd-origins",
   "publish": {
-    "tags": ["animal documentary", "evolution", "nature documentary", "deep sea creatures", "biology", "Odd Origins"],
-    "hashtags": ["#OddOrigins", "#Nature", "#Documentary"],
+    "tags": [
+      "animal documentary",
+      "evolution",
+      "nature documentary",
+      "deep sea creatures",
+      "biology",
+      "Odd Origins"
+    ],
+    "hashtags": [
+      "#OddOrigins",
+      "#Nature",
+      "#Documentary"
+    ],
     "footer": "ODD ORIGINS: why life is so strange. Voiceover documentaries about the strangest animals on Earth and the evolution that built them.",
     "chapters": true,
     "sources": true,
     "disclaimer": "Some scenes (ancestors, inside-the-body views, unfilmed moments) are AI reconstructions based on the research listed below; real photos and footage of the animals are credited. Where scientists still disagree, the video says so."
   },
   "brand": {
-    "colors": { "ink": "#0a0e14", "deep": "#111823", "tide": "#2f5d73", "pearl": "#eef1ea", "biolume": "#63e6e2", "amber": "#f3b34c", "coral": "#ff7a59" },
-    "fonts": { "title": "Fraunces", "text": "Manrope", "data": "JetBrains Mono" },
+    "colors": {
+      "ink": "#0a0e14",
+      "deep": "#111823",
+      "tide": "#2f5d73",
+      "pearl": "#eef1ea",
+      "biolume": "#63e6e2",
+      "amber": "#f3b34c",
+      "coral": "#ff7a59"
+    },
+    "fonts": {
+      "title": "Fraunces",
+      "text": "Manrope",
+      "data": "JetBrains Mono"
+    },
     "signature": [
       "Specimen label: thin cyan hairline card lower-left with common name (Fraunces), Latin name (Fraunces italic), and one data line (JetBrains Mono: SIZE 30 CM · DEPTH 3,300 FT)",
       "Scale / depth strip: thin gradient ribbon (surface → abyss, or a lineage line) with a glowing cyan marker",
@@ -68,7 +118,12 @@
       "Big numbers: JetBrains Mono count-up in biolume cyan, unit in pearl",
       "Plankton dots: a few drifting cyan particles on graphics pages"
     ],
-    "files": ["brand/logo.png", "brand/avatar.png", "brand/banner.png", "brand/watermark.png"],
+    "files": [
+      "brand/logo.png",
+      "brand/avatar.png",
+      "brand/banner.png",
+      "brand/watermark.png"
+    ],
     "kit": "graphics/assets/odd-origins/oo.js"
   }
 }
