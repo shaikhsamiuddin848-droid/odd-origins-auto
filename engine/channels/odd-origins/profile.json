@@ -10,19 +10,23 @@
   "description": "Faceless, voiceover-only (no AI avatar or presenter) cinematic nature-and-evolution films, 25–35 min. Real photos and footage of the animal (Wikimedia Commons, NOAA, museum and research-institute media) for at least 40% of every film; photoreal AI renders only for what no camera has filmed (ancestors, inside-the-body cut-aways, microscopic scale, the unfilmed deep). Calm, warm nature-documentary narrator. Own look: night-ocean ink, bioluminescent cyan, specimen amber, Fraunces serif. Separate from Deep Time (obsidian/limestone/lichen, Cinzel), Strange Earth (field journal), Last Light (cold teal survival film).",
   "referenceChannel": "New Nature, Astrum Earth, Mr. Science formula (channels/_research/discovery-niche.md) applied to living animals; deep-sea creature videos with 'Why…' titles reach millions (e.g. 'Why Deep Sea Creatures Get Creepier the Deeper You Go', ~9.6M per a 2026 niche report, unverified)",
   "language": "English (American spelling; miles/feet/°F first, metric in brackets; common name first, Latin name once)",
-  "minMinutes": 25,
+  "minMinutes": 9,
   "targetMinutes": [
-    25,
-    35
+    9,
+    11
   ],
   "script": {
-    "wordsTarget": 4000,
+    "wordsTarget": 1507,
     "wordsRange": [
-      3000,
-      5000
+      1377,
+      1637
     ],
     "rules": "rules.md",
-    "topics": "topics.md"
+    "topics": "topics.md",
+    "scenes": [
+      9,
+      14
+    ]
   },
   "voice": {
     "engine": "edge-tts",
